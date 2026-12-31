@@ -1,0 +1,247 @@
+{
+  "name": "Uji dunia 3D",
+  "aspect": "9:16",
+  "clips": [
+    {
+      "move": "idle",
+      "duration": 6,
+      "text": "",
+      "speaker": "ubi",
+      "mbah": "idle",
+      "jaka": "idle",
+      "extras": [],
+      "rig": {
+        "ubi": {
+          "x": -3.5,
+          "z": -5.5,
+          "via": [
+            [
+              -2,
+              -1
+            ],
+            [
+              1.5,
+              1
+            ]
+          ],
+          "endX": 3,
+          "endZ": 5.5
+        }
+      },
+      "voice": null,
+      "scenery": {
+        "ground": "mars",
+        "items": [
+          {
+            "type": "marsCabin",
+            "variant": 0,
+            "color": "#da8055",
+            "x": -13,
+            "z": -10,
+            "yaw": 0,
+            "scale": 1
+          },
+          {
+            "type": "marsCabin",
+            "variant": 1,
+            "color": "#5dabb1",
+            "x": 13,
+            "z": -10,
+            "yaw": 0,
+            "scale": 1
+          },
+          {
+            "type": "marsCorridor",
+            "variant": 1,
+            "color": "#64aeb5",
+            "x": 0,
+            "z": -12,
+            "yaw": 90,
+            "scale": 1
+          },
+          {
+            "type": "marsGarden",
+            "variant": 0,
+            "color": "#77ac67",
+            "x": -13,
+            "z": 10,
+            "yaw": 0,
+            "scale": 1
+          },
+          {
+            "type": "marsCommons",
+            "variant": 0,
+            "color": "#df9c57",
+            "x": 12,
+            "z": 10,
+            "yaw": 0,
+            "scale": 1
+          },
+          {
+            "type": "marsSolar",
+            "variant": 0,
+            "color": "#506c99",
+            "x": -15,
+            "z": -22,
+            "yaw": 0,
+            "scale": 0.8
+          },
+          {
+            "type": "marsLife",
+            "variant": 0,
+            "color": "#5bb5ad",
+            "x": 15,
+            "z": -22,
+            "yaw": 0,
+            "scale": 0.8
+          },
+          {
+            "type": "marsAirlock",
+            "variant": 0,
+            "color": "#e6a24e",
+            "x": 0,
+            "z": -3,
+            "yaw": 0,
+            "scale": 0.78
+          },
+          {
+            "type": "marsRover",
+            "variant": 0,
+            "color": "#dba05a",
+            "x": 0,
+            "z": 20,
+            "yaw": 0,
+            "scale": 0.8
+          },
+          {
+            "type": "marsCargo",
+            "variant": 0,
+            "color": "#ca955b",
+            "x": 22,
+            "z": 1,
+            "yaw": 0,
+            "scale": 0.7
+          }
+        ]
+      },
+      "set": "customworld",
+      "follow": "ubi",
+      "face": "auto",
+      "power": 1,
+      "speed": 1,
+      "cam": "ubi",
+      "travel": "still",
+      "zoom": 0.92,
+      "lift": 0,
+      "pitch": 14,
+      "angle": 25,
+      "bg": "#ffdfbc",
+      "captions": true
+    },
+    {
+      "move": "idle",
+      "duration": 6,
+      "text": "",
+      "speaker": "ubi",
+      "mbah": "idle",
+      "jaka": "idle",
+      "extras": [],
+      "rig": {
+        "jaka": {
+          "x": 0.5,
+          "z": 6,
+          "via": [
+            [
+              0.3,
+              1
+            ],
+            [
+              -2.2,
+              -2.6
+            ]
+          ],
+          "endX": -6,
+          "endZ": -3.2
+        }
+      },
+      "voice": null,
+      "scenery": {
+        "ground": "grass",
+        "items": []
+      },
+      "set": "village",
+      "follow": "jaka",
+      "face": "auto",
+      "power": 1,
+      "speed": 1,
+      "cam": "jaka",
+      "travel": "chase",
+      "zoom": 0.82,
+      "lift": 0,
+      "pitch": 18,
+      "angle": 0,
+      "bg": "#ffdfbc",
+      "captions": true
+    },
+    {
+      "move": "idle",
+      "duration": 3,
+      "text": "",
+      "speaker": "ubi",
+      "mbah": "grin",
+      "jaka": "luck",
+      "extras": [],
+      "rig": {},
+      "voice": null,
+      "scenery": {
+        "ground": "grass",
+        "items": []
+      },
+      "set": "village",
+      "follow": "none",
+      "face": "auto",
+      "power": 1,
+      "speed": 1,
+      "cam": "trio",
+      "travel": "orbit",
+      "zoom": 1,
+      "lift": 0,
+      "pitch": 22,
+      "angle": -12,
+      "bg": "#ffdfbc",
+      "captions": true
+    },
+    {
+      "move": "wave",
+      "duration": 3,
+      "text": "",
+      "speaker": "ubi",
+      "mbah": "nod",
+      "jaka": "shrug",
+      "extras": [],
+      "rig": {
+        "ubi": {
+          "hand": "peace"
+        }
+      },
+      "voice": null,
+      "scenery": {
+        "ground": "grass",
+        "items": []
+      },
+      "set": "studio",
+      "follow": "none",
+      "face": "auto",
+      "power": 1,
+      "speed": 1,
+      "cam": "trio",
+      "travel": "still",
+      "zoom": 1,
+      "lift": 0,
+      "pitch": 16,
+      "angle": 0,
+      "bg": "#ffdfbc",
+      "captions": true
+    }
+  ]
+}

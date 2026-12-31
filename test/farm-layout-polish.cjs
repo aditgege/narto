@@ -1,0 +1,12 @@
+const fs=require('fs'),p='src/farm.js';let s=fs.readFileSync(p,'utf8');
+s=s.replace("function farmSet(phase='grown',ground='warungSiang')","function farmSet(phase='grown',ground='warungSiang')").replace("const set=warungSet(ground);","const set=warungSet(ground); set.ground=ground==='warungSiang'?'grass':ground;");
+s=s.replace("add('storyHouse',1,-14,-6,0,1.05);add('tree',2,-12,-15,0,.8);add('tree',0,-18,-19,0,1);","add('storyHouse',1,-14,-6,0,1.05);add('tree',2,-12,-15,0,.8);add('tree',0,-18,-19,0,1);add('kotaHunian',1,-23,-7,0,1);add('kotaRusun',1,-21,-21,0,.72);add('kotaHunian',0,-9,-23,0,.84);");
+s=s.replace("add('storyHouse',0,13.5,-20,0,1.03);add('farmCoop',1,23.3,-19.5,0,.95);add('farmWell',0,7.6,-15,0,.9);","add('storyHouse',0,0,-19.1,0,1.04);add('farmCoop',1,7.5,-23,0,.88);add('farmWell',0,7.6,-15,0,.9);");
+s=s.replace("overgrown:[0,0,0,0],cleared:[1,1,1,1],sprouts:[2,2,2,1],grown:[3,4,5,3],harvested:[6,6,4,6]","overgrown:[0,0,0,0,0,0],cleared:[1,1,1,1,1,1],sprouts:[2,2,2,1,2,1],grown:[3,4,5,3,4,5],harvested:[6,6,4,6,6,5]");
+s=s.replace("[[13,-7.9],[24,-7.9],[13,2.3],[24,2.3]]","[[13,-7.9],[24,-7.9],[13,2.3],[24,2.3],[13,-18.1],[24,-18.1]]");
+s=s.replace("add('farmPond',0,24,11.8,0,.85);","add('farmPond',0,17.8,-24,0,.72);");
+s=s.replace("add('farmGrave',1,19.6,-24,0,.78);","add('farmGrave',1,-5.4,-16.3,0,.78);");
+s=s.replace("add('tree',0,24,-24,0,.77);add('bush',1,9.3,-17.5,0,.66);add('bush',0,23.9,7.5,0,.55);","add('tree',0,24,-24,0,.77);add('bush',1,8.3,-10.5,0,.66);add('bush',0,23.9,7.5,0,.55);add('tree',2,-24,3.0,0,.68);add('tree',0,-12,21,0,.72);add('bush',1,-20,6.9,0,.65);");
+s=s.replace("const seed=(i)=>((i*73+11)%101)/101;","const seed=(i)=>{const a=Math.sin(i*12.9898+78.233)*43758.5453;return a-Math.floor(a)};");
+s=s.replace("let x=-4+seed(i)*8,z=-4.2+seed(i+25)*8.4","let x=-4+seed(i)*8,z=-4.2+seed(i*17+25)*8.4");
+fs.writeFileSync(p,s);

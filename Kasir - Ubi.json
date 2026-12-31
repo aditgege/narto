@@ -1,0 +1,253 @@
+{
+  "name": "Kasir - Ubi",
+  "aspect": "9:16",
+  "clips": [
+    {
+      "move": "idle",
+      "duration": 13,
+      "text": "",
+      "speaker": "guest0",
+      "mbah": "idle",
+      "jaka": "idle",
+      "extras": [
+        {
+          "base": "human@1",
+          "name": "Mbak Imah",
+          "height": 97,
+          "build": 102,
+          "head": 103,
+          "eyeSize": 111,
+          "shape": "oval",
+          "hair": "buns",
+          "hairColor": "#392439",
+          "brows": "thick",
+          "nose": "small",
+          "detail": "mole",
+          "outfit": "bib",
+          "action": "idle",
+          "rig": {
+            "skin": "#de935e",
+            "shirt": "#fcaf39",
+            "accent": "#26776d",
+            "glasses": "round",
+            "x": 0.57,
+            "z": -1.35,
+            "yaw": -18
+          }
+        }
+      ],
+      "rig": {
+        "ubi": {
+          "x": -1.61,
+          "z": 1.68,
+          "yaw": 95
+        }
+      },
+      "voice": null,
+      "scenery": {
+        "ground": "warungGaib",
+        "items": [
+          {
+            "type": "kios",
+            "variant": 0,
+            "color": "#12735f",
+            "x": 0,
+            "z": -3.6,
+            "yaw": 0,
+            "scale": 1
+          },
+          {
+            "type": "pelataran",
+            "variant": 0,
+            "color": "#aa8b71",
+            "x": 0,
+            "z": 0.54,
+            "yaw": 0,
+            "scale": 1
+          },
+          {
+            "type": "pelataran",
+            "variant": 1,
+            "color": "#626881",
+            "x": 0,
+            "z": 9.99,
+            "yaw": 0,
+            "scale": 1.37
+          },
+          {
+            "type": "rakWarung",
+            "variant": 0,
+            "color": "#96543a",
+            "x": -4.33,
+            "z": -5.97,
+            "yaw": 0,
+            "scale": 1
+          },
+          {
+            "type": "rakWarung",
+            "variant": 1,
+            "color": "#356659",
+            "x": 0,
+            "z": -5.97,
+            "yaw": 0,
+            "scale": 1
+          },
+          {
+            "type": "rakWarung",
+            "variant": 2,
+            "color": "#703d31",
+            "x": 4.33,
+            "z": -5.97,
+            "yaw": 0,
+            "scale": 1
+          },
+          {
+            "type": "kulkas",
+            "variant": 0,
+            "color": "#e54441",
+            "x": 5.03,
+            "z": -1.94,
+            "yaw": -9,
+            "scale": 1
+          },
+          {
+            "type": "rakWarung",
+            "variant": 2,
+            "color": "#703d31",
+            "x": -5.43,
+            "z": -2.59,
+            "yaw": 77,
+            "scale": 0.88
+          },
+          {
+            "type": "etalase",
+            "variant": 0,
+            "color": "#2a8679",
+            "x": 0,
+            "z": 0,
+            "yaw": 0,
+            "scale": 1
+          },
+          {
+            "type": "galon",
+            "variant": 1,
+            "color": "#88af3a",
+            "x": -4.51,
+            "z": 1.16,
+            "yaw": 14,
+            "scale": 1
+          },
+          {
+            "type": "galon",
+            "variant": 0,
+            "color": "#399acb",
+            "x": 5,
+            "z": 1.44,
+            "yaw": -11,
+            "scale": 1
+          },
+          {
+            "type": "galon",
+            "variant": 2,
+            "color": "#d89654",
+            "x": -5.48,
+            "z": -0.27,
+            "yaw": 0,
+            "scale": 1
+          },
+          {
+            "type": "papan404",
+            "variant": 0,
+            "color": "#11735a",
+            "x": 6.91,
+            "z": 2.87,
+            "yaw": -28,
+            "scale": 0.91
+          },
+          {
+            "type": "scooter",
+            "variant": 0,
+            "color": "#f9ac26",
+            "x": -8.3,
+            "z": 1,
+            "yaw": -35,
+            "scale": 1
+          },
+          {
+            "type": "house",
+            "variant": 1,
+            "color": "#8bb4a0",
+            "x": -15,
+            "z": -4,
+            "yaw": 5,
+            "scale": 1
+          },
+          {
+            "type": "shop",
+            "variant": 2,
+            "color": "#e39879",
+            "x": 15,
+            "z": -3,
+            "yaw": -5,
+            "scale": 1
+          },
+          {
+            "type": "light",
+            "variant": 1,
+            "color": "#476d68",
+            "x": -10,
+            "z": 3,
+            "yaw": 0,
+            "scale": 1
+          },
+          {
+            "type": "tree",
+            "variant": 1,
+            "color": "#91a951",
+            "x": 10.6,
+            "z": -2.9,
+            "yaw": 0,
+            "scale": 1
+          },
+          {
+            "type": "tree",
+            "variant": 2,
+            "color": "#a7a053",
+            "x": -9.1,
+            "z": -6,
+            "yaw": 0,
+            "scale": 1
+          },
+          {
+            "type": "ufo",
+            "variant": 2,
+            "color": "#81ebbc",
+            "x": 1.12,
+            "z": -6.3,
+            "yaw": -6,
+            "scale": 0.66
+          }
+        ]
+      },
+      "set": "customworld",
+      "follow": "none",
+      "face": "auto",
+      "power": 1,
+      "speed": 1,
+      "cam": "ubi",
+      "travel": "still",
+      "zoom": 1,
+      "lift": 0,
+      "pitch": 13,
+      "angle": 12,
+      "bg": "#ffdfbc",
+      "captions": true,
+      "sale": {
+        "phase": "semua",
+        "product": "ufo",
+        "price": 15000,
+        "paid": 20000
+      }
+    }
+  ]
+}

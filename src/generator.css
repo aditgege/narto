@@ -1,0 +1,73 @@
+#generator{color:var(--accent);border-color:#52603d}
+#extraList button{width:100%;justify-content:flex-start;white-space:normal;text-align:left;color:var(--accent);font-size:12px;overflow-wrap:anywhere}
+#maker{padding:0;width:min(1010px,97vw);max-width:98vw;max-height:97dvh;overflow:auto;box-shadow:0 24px 90px #0007}
+.genGrid{display:grid;grid-template-rows:minmax(0,1fr);grid-template-columns:45% 55%;height:clamp(495px,100dvh - 174px,581px)}
+.genRow{display:flex;align-items:center;gap:10px}
+.genRow select{margin:0;width:auto}
+.genTop,.genFoot{padding:14px 21px}
+.genTop{border-bottom:1px solid var(--line)}
+#genMode,#genMsg{color:var(--muted);font-size:12px}
+#genLibrary{margin-left:auto;width:208px}
+.genStage{background:#151619;padding:18px;display:flex;flex-direction:column;gap:14px;min-width:0}
+#genFrame{position:relative;border-radius:13px;overflow:hidden;flex:1;background:#cdf0dd}
+#genCanvas{display:block;position:absolute;width:100%;height:100%;touch-action:none;cursor:grab}
+#genCanvas:active{cursor:grabbing}
+.genView,#genSpin{position:absolute;left:50%;transform:translateX(-50%);color:#243c35;white-space:nowrap}
+.genView{top:13px;border-radius:8px;gap:0;background:#ffffff73;padding:3px}
+.genView button{padding:5px 14px;font-size:11px;color:#31453d;border-radius:6px}
+.genView button.active{background:#23372f;color:white}
+#genSpin{bottom:10px;border-radius:10px;background:#ffffff94;padding:3px 9px;font-size:11px;font-weight:650;pointer-events:none}
+.genTools select{flex:1}
+#genRandom{padding:10px 16px;background:#40344f;color:#eed9ff}
+#genRandom:hover{background:#56436c}
+.genControls{padding:20px 23px 0;display:flex;flex-direction:column;min-width:0}
+#maker label{margin:0}
+#maker input:not([type=range],[type=color]){border:1px solid #414249;background:#27282e;color:white;padding:9px;border-radius:7px;width:100%}
+.genIdentity label{display:flex;align-items:center;gap:15px;flex:1}
+#genTabs{border-bottom:1px solid #393a41;gap:0;margin:12px 0 0}
+#genTabs button{font-size:12px;padding:12px 4px;border-radius:0;flex:1;border-bottom:2px solid transparent}
+#genTabs button.active{border-color:var(--accent)}
+#genForm{overflow:auto;min-height:0;flex:1;padding:2px 5px 20px 4px}
+#genForm .fieldHead{margin:17px 0 10px;font-size:12px;font-weight:700}
+#genForm .fieldHead output{float:right;color:var(--accent);font-weight:600;font-size:12px}
+.genTiles{display:grid;grid-template-columns:repeat(var(--cols),1fr);gap:8px}
+.genTiles button{padding:4px 4px 7px;flex-direction:column;gap:5px;font-size:11px;font-weight:650;background:#292a30;border:1px solid #3b3c45;min-width:0}
+.genTiles button.active{border-color:var(--accent);background:#343e28}
+.genTiles button:hover{border-color:#afacbc}
+.genTiles img{width:100%;height:82px;object-fit:cover;background:#bfebd9;border-radius:5px;pointer-events:none}
+.genFields{display:grid;grid-template-columns:1fr 1fr;column-gap:18px;row-gap:14px;margin-top:17px}
+.genFields label{min-width:0}
+#genForm select,#genForm input[type=number]{margin:6px 0 0}
+#genForm input[type=range]{margin:13px 0 9px}
+#genForm p{font-size:12px;line-height:1.65;color:#bcbecb}
+.genColors{flex-wrap:wrap}
+.genColors button,.genColors input{height:29px;width:29px;border-radius:50%;border:2px solid #ffffff24;padding:0;cursor:pointer}
+.genColors button.active{outline:2px solid white;outline-offset:2px}
+.genColors input{margin-left:3px;background:conic-gradient(#ff716b,#ffdb7a,#9cea97,#6ed6f4,#d679f2,#ff716b)}
+.genColors input::-webkit-color-swatch{border-radius:50%;border:2px solid var(--panel)}
+.genFoot{border-top:1px solid var(--line)}
+#genRemove{color:#ffad99}
+#genRemove[hidden]{display:none}
+#genTarget{margin-left:auto;max-width:200px}
+#genApply{margin:0;width:auto}
+@media(max-height:780px){.genTiles img{height:70px}.genControls{padding-top:14px}#genForm .fieldHead{margin-top:13px}.genTop,.genFoot{padding:10px 16px}}
+@media(max-width:1220px){#saved{display:none}header .brand{margin-right:0;padding-right:10px}header .project input{max-width:11vw}}
+@media(max-width:980px){header{flex-wrap:wrap}.genRow{gap:6px}#genMode{display:none}#genTabs button{font-size:11px}.genControls{padding:12px 12px 0}.genStage{padding:10px}.genTools button{padding:8px}}
+@media(max-width:750px){.genGrid{display:block;height:auto}.genStage{height:390px}.genTop,.genFoot{flex-wrap:wrap;padding:10px}.genControls{height:520px}.genTop h2{width:80%;font-size:16px}#genClose{position:absolute;right:8px;top:6px}#genLibrary{margin-left:0;flex:1}#genMsg{width:100%}#genTabs{overflow:auto}#genApply{font-size:12px;padding:10px}#genTarget{flex:1}}
+
+[data-part=shape] img{background:#ffe1bf}[data-part=hair] img{background:#dfd5fa}[data-part=outfit] img{background:#c2dcfd}
+
+.genStage{position:relative}
+#genMsg{position:absolute;bottom:82px;left:9%;width:82%;background:#1a2029f7;border-radius:8px;color:white;text-align:center;padding:10px;overflow-wrap:anywhere;pointer-events:none}
+#genMsg:empty{display:none}
+.genKeys{width:min(410px,49%);gap:6px}
+.genKeys input{font-size:12px}
+#genUseTags{color:var(--accent);padding:9px 11px}
+@media(max-width:750px){.genKeys{width:100%;order:2}#genRemove{font-size:11px;padding:4px}}
+
+#genTabs button{padding-inline:2px;font-size:11px}
+.genTiles.presets img{object-fit:cover;height:104px}
+.powers canvas,.powers span{width:100%;height:46px;object-fit:cover;border-radius:4px;font-size:28px}
+.powers button{white-space:normal;text-align:center}
+
+.genCostumeFilters{display:flex;flex-wrap:wrap;gap:5px;margin:0 0 5px}.genCostumeFilters button{font-size:11px;padding:6px 9px;border:1px solid #42454b;border-radius:12px;color:#d5d7d8}.genCostumeFilters button.active{background:#373e2d;color:#d9efa2;border-color:#a9c46e}

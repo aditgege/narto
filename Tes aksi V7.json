@@ -1,0 +1,258 @@
+{
+  "name": "Tes aksi V7",
+  "aspect": "16:9",
+  "clips": [
+    {
+      "cam": "mbah",
+      "set": "customworld",
+      "scenery": {
+        "ground": "sand",
+        "items": [
+          {
+            "type": "altar",
+            "variant": 1,
+            "color": "#673758",
+            "x": -3.7,
+            "z": -1.6,
+            "yaw": 21,
+            "scale": 1
+          },
+          {
+            "type": "censer",
+            "variant": 0,
+            "color": "#ba5c35",
+            "x": 2.7,
+            "z": 0.8,
+            "yaw": -15,
+            "scale": 1
+          },
+          {
+            "type": "relics",
+            "variant": 1,
+            "color": "#49313a",
+            "x": 4.4,
+            "z": -4,
+            "yaw": -17,
+            "scale": 1
+          },
+          {
+            "type": "mat",
+            "variant": 2,
+            "color": "#332a46",
+            "x": 0,
+            "z": 0,
+            "yaw": 0,
+            "scale": 1
+          }
+        ]
+      },
+      "duration": 2,
+      "zoom": 0.84,
+      "pitch": 11,
+      "angle": 0,
+      "travel": "push",
+      "bg": "#93dafc",
+      "rig": {
+        "mbah": {
+          "prop": "keris"
+        }
+      },
+      "mbah": "rise",
+      "jaka": "idle"
+    },
+    {
+      "cam": "mbah",
+      "set": "village",
+      "duration": 3,
+      "mbah": "run",
+      "follow": "mbah",
+      "rig": {
+        "mbah": {
+          "x": -6,
+          "z": 1,
+          "via": [
+            [
+              0,
+              2
+            ]
+          ],
+          "endX": 6,
+          "endZ": 1,
+          "fx": "speed"
+        }
+      },
+      "angle": 19,
+      "pitch": 12,
+      "zoom": 0.93
+    },
+    {
+      "cam": "mbah",
+      "mbah": "jump",
+      "duration": 1.5,
+      "bg": "#cbebd7",
+      "rig": {
+        "mbah": {
+          "manpu": "panic"
+        }
+      }
+    },
+    {
+      "cam": "mbah",
+      "mbah": "sitDown",
+      "duration": 1.5,
+      "bg": "#cbebd7",
+      "angle": -14
+    },
+    {
+      "cam": "ubi",
+      "set": "customworld",
+      "scenery": {
+        "ground": "paving",
+        "items": [
+          {
+            "type": "ufo",
+            "variant": 1,
+            "color": "#9e91f3",
+            "x": -3.6,
+            "z": -7,
+            "yaw": 0,
+            "scale": 1
+          },
+          {
+            "type": "pod",
+            "variant": 0,
+            "color": "#57c9ec",
+            "x": 4,
+            "z": -4,
+            "yaw": -15,
+            "scale": 1
+          },
+          {
+            "type": "console",
+            "variant": 0,
+            "color": "#5682c6",
+            "x": -4,
+            "z": -1,
+            "yaw": 24,
+            "scale": 1
+          },
+          {
+            "type": "beacon",
+            "variant": 1,
+            "color": "#ffbe45",
+            "x": 8.7,
+            "z": -7,
+            "yaw": -30,
+            "scale": 1
+          }
+        ]
+      },
+      "duration": 2,
+      "zoom": 0.76,
+      "pitch": 14,
+      "angle": 0,
+      "travel": "push",
+      "bg": "#93dafc",
+      "rig": {
+        "ubi": {
+          "prop": "scanner"
+        }
+      },
+      "mbah": "idle",
+      "jaka": "idle"
+    },
+    {
+      "cam": "jaka",
+      "set": "customworld",
+      "scenery": {
+        "ground": "paving",
+        "items": [
+          {
+            "type": "scooter",
+            "variant": 1,
+            "color": "#32ac78",
+            "x": 3.7,
+            "z": -2,
+            "yaw": -50,
+            "scale": 1
+          },
+          {
+            "type": "claw",
+            "variant": 0,
+            "color": "#f24e59",
+            "x": -4,
+            "z": -3,
+            "yaw": 20,
+            "scale": 1
+          },
+          {
+            "type": "loot",
+            "variant": 2,
+            "color": "#ffb436",
+            "x": -3.6,
+            "z": 1,
+            "yaw": 18,
+            "scale": 1
+          },
+          {
+            "type": "desk",
+            "variant": 1,
+            "color": "#343354",
+            "x": 1.2,
+            "z": -6,
+            "yaw": 0,
+            "scale": 1
+          }
+        ]
+      },
+      "duration": 2,
+      "zoom": 0.84,
+      "pitch": 11,
+      "angle": -8,
+      "travel": "push",
+      "bg": "#93dafc",
+      "rig": {
+        "jaka": {
+          "prop": "coin"
+        }
+      },
+      "mbah": "idle",
+      "jaka": "luck"
+    },
+    {
+      "cam": "custom",
+      "duration": 2,
+      "extras": [
+        {
+          "preset": "mafia",
+          "rig": {
+            "x": -2.4,
+            "fx": "money"
+          }
+        },
+        {
+          "preset": "ajaib",
+          "rig": {
+            "x": 2.4
+          }
+        }
+      ],
+      "bg": "#ffcdb5"
+    },
+    {
+      "cam": "custom",
+      "duration": 2.5,
+      "extras": [
+        {
+          "preset": "plasma",
+          "rig": {
+            "aim": "right",
+            "x": -2,
+            "yaw": 32
+          }
+        }
+      ],
+      "bg": "#a0cceb"
+    }
+  ]
+}

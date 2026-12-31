@@ -1,0 +1,12 @@
+# JOJO MART - Grounded Posture V2 (29 December 2026)
+
+Adit requested better sitting hands and kneeling in Perebutan Takhta. Reusable native pose IDs stay sitStool and kneel; no new source JSON fields needed.
+
+- Seat height is measured from a nearby jojoPlasticChair or baksoStool (1.10 x scale), or generic chair (1.48 x scale). Target hip bottom sits within about 0.01 scene units of seat contact. For short characters and different sized chairs the ankle/knee solution adjusts without arbitrary limb stretching. Tall seats can legitimately leave feet slightly suspended.
+- Kneel lowers pelvis over the heels with knees folded and palms individually laid on thighs near knees. Toe/heel position calculated from actually visible transformed foot mesh support, so boot geometry remains grounded; no full-root scaling.
+- Hands are solved in actor-root space after leg pose and torso pitch/scale. Free palms follow each individual thigh, with a small speaking gesture. A held phone/cup remains upright in the existing adaptive geometry grip near lap/chest; support the other hand on the thigh. Elbow point is bounded by a two-segment solver and sleeve passes through it.
+- Existing normal movement, standing, prop transfers and original Final MP4s unchanged. Shared human/alien pose solver applies to Jaka and extras, not special Ubi/Mbah anatomy.
+- Use bodyPoseFrom auto and bodyPoseStart/End to transition, e.g. .10-.70. On a sit-to-stand or kneel-to-stand, shift weight before walking. Use distinct shots for longer locomotion. Keep chair location/yaw matching actor.
+- Production QC snapshot now includes contact diagnostics when using sitStool/kneel: hip bottom, seat height, knee and sole contact, arm reach, hand target error. Numbers are checks, not a guarantee of every mesh intersection. Inspect actual side/front silhouettes.
+- test/posture-v2.cjs: 192 sampled poses in 8 native demo shots; 128 static fixture samples across 2 humans and 6 alien designs, with/without phone, backward seeks. Verified stable repeat sample, max static reach 1.129, minimum computed sole height .004, worst seat-bottom deviation .010; no automatic fixture flags. Actual hands/lap/heel visual inspection after adjustment.
+- Picture-only render of Perebutan Takhta uses same exact local ambience/foley as earlier animatic; original audio and earlier animation remain untouched. Scratch captions remain provisional until authorized spoken VO.

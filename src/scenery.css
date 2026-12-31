@@ -1,0 +1,58 @@
+#sceneryBtn{color:var(--accent);border-color:#52603d}
+#sceneMaker{width:min(1180px,97vw);max-width:98vw;max-height:96dvh;margin:auto;padding:0;overflow:auto;box-shadow:0 24px 90px #0008}
+.sceneHead,.sceneFoot{display:flex;align-items:center;gap:12px;padding:14px 19px;border-bottom:1px solid var(--line)}
+.sceneHead h2{margin:0 0 5px;font-size:20px}.sceneHead h2 span{font-weight:500;font-size:12px;color:#c4ed85;background:#33432a;padding:5px 8px;border-radius:8px;margin-left:8px}
+.sceneHead small,.scenePanel p,.sceneSubhead small,#sceneDimensions,#sceneMsg{color:var(--muted);font-size:12px}.sceneHead #sceneClose{margin-left:auto;font-size:17px}
+.sceneBody{display:grid;grid-template-columns:minmax(380px,1.1fr) minmax(350px,.9fr);height:clamp(440px,100dvh - 168px,680px)}
+.sceneStage{display:flex;flex-direction:column;min-height:0;background:#131619;padding:14px;gap:10px}
+.sceneTabs,.sceneToolbar,.sceneGenerate,.sceneShelf,.sceneActions,.sceneSubhead{display:flex;align-items:center;gap:7px}
+.sceneTabs button.active,#sceneTypes button.active,#sceneList button.active{background:#35432e;color:#c9ff8d;border-color:#93bd55}
+.sceneTabs span,.sceneSubhead small{margin-left:auto;color:var(--muted);font-size:11px}
+.sceneCanvasWrap{position:relative;display:flex;align-items:center;justify-content:center;min-height:0;flex:1;background:#263d35;border-radius:10px;overflow:hidden}
+#sceneCanvas{display:block;max-width:100%;max-height:100%;object-fit:contain;aspect-ratio:auto;cursor:grab;touch-action:none}
+#sceneCanvas:active{cursor:grabbing}
+#sceneHint{position:absolute;left:50%;bottom:8px;transform:translateX(-50%);white-space:nowrap;background:#182824df;color:#fff;font-size:11px;padding:5px 10px;border-radius:8px;pointer-events:none}
+.sceneToolbar label{flex:1;font-size:11px;color:var(--muted)}.sceneToolbar select{margin:3px 0 0}
+.sceneToolbar button{font-size:12px;border:1px solid var(--line)}
+.scenePanel{overflow-y:auto;padding:15px 18px;min-width:0;background:#1c1e21}.scenePanel h3{font-size:14px;margin:0 0 7px}.scenePanel p{margin:0 0 12px;line-height:1.4}
+#sceneTypes{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px}
+#sceneTypes button{display:flex;flex-direction:column;justify-content:center;align-items:center;min-height:58px;border:1px solid var(--line);padding:6px;font-size:11px;gap:3px;white-space:nowrap}
+#sceneTypes span{font-size:24px;color:#a8db8b;line-height:1}
+.sceneGenerate{margin-top:10px}.sceneGenerate label{flex:1;font-size:11px}.sceneGenerate select{margin:2px 0 0}
+.sceneShelf{margin-top:8px}.sceneShelf select{flex:1;margin:0}.sceneShelf button,.sceneActions button{border:1px solid var(--line);font-size:11px}
+.scenePanel hr{border:0;border-top:1px solid var(--line);margin:13px 0}
+#sceneList{display:grid;grid-template-columns:1fr 1fr;gap:4px;max-height:106px;overflow-y:auto;margin:3px 0 10px}
+#sceneList button{border:1px solid var(--line);justify-content:flex-start;font-size:11px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+#sceneInspector{background:#262a2c;padding:10px;border-radius:9px}
+.sceneFields{display:grid;grid-template-columns:repeat(3,1fr);gap:6px}.sceneFields label{font-size:11px;color:var(--muted)}.sceneFields input,.sceneFields select{width:100%;box-sizing:border-box;margin:3px 0 0}
+#sceneDimensions{margin:9px 0}.sceneActions{flex-wrap:wrap}
+.sceneFoot{border-bottom:none;border-top:1px solid var(--line);justify-content:flex-end}.sceneFoot span{margin-right:auto}
+@media(max-width:900px){.sceneBody{grid-template-columns:1fr;height:auto}.sceneStage{height:480px}.scenePanel{overflow:visible}.sceneFoot{flex-wrap:wrap}}
+
+/* Override shared dialog form rules: buttons here are compact actions, not full-width confirms. */
+#sceneMaker .accent{width:auto;margin:0;flex:none}
+#sceneMaker .sceneGenerate .accent{margin-top:0;align-self:end}
+#sceneMaker .sceneGenerate label{flex:1;min-width:120px;margin:0}
+#sceneMaker .sceneHead h2{justify-content:flex-start;gap:5px}
+#sceneMaker .sceneHead h2 span{margin-left:6px}
+#sceneMaker .scenePanel label,#sceneMaker .sceneToolbar label{margin:0}
+#sceneMaker .sceneFields input[type=number]{border:1px solid #383940;background:#27282e;color:white;border-radius:6px;padding:8px;display:block}
+#sceneMaker .sceneFields input[type=color]{height:34px;padding:3px;background:#27282e;border-radius:6px}
+#sceneMaker .sceneFields select{padding:7px}
+#sceneMaker .scenePanel{padding:11px 15px}
+#sceneMaker #sceneTypes button{min-height:45px}
+#sceneMaker .scenePanel p{margin-bottom:7px}
+#sceneMaker .scenePanel hr{margin:8px 0}
+#sceneMaker #sceneList{max-height:82px}
+#sceneMaker .sceneFoot{padding:12px 19px}
+
+#sceneGroups{margin:0 0 10px;background:#151619;border-radius:8px;padding:4px}
+#sceneGroups button{flex:1;font-size:12px}
+#sceneGroups{flex-wrap:wrap}
+#sceneTypes .kotaMini{width:36px;height:36px;background-image:url('kota-atlas.webp');background-size:500% 400%;background-repeat:no-repeat}
+#kotaPicker[hidden]{display:none}
+#kotaPicker{display:block;margin:10px 0 7px}
+#kotaPicker select{width:100%;margin-top:4px}
+@media(max-width:680px){#sceneGroups button{flex-basis:21%}}
+#sceneKit{width:100%;margin:9px 0 10px;color:#cbfa93}
+#sceneTypes button[hidden],#sceneKit[hidden]{display:none}

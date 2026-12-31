@@ -1,0 +1,2991 @@
+{
+  "name": "JOJO MART - Kebun Belakang",
+  "aspect": "16:9",
+  "clips": [
+    {
+      "move": "idle",
+      "duration": 3,
+      "text": "",
+      "speaker": "none",
+      "mbah": "idle",
+      "jaka": "idle",
+      "extras": [
+        {
+          "base": "human@1",
+          "name": "Bang Narto",
+          "height": 100,
+          "build": 114,
+          "head": 104,
+          "eyeSize": 105,
+          "shape": "square",
+          "hair": "shortWork",
+          "hairColor": "#2f2425",
+          "brows": "thick",
+          "nose": "big",
+          "detail": "stache",
+          "outfit": "workShirt",
+          "action": "idle",
+          "rig": {
+            "skin": "#ce935f",
+            "shirt": "#8a804e",
+            "accent": "#383e35",
+            "hat": "none",
+            "x": 5.7,
+            "z": 3,
+            "yaw": 48,
+            "fx": "none",
+            "manpu": "none",
+            "prop": "none",
+            "bodyPose": "sitStool",
+            "emotion": "skeptical"
+          }
+        },
+        {
+          "base": "human@1",
+          "name": "Petani Baru",
+          "height": 105,
+          "build": 92,
+          "head": 94,
+          "eyeSize": 96,
+          "shape": "oval",
+          "hair": "part",
+          "hairColor": "#27252a",
+          "brows": "thick",
+          "nose": "small",
+          "detail": "none",
+          "outfit": "bib",
+          "action": "idle",
+          "rig": {
+            "skin": "#d99b68",
+            "shirt": "#bb8245",
+            "accent": "#4c7869",
+            "hat": "cap",
+            "prop": "none",
+            "x": 18.5,
+            "z": -0.6,
+            "yaw": 0,
+            "fx": "none",
+            "manpu": "none",
+            "emotion": "joy"
+          }
+        }
+      ],
+      "rig": {},
+      "voice": null,
+      "scenery": {
+        "ground": "grass",
+        "items": [
+          {
+            "type": "kios",
+            "variant": 0,
+            "color": "#12735f",
+            "x": 0,
+            "z": -3.6,
+            "yaw": 0,
+            "scale": 1
+          },
+          {
+            "type": "rakWarung",
+            "variant": 0,
+            "color": "#96543a",
+            "x": -4.33,
+            "z": -5.97,
+            "yaw": 0,
+            "scale": 1
+          },
+          {
+            "type": "rakWarung",
+            "variant": 1,
+            "color": "#356659",
+            "x": 0,
+            "z": -5.97,
+            "yaw": 0,
+            "scale": 1
+          },
+          {
+            "type": "rakWarung",
+            "variant": 2,
+            "color": "#703d31",
+            "x": 4.33,
+            "z": -5.97,
+            "yaw": 0,
+            "scale": 1
+          },
+          {
+            "type": "kulkas",
+            "variant": 0,
+            "color": "#e54441",
+            "x": 5.03,
+            "z": -1.94,
+            "yaw": -9,
+            "scale": 1
+          },
+          {
+            "type": "rakWarung",
+            "variant": 2,
+            "color": "#703d31",
+            "x": -5.43,
+            "z": -2.59,
+            "yaw": 77,
+            "scale": 0.88
+          },
+          {
+            "type": "etalase",
+            "variant": 0,
+            "color": "#2a8679",
+            "x": -0.45,
+            "z": 0.06,
+            "yaw": 0,
+            "scale": 1
+          },
+          {
+            "type": "stoples",
+            "variant": 0,
+            "color": "#e15f30",
+            "x": -2.65,
+            "z": 0.04,
+            "yaw": 0,
+            "scale": 1
+          },
+          {
+            "type": "stoples",
+            "variant": 2,
+            "color": "#a84fb5",
+            "x": 1.89,
+            "z": 0.05,
+            "yaw": 0,
+            "scale": 1
+          },
+          {
+            "type": "renceng",
+            "variant": 0,
+            "color": "#d74127",
+            "x": -3.48,
+            "z": 0.42,
+            "yaw": 0,
+            "scale": 1
+          },
+          {
+            "type": "renceng",
+            "variant": 1,
+            "color": "#339ba5",
+            "x": 3.46,
+            "z": 0.36,
+            "yaw": 0,
+            "scale": 1
+          },
+          {
+            "type": "galon",
+            "variant": 1,
+            "color": "#88af3a",
+            "x": -4.51,
+            "z": 1.16,
+            "yaw": 14,
+            "scale": 1
+          },
+          {
+            "type": "galon",
+            "variant": 0,
+            "color": "#399acb",
+            "x": 5,
+            "z": 1.44,
+            "yaw": -11,
+            "scale": 1
+          },
+          {
+            "type": "galon",
+            "variant": 2,
+            "color": "#d89654",
+            "x": -5.48,
+            "z": -0.27,
+            "yaw": 0,
+            "scale": 1
+          },
+          {
+            "type": "pelataran",
+            "variant": 0,
+            "color": "#aa8b71",
+            "x": 0,
+            "z": 1.6,
+            "yaw": 0,
+            "scale": 1
+          },
+          {
+            "type": "pelataran",
+            "variant": 2,
+            "color": "#98826c",
+            "x": 0,
+            "z": 7,
+            "yaw": 0,
+            "scale": 1.12
+          },
+          {
+            "type": "kotaJalan",
+            "variant": 0,
+            "color": "#464654",
+            "x": 0,
+            "z": 17,
+            "yaw": 0,
+            "scale": 1
+          },
+          {
+            "type": "kotaJalan",
+            "variant": 0,
+            "color": "#464654",
+            "x": 16,
+            "z": 17,
+            "yaw": 0,
+            "scale": 1
+          },
+          {
+            "type": "kotaJalan",
+            "variant": 0,
+            "color": "#464654",
+            "x": -16,
+            "z": 17,
+            "yaw": 0,
+            "scale": 1
+          },
+          {
+            "type": "kotaTrotoar",
+            "variant": 0,
+            "color": "#b9aa98",
+            "x": 0,
+            "z": 8.4,
+            "yaw": 0,
+            "scale": 1
+          },
+          {
+            "type": "kotaTrotoar",
+            "variant": 2,
+            "color": "#9697aa",
+            "x": 16,
+            "z": 8.4,
+            "yaw": 0,
+            "scale": 1
+          },
+          {
+            "type": "kotaTrotoar",
+            "variant": 1,
+            "color": "#988989",
+            "x": -16,
+            "z": 8.4,
+            "yaw": 0,
+            "scale": 1
+          },
+          {
+            "type": "storyHouse",
+            "variant": 1,
+            "color": "#c6b296",
+            "x": -14,
+            "z": -6,
+            "yaw": 0,
+            "scale": 1.05
+          },
+          {
+            "type": "tree",
+            "variant": 2,
+            "color": "#a7a053",
+            "x": -12,
+            "z": -15,
+            "yaw": 0,
+            "scale": 0.8
+          },
+          {
+            "type": "tree",
+            "variant": 0,
+            "color": "#608e47",
+            "x": -18,
+            "z": -19,
+            "yaw": 0,
+            "scale": 1
+          },
+          {
+            "type": "kotaHunian",
+            "variant": 1,
+            "color": "#b97965",
+            "x": -23,
+            "z": -7,
+            "yaw": 0,
+            "scale": 1
+          },
+          {
+            "type": "kotaRusun",
+            "variant": 1,
+            "color": "#47948b",
+            "x": -21,
+            "z": -21,
+            "yaw": 0,
+            "scale": 0.72
+          },
+          {
+            "type": "kotaHunian",
+            "variant": 0,
+            "color": "#efbe83",
+            "x": -9,
+            "z": -23,
+            "yaw": 0,
+            "scale": 0.84
+          },
+          {
+            "type": "farmMeadow",
+            "variant": 0,
+            "color": "#82a74f",
+            "x": 19,
+            "z": -8,
+            "yaw": 0,
+            "scale": 1
+          },
+          {
+            "type": "farmPath",
+            "variant": 0,
+            "color": "#c4a274",
+            "x": 18.5,
+            "z": -7,
+            "yaw": 0,
+            "scale": 0.92
+          },
+          {
+            "type": "farmPath",
+            "variant": 0,
+            "color": "#c4a274",
+            "x": 16.1,
+            "z": 7.5,
+            "yaw": 90,
+            "scale": 0.62
+          },
+          {
+            "type": "storyHouse",
+            "variant": 0,
+            "color": "#a7aa91",
+            "x": 0,
+            "z": -19.1,
+            "yaw": 0,
+            "scale": 1.04
+          },
+          {
+            "type": "farmCoop",
+            "variant": 1,
+            "color": "#86694b",
+            "x": 7.5,
+            "z": -23,
+            "yaw": 0,
+            "scale": 0.88
+          },
+          {
+            "type": "farmWell",
+            "variant": 0,
+            "color": "#a2a093",
+            "x": 7.6,
+            "z": -15,
+            "yaw": 0,
+            "scale": 0.9
+          },
+          {
+            "type": "farmBed",
+            "variant": 0,
+            "color": "#8b8854",
+            "x": 13,
+            "z": -7.9,
+            "yaw": 0,
+            "scale": 1
+          },
+          {
+            "type": "farmBed",
+            "variant": 0,
+            "color": "#8b8854",
+            "x": 24,
+            "z": -7.9,
+            "yaw": 0,
+            "scale": 1
+          },
+          {
+            "type": "farmBed",
+            "variant": 0,
+            "color": "#8b8854",
+            "x": 13,
+            "z": 2.3,
+            "yaw": 0,
+            "scale": 1
+          },
+          {
+            "type": "farmBed",
+            "variant": 0,
+            "color": "#8b8854",
+            "x": 24,
+            "z": 2.3,
+            "yaw": 0,
+            "scale": 1
+          },
+          {
+            "type": "farmBed",
+            "variant": 0,
+            "color": "#8b8854",
+            "x": 13,
+            "z": -18.1,
+            "yaw": 0,
+            "scale": 1
+          },
+          {
+            "type": "farmBed",
+            "variant": 0,
+            "color": "#8b8854",
+            "x": 24,
+            "z": -18.1,
+            "yaw": 0,
+            "scale": 1
+          },
+          {
+            "type": "farmPond",
+            "variant": 0,
+            "color": "#4d9aaa",
+            "x": 17.8,
+            "z": -24,
+            "yaw": 0,
+            "scale": 0.72
+          },
+          {
+            "type": "farmScarecrow",
+            "variant": 0,
+            "color": "#507b9e",
+            "x": 17.9,
+            "z": -12.8,
+            "yaw": 0,
+            "scale": 0.85
+          },
+          {
+            "type": "farmBasket",
+            "variant": 0,
+            "color": "#b38a52",
+            "x": 16.8,
+            "z": -0.5,
+            "yaw": 0,
+            "scale": 0.83
+          },
+          {
+            "type": "farmToolRack",
+            "variant": 0,
+            "color": "#b28a62",
+            "x": 7.4,
+            "z": -9.7,
+            "yaw": 0,
+            "scale": 0.87
+          },
+          {
+            "type": "farmGrave",
+            "variant": 1,
+            "color": "#96948a",
+            "x": -6.7,
+            "z": -13.3,
+            "yaw": 0,
+            "scale": 0.78
+          },
+          {
+            "type": "fence",
+            "variant": 0,
+            "color": "#ba8a5e",
+            "x": 7.9,
+            "z": -2.9,
+            "yaw": 90,
+            "scale": 0.9
+          },
+          {
+            "type": "fence",
+            "variant": 0,
+            "color": "#ba8a5e",
+            "x": 7.9,
+            "z": -8.9,
+            "yaw": 90,
+            "scale": 0.9
+          },
+          {
+            "type": "fence",
+            "variant": 0,
+            "color": "#ba8a5e",
+            "x": 7.9,
+            "z": -14.9,
+            "yaw": 90,
+            "scale": 0.9
+          },
+          {
+            "type": "tree",
+            "variant": 0,
+            "color": "#608e47",
+            "x": 24,
+            "z": -24,
+            "yaw": 0,
+            "scale": 0.77
+          },
+          {
+            "type": "bush",
+            "variant": 1,
+            "color": "#8e9c57",
+            "x": 8.3,
+            "z": -10.5,
+            "yaw": 0,
+            "scale": 0.66
+          },
+          {
+            "type": "bush",
+            "variant": 0,
+            "color": "#609b4d",
+            "x": 23.9,
+            "z": 7.5,
+            "yaw": 0,
+            "scale": 0.55
+          },
+          {
+            "type": "tree",
+            "variant": 2,
+            "color": "#a7a053",
+            "x": -24,
+            "z": 3,
+            "yaw": 0,
+            "scale": 0.68
+          },
+          {
+            "type": "tree",
+            "variant": 0,
+            "color": "#608e47",
+            "x": -22,
+            "z": 3.6,
+            "yaw": 0,
+            "scale": 0.72
+          },
+          {
+            "type": "bush",
+            "variant": 1,
+            "color": "#8e9c57",
+            "x": -20,
+            "z": 6.9,
+            "yaw": 0,
+            "scale": 0.65
+          },
+          {
+            "type": "baksoStool",
+            "variant": 0,
+            "color": "#759b72",
+            "x": 5.7,
+            "z": 3,
+            "yaw": 48,
+            "scale": 1
+          },
+          {
+            "type": "baksoTeaTable",
+            "variant": 0,
+            "color": "#8d6d4e",
+            "x": 7.4,
+            "z": 3.8,
+            "yaw": 0,
+            "scale": 0.8
+          }
+        ]
+      },
+      "set": "customworld",
+      "follow": "none",
+      "pov": "establishing",
+      "povActor": "guest0",
+      "face": "auto",
+      "power": 1,
+      "speed": 1,
+      "cam": "custom",
+      "travel": "still",
+      "zoom": 0.65,
+      "lift": 0,
+      "pitch": 20,
+      "angle": -17,
+      "cinemaLook": "classic",
+      "cinemaStrength": 0.75,
+      "bg": "#ffdfbc",
+      "captions": false
+    },
+    {
+      "move": "idle",
+      "duration": 3,
+      "text": "",
+      "speaker": "none",
+      "mbah": "idle",
+      "jaka": "idle",
+      "extras": [
+        {
+          "base": "human@1",
+          "name": "Bang Narto",
+          "height": 100,
+          "build": 114,
+          "head": 104,
+          "eyeSize": 105,
+          "shape": "square",
+          "hair": "shortWork",
+          "hairColor": "#2f2425",
+          "brows": "thick",
+          "nose": "big",
+          "detail": "stache",
+          "outfit": "workShirt",
+          "action": "idle",
+          "rig": {
+            "skin": "#ce935f",
+            "shirt": "#8a804e",
+            "accent": "#383e35",
+            "hat": "none",
+            "x": 5.7,
+            "z": 3,
+            "yaw": 48,
+            "fx": "none",
+            "manpu": "none",
+            "prop": "none",
+            "bodyPose": "sitStool",
+            "emotion": "skeptical"
+          }
+        },
+        {
+          "base": "human@1",
+          "name": "Petani Baru",
+          "height": 105,
+          "build": 92,
+          "head": 94,
+          "eyeSize": 96,
+          "shape": "oval",
+          "hair": "part",
+          "hairColor": "#27252a",
+          "brows": "thick",
+          "nose": "small",
+          "detail": "none",
+          "outfit": "bib",
+          "action": "idle",
+          "rig": {
+            "skin": "#d99b68",
+            "shirt": "#bb8245",
+            "accent": "#4c7869",
+            "hat": "cap",
+            "prop": "none",
+            "x": 18.5,
+            "z": -0.6,
+            "yaw": 0,
+            "fx": "none",
+            "manpu": "none",
+            "emotion": "joy"
+          }
+        }
+      ],
+      "rig": {},
+      "voice": null,
+      "scenery": {
+        "ground": "grass",
+        "items": [
+          {
+            "type": "kios",
+            "variant": 0,
+            "color": "#12735f",
+            "x": 0,
+            "z": -3.6,
+            "yaw": 0,
+            "scale": 1
+          },
+          {
+            "type": "rakWarung",
+            "variant": 0,
+            "color": "#96543a",
+            "x": -4.33,
+            "z": -5.97,
+            "yaw": 0,
+            "scale": 1
+          },
+          {
+            "type": "rakWarung",
+            "variant": 1,
+            "color": "#356659",
+            "x": 0,
+            "z": -5.97,
+            "yaw": 0,
+            "scale": 1
+          },
+          {
+            "type": "rakWarung",
+            "variant": 2,
+            "color": "#703d31",
+            "x": 4.33,
+            "z": -5.97,
+            "yaw": 0,
+            "scale": 1
+          },
+          {
+            "type": "kulkas",
+            "variant": 0,
+            "color": "#e54441",
+            "x": 5.03,
+            "z": -1.94,
+            "yaw": -9,
+            "scale": 1
+          },
+          {
+            "type": "rakWarung",
+            "variant": 2,
+            "color": "#703d31",
+            "x": -5.43,
+            "z": -2.59,
+            "yaw": 77,
+            "scale": 0.88
+          },
+          {
+            "type": "etalase",
+            "variant": 0,
+            "color": "#2a8679",
+            "x": -0.45,
+            "z": 0.06,
+            "yaw": 0,
+            "scale": 1
+          },
+          {
+            "type": "stoples",
+            "variant": 0,
+            "color": "#e15f30",
+            "x": -2.65,
+            "z": 0.04,
+            "yaw": 0,
+            "scale": 1
+          },
+          {
+            "type": "stoples",
+            "variant": 2,
+            "color": "#a84fb5",
+            "x": 1.89,
+            "z": 0.05,
+            "yaw": 0,
+            "scale": 1
+          },
+          {
+            "type": "renceng",
+            "variant": 0,
+            "color": "#d74127",
+            "x": -3.48,
+            "z": 0.42,
+            "yaw": 0,
+            "scale": 1
+          },
+          {
+            "type": "renceng",
+            "variant": 1,
+            "color": "#339ba5",
+            "x": 3.46,
+            "z": 0.36,
+            "yaw": 0,
+            "scale": 1
+          },
+          {
+            "type": "galon",
+            "variant": 1,
+            "color": "#88af3a",
+            "x": -4.51,
+            "z": 1.16,
+            "yaw": 14,
+            "scale": 1
+          },
+          {
+            "type": "galon",
+            "variant": 0,
+            "color": "#399acb",
+            "x": 5,
+            "z": 1.44,
+            "yaw": -11,
+            "scale": 1
+          },
+          {
+            "type": "galon",
+            "variant": 2,
+            "color": "#d89654",
+            "x": -5.48,
+            "z": -0.27,
+            "yaw": 0,
+            "scale": 1
+          },
+          {
+            "type": "pelataran",
+            "variant": 0,
+            "color": "#aa8b71",
+            "x": 0,
+            "z": 1.6,
+            "yaw": 0,
+            "scale": 1
+          },
+          {
+            "type": "pelataran",
+            "variant": 2,
+            "color": "#98826c",
+            "x": 0,
+            "z": 7,
+            "yaw": 0,
+            "scale": 1.12
+          },
+          {
+            "type": "kotaJalan",
+            "variant": 0,
+            "color": "#464654",
+            "x": 0,
+            "z": 17,
+            "yaw": 0,
+            "scale": 1
+          },
+          {
+            "type": "kotaJalan",
+            "variant": 0,
+            "color": "#464654",
+            "x": 16,
+            "z": 17,
+            "yaw": 0,
+            "scale": 1
+          },
+          {
+            "type": "kotaJalan",
+            "variant": 0,
+            "color": "#464654",
+            "x": -16,
+            "z": 17,
+            "yaw": 0,
+            "scale": 1
+          },
+          {
+            "type": "kotaTrotoar",
+            "variant": 0,
+            "color": "#b9aa98",
+            "x": 0,
+            "z": 8.4,
+            "yaw": 0,
+            "scale": 1
+          },
+          {
+            "type": "kotaTrotoar",
+            "variant": 2,
+            "color": "#9697aa",
+            "x": 16,
+            "z": 8.4,
+            "yaw": 0,
+            "scale": 1
+          },
+          {
+            "type": "kotaTrotoar",
+            "variant": 1,
+            "color": "#988989",
+            "x": -16,
+            "z": 8.4,
+            "yaw": 0,
+            "scale": 1
+          },
+          {
+            "type": "storyHouse",
+            "variant": 1,
+            "color": "#c6b296",
+            "x": -14,
+            "z": -6,
+            "yaw": 0,
+            "scale": 1.05
+          },
+          {
+            "type": "tree",
+            "variant": 2,
+            "color": "#a7a053",
+            "x": -12,
+            "z": -15,
+            "yaw": 0,
+            "scale": 0.8
+          },
+          {
+            "type": "tree",
+            "variant": 0,
+            "color": "#608e47",
+            "x": -18,
+            "z": -19,
+            "yaw": 0,
+            "scale": 1
+          },
+          {
+            "type": "kotaHunian",
+            "variant": 1,
+            "color": "#b97965",
+            "x": -23,
+            "z": -7,
+            "yaw": 0,
+            "scale": 1
+          },
+          {
+            "type": "kotaRusun",
+            "variant": 1,
+            "color": "#47948b",
+            "x": -21,
+            "z": -21,
+            "yaw": 0,
+            "scale": 0.72
+          },
+          {
+            "type": "kotaHunian",
+            "variant": 0,
+            "color": "#efbe83",
+            "x": -9,
+            "z": -23,
+            "yaw": 0,
+            "scale": 0.84
+          },
+          {
+            "type": "farmMeadow",
+            "variant": 0,
+            "color": "#82a74f",
+            "x": 19,
+            "z": -8,
+            "yaw": 0,
+            "scale": 1
+          },
+          {
+            "type": "farmPath",
+            "variant": 0,
+            "color": "#c4a274",
+            "x": 18.5,
+            "z": -7,
+            "yaw": 0,
+            "scale": 0.92
+          },
+          {
+            "type": "farmPath",
+            "variant": 0,
+            "color": "#c4a274",
+            "x": 16.1,
+            "z": 7.5,
+            "yaw": 90,
+            "scale": 0.62
+          },
+          {
+            "type": "storyHouse",
+            "variant": 0,
+            "color": "#a7aa91",
+            "x": 0,
+            "z": -19.1,
+            "yaw": 0,
+            "scale": 1.04
+          },
+          {
+            "type": "farmCoop",
+            "variant": 1,
+            "color": "#86694b",
+            "x": 7.5,
+            "z": -23,
+            "yaw": 0,
+            "scale": 0.88
+          },
+          {
+            "type": "farmWell",
+            "variant": 0,
+            "color": "#a2a093",
+            "x": 7.6,
+            "z": -15,
+            "yaw": 0,
+            "scale": 0.9
+          },
+          {
+            "type": "farmBed",
+            "variant": 1,
+            "color": "#87573b",
+            "x": 13,
+            "z": -7.9,
+            "yaw": 0,
+            "scale": 1
+          },
+          {
+            "type": "farmBed",
+            "variant": 1,
+            "color": "#87573b",
+            "x": 24,
+            "z": -7.9,
+            "yaw": 0,
+            "scale": 1
+          },
+          {
+            "type": "farmBed",
+            "variant": 1,
+            "color": "#87573b",
+            "x": 13,
+            "z": 2.3,
+            "yaw": 0,
+            "scale": 1
+          },
+          {
+            "type": "farmBed",
+            "variant": 1,
+            "color": "#87573b",
+            "x": 24,
+            "z": 2.3,
+            "yaw": 0,
+            "scale": 1
+          },
+          {
+            "type": "farmBed",
+            "variant": 1,
+            "color": "#87573b",
+            "x": 13,
+            "z": -18.1,
+            "yaw": 0,
+            "scale": 1
+          },
+          {
+            "type": "farmBed",
+            "variant": 1,
+            "color": "#87573b",
+            "x": 24,
+            "z": -18.1,
+            "yaw": 0,
+            "scale": 1
+          },
+          {
+            "type": "farmPond",
+            "variant": 0,
+            "color": "#4d9aaa",
+            "x": 17.8,
+            "z": -24,
+            "yaw": 0,
+            "scale": 0.72
+          },
+          {
+            "type": "farmScarecrow",
+            "variant": 0,
+            "color": "#507b9e",
+            "x": 17.9,
+            "z": -12.8,
+            "yaw": 0,
+            "scale": 0.85
+          },
+          {
+            "type": "farmBasket",
+            "variant": 0,
+            "color": "#b38a52",
+            "x": 16.8,
+            "z": -0.5,
+            "yaw": 0,
+            "scale": 0.83
+          },
+          {
+            "type": "farmToolRack",
+            "variant": 0,
+            "color": "#b28a62",
+            "x": 7.4,
+            "z": -9.7,
+            "yaw": 0,
+            "scale": 0.87
+          },
+          {
+            "type": "farmGrave",
+            "variant": 1,
+            "color": "#96948a",
+            "x": -6.7,
+            "z": -13.3,
+            "yaw": 0,
+            "scale": 0.78
+          },
+          {
+            "type": "fence",
+            "variant": 0,
+            "color": "#ba8a5e",
+            "x": 7.9,
+            "z": -2.9,
+            "yaw": 90,
+            "scale": 0.9
+          },
+          {
+            "type": "fence",
+            "variant": 0,
+            "color": "#ba8a5e",
+            "x": 7.9,
+            "z": -8.9,
+            "yaw": 90,
+            "scale": 0.9
+          },
+          {
+            "type": "fence",
+            "variant": 0,
+            "color": "#ba8a5e",
+            "x": 7.9,
+            "z": -14.9,
+            "yaw": 90,
+            "scale": 0.9
+          },
+          {
+            "type": "tree",
+            "variant": 0,
+            "color": "#608e47",
+            "x": 24,
+            "z": -24,
+            "yaw": 0,
+            "scale": 0.77
+          },
+          {
+            "type": "bush",
+            "variant": 1,
+            "color": "#8e9c57",
+            "x": 8.3,
+            "z": -10.5,
+            "yaw": 0,
+            "scale": 0.66
+          },
+          {
+            "type": "bush",
+            "variant": 0,
+            "color": "#609b4d",
+            "x": 23.9,
+            "z": 7.5,
+            "yaw": 0,
+            "scale": 0.55
+          },
+          {
+            "type": "tree",
+            "variant": 2,
+            "color": "#a7a053",
+            "x": -24,
+            "z": 3,
+            "yaw": 0,
+            "scale": 0.68
+          },
+          {
+            "type": "tree",
+            "variant": 0,
+            "color": "#608e47",
+            "x": -22,
+            "z": 3.6,
+            "yaw": 0,
+            "scale": 0.72
+          },
+          {
+            "type": "bush",
+            "variant": 1,
+            "color": "#8e9c57",
+            "x": -20,
+            "z": 6.9,
+            "yaw": 0,
+            "scale": 0.65
+          },
+          {
+            "type": "baksoStool",
+            "variant": 0,
+            "color": "#759b72",
+            "x": 5.7,
+            "z": 3,
+            "yaw": 48,
+            "scale": 1
+          },
+          {
+            "type": "baksoTeaTable",
+            "variant": 0,
+            "color": "#8d6d4e",
+            "x": 7.4,
+            "z": 3.8,
+            "yaw": 0,
+            "scale": 0.8
+          }
+        ]
+      },
+      "set": "customworld",
+      "follow": "none",
+      "pov": "establishing",
+      "povActor": "guest0",
+      "face": "auto",
+      "power": 1,
+      "speed": 1,
+      "cam": "custom",
+      "travel": "still",
+      "zoom": 0.65,
+      "lift": 0,
+      "pitch": 20,
+      "angle": -17,
+      "cinemaLook": "classic",
+      "cinemaStrength": 0.75,
+      "bg": "#ffdfbc",
+      "captions": false
+    },
+    {
+      "move": "idle",
+      "duration": 3,
+      "text": "",
+      "speaker": "none",
+      "mbah": "idle",
+      "jaka": "idle",
+      "extras": [
+        {
+          "base": "human@1",
+          "name": "Bang Narto",
+          "height": 100,
+          "build": 114,
+          "head": 104,
+          "eyeSize": 105,
+          "shape": "square",
+          "hair": "shortWork",
+          "hairColor": "#2f2425",
+          "brows": "thick",
+          "nose": "big",
+          "detail": "stache",
+          "outfit": "workShirt",
+          "action": "idle",
+          "rig": {
+            "skin": "#ce935f",
+            "shirt": "#8a804e",
+            "accent": "#383e35",
+            "hat": "none",
+            "x": 5.7,
+            "z": 3,
+            "yaw": 48,
+            "fx": "none",
+            "manpu": "none",
+            "prop": "none",
+            "bodyPose": "sitStool",
+            "emotion": "skeptical"
+          }
+        },
+        {
+          "base": "human@1",
+          "name": "Petani Baru",
+          "height": 105,
+          "build": 92,
+          "head": 94,
+          "eyeSize": 96,
+          "shape": "oval",
+          "hair": "part",
+          "hairColor": "#27252a",
+          "brows": "thick",
+          "nose": "small",
+          "detail": "none",
+          "outfit": "bib",
+          "action": "idle",
+          "rig": {
+            "skin": "#d99b68",
+            "shirt": "#bb8245",
+            "accent": "#4c7869",
+            "hat": "cap",
+            "prop": "none",
+            "x": 18.5,
+            "z": -0.6,
+            "yaw": 0,
+            "fx": "none",
+            "manpu": "none",
+            "emotion": "joy"
+          }
+        }
+      ],
+      "rig": {},
+      "voice": null,
+      "scenery": {
+        "ground": "grass",
+        "items": [
+          {
+            "type": "kios",
+            "variant": 0,
+            "color": "#12735f",
+            "x": 0,
+            "z": -3.6,
+            "yaw": 0,
+            "scale": 1
+          },
+          {
+            "type": "rakWarung",
+            "variant": 0,
+            "color": "#96543a",
+            "x": -4.33,
+            "z": -5.97,
+            "yaw": 0,
+            "scale": 1
+          },
+          {
+            "type": "rakWarung",
+            "variant": 1,
+            "color": "#356659",
+            "x": 0,
+            "z": -5.97,
+            "yaw": 0,
+            "scale": 1
+          },
+          {
+            "type": "rakWarung",
+            "variant": 2,
+            "color": "#703d31",
+            "x": 4.33,
+            "z": -5.97,
+            "yaw": 0,
+            "scale": 1
+          },
+          {
+            "type": "kulkas",
+            "variant": 0,
+            "color": "#e54441",
+            "x": 5.03,
+            "z": -1.94,
+            "yaw": -9,
+            "scale": 1
+          },
+          {
+            "type": "rakWarung",
+            "variant": 2,
+            "color": "#703d31",
+            "x": -5.43,
+            "z": -2.59,
+            "yaw": 77,
+            "scale": 0.88
+          },
+          {
+            "type": "etalase",
+            "variant": 0,
+            "color": "#2a8679",
+            "x": -0.45,
+            "z": 0.06,
+            "yaw": 0,
+            "scale": 1
+          },
+          {
+            "type": "stoples",
+            "variant": 0,
+            "color": "#e15f30",
+            "x": -2.65,
+            "z": 0.04,
+            "yaw": 0,
+            "scale": 1
+          },
+          {
+            "type": "stoples",
+            "variant": 2,
+            "color": "#a84fb5",
+            "x": 1.89,
+            "z": 0.05,
+            "yaw": 0,
+            "scale": 1
+          },
+          {
+            "type": "renceng",
+            "variant": 0,
+            "color": "#d74127",
+            "x": -3.48,
+            "z": 0.42,
+            "yaw": 0,
+            "scale": 1
+          },
+          {
+            "type": "renceng",
+            "variant": 1,
+            "color": "#339ba5",
+            "x": 3.46,
+            "z": 0.36,
+            "yaw": 0,
+            "scale": 1
+          },
+          {
+            "type": "galon",
+            "variant": 1,
+            "color": "#88af3a",
+            "x": -4.51,
+            "z": 1.16,
+            "yaw": 14,
+            "scale": 1
+          },
+          {
+            "type": "galon",
+            "variant": 0,
+            "color": "#399acb",
+            "x": 5,
+            "z": 1.44,
+            "yaw": -11,
+            "scale": 1
+          },
+          {
+            "type": "galon",
+            "variant": 2,
+            "color": "#d89654",
+            "x": -5.48,
+            "z": -0.27,
+            "yaw": 0,
+            "scale": 1
+          },
+          {
+            "type": "pelataran",
+            "variant": 0,
+            "color": "#aa8b71",
+            "x": 0,
+            "z": 1.6,
+            "yaw": 0,
+            "scale": 1
+          },
+          {
+            "type": "pelataran",
+            "variant": 2,
+            "color": "#98826c",
+            "x": 0,
+            "z": 7,
+            "yaw": 0,
+            "scale": 1.12
+          },
+          {
+            "type": "kotaJalan",
+            "variant": 0,
+            "color": "#464654",
+            "x": 0,
+            "z": 17,
+            "yaw": 0,
+            "scale": 1
+          },
+          {
+            "type": "kotaJalan",
+            "variant": 0,
+            "color": "#464654",
+            "x": 16,
+            "z": 17,
+            "yaw": 0,
+            "scale": 1
+          },
+          {
+            "type": "kotaJalan",
+            "variant": 0,
+            "color": "#464654",
+            "x": -16,
+            "z": 17,
+            "yaw": 0,
+            "scale": 1
+          },
+          {
+            "type": "kotaTrotoar",
+            "variant": 0,
+            "color": "#b9aa98",
+            "x": 0,
+            "z": 8.4,
+            "yaw": 0,
+            "scale": 1
+          },
+          {
+            "type": "kotaTrotoar",
+            "variant": 2,
+            "color": "#9697aa",
+            "x": 16,
+            "z": 8.4,
+            "yaw": 0,
+            "scale": 1
+          },
+          {
+            "type": "kotaTrotoar",
+            "variant": 1,
+            "color": "#988989",
+            "x": -16,
+            "z": 8.4,
+            "yaw": 0,
+            "scale": 1
+          },
+          {
+            "type": "storyHouse",
+            "variant": 1,
+            "color": "#c6b296",
+            "x": -14,
+            "z": -6,
+            "yaw": 0,
+            "scale": 1.05
+          },
+          {
+            "type": "tree",
+            "variant": 2,
+            "color": "#a7a053",
+            "x": -12,
+            "z": -15,
+            "yaw": 0,
+            "scale": 0.8
+          },
+          {
+            "type": "tree",
+            "variant": 0,
+            "color": "#608e47",
+            "x": -18,
+            "z": -19,
+            "yaw": 0,
+            "scale": 1
+          },
+          {
+            "type": "kotaHunian",
+            "variant": 1,
+            "color": "#b97965",
+            "x": -23,
+            "z": -7,
+            "yaw": 0,
+            "scale": 1
+          },
+          {
+            "type": "kotaRusun",
+            "variant": 1,
+            "color": "#47948b",
+            "x": -21,
+            "z": -21,
+            "yaw": 0,
+            "scale": 0.72
+          },
+          {
+            "type": "kotaHunian",
+            "variant": 0,
+            "color": "#efbe83",
+            "x": -9,
+            "z": -23,
+            "yaw": 0,
+            "scale": 0.84
+          },
+          {
+            "type": "farmMeadow",
+            "variant": 0,
+            "color": "#82a74f",
+            "x": 19,
+            "z": -8,
+            "yaw": 0,
+            "scale": 1
+          },
+          {
+            "type": "farmPath",
+            "variant": 0,
+            "color": "#c4a274",
+            "x": 18.5,
+            "z": -7,
+            "yaw": 0,
+            "scale": 0.92
+          },
+          {
+            "type": "farmPath",
+            "variant": 0,
+            "color": "#c4a274",
+            "x": 16.1,
+            "z": 7.5,
+            "yaw": 90,
+            "scale": 0.62
+          },
+          {
+            "type": "storyHouse",
+            "variant": 0,
+            "color": "#a7aa91",
+            "x": 0,
+            "z": -19.1,
+            "yaw": 0,
+            "scale": 1.04
+          },
+          {
+            "type": "farmCoop",
+            "variant": 1,
+            "color": "#86694b",
+            "x": 7.5,
+            "z": -23,
+            "yaw": 0,
+            "scale": 0.88
+          },
+          {
+            "type": "farmWell",
+            "variant": 0,
+            "color": "#a2a093",
+            "x": 7.6,
+            "z": -15,
+            "yaw": 0,
+            "scale": 0.9
+          },
+          {
+            "type": "farmBed",
+            "variant": 2,
+            "color": "#87573b",
+            "x": 13,
+            "z": -7.9,
+            "yaw": 0,
+            "scale": 1
+          },
+          {
+            "type": "farmBed",
+            "variant": 2,
+            "color": "#87573b",
+            "x": 24,
+            "z": -7.9,
+            "yaw": 0,
+            "scale": 1
+          },
+          {
+            "type": "farmBed",
+            "variant": 2,
+            "color": "#87573b",
+            "x": 13,
+            "z": 2.3,
+            "yaw": 0,
+            "scale": 1
+          },
+          {
+            "type": "farmBed",
+            "variant": 1,
+            "color": "#87573b",
+            "x": 24,
+            "z": 2.3,
+            "yaw": 0,
+            "scale": 1
+          },
+          {
+            "type": "farmBed",
+            "variant": 2,
+            "color": "#87573b",
+            "x": 13,
+            "z": -18.1,
+            "yaw": 0,
+            "scale": 1
+          },
+          {
+            "type": "farmBed",
+            "variant": 1,
+            "color": "#87573b",
+            "x": 24,
+            "z": -18.1,
+            "yaw": 0,
+            "scale": 1
+          },
+          {
+            "type": "farmPond",
+            "variant": 0,
+            "color": "#4d9aaa",
+            "x": 17.8,
+            "z": -24,
+            "yaw": 0,
+            "scale": 0.72
+          },
+          {
+            "type": "farmScarecrow",
+            "variant": 0,
+            "color": "#507b9e",
+            "x": 17.9,
+            "z": -12.8,
+            "yaw": 0,
+            "scale": 0.85
+          },
+          {
+            "type": "farmBasket",
+            "variant": 0,
+            "color": "#b38a52",
+            "x": 16.8,
+            "z": -0.5,
+            "yaw": 0,
+            "scale": 0.83
+          },
+          {
+            "type": "farmToolRack",
+            "variant": 0,
+            "color": "#b28a62",
+            "x": 7.4,
+            "z": -9.7,
+            "yaw": 0,
+            "scale": 0.87
+          },
+          {
+            "type": "farmGrave",
+            "variant": 1,
+            "color": "#96948a",
+            "x": -6.7,
+            "z": -13.3,
+            "yaw": 0,
+            "scale": 0.78
+          },
+          {
+            "type": "fence",
+            "variant": 0,
+            "color": "#ba8a5e",
+            "x": 7.9,
+            "z": -2.9,
+            "yaw": 90,
+            "scale": 0.9
+          },
+          {
+            "type": "fence",
+            "variant": 0,
+            "color": "#ba8a5e",
+            "x": 7.9,
+            "z": -8.9,
+            "yaw": 90,
+            "scale": 0.9
+          },
+          {
+            "type": "fence",
+            "variant": 0,
+            "color": "#ba8a5e",
+            "x": 7.9,
+            "z": -14.9,
+            "yaw": 90,
+            "scale": 0.9
+          },
+          {
+            "type": "tree",
+            "variant": 0,
+            "color": "#608e47",
+            "x": 24,
+            "z": -24,
+            "yaw": 0,
+            "scale": 0.77
+          },
+          {
+            "type": "bush",
+            "variant": 1,
+            "color": "#8e9c57",
+            "x": 8.3,
+            "z": -10.5,
+            "yaw": 0,
+            "scale": 0.66
+          },
+          {
+            "type": "bush",
+            "variant": 0,
+            "color": "#609b4d",
+            "x": 23.9,
+            "z": 7.5,
+            "yaw": 0,
+            "scale": 0.55
+          },
+          {
+            "type": "tree",
+            "variant": 2,
+            "color": "#a7a053",
+            "x": -24,
+            "z": 3,
+            "yaw": 0,
+            "scale": 0.68
+          },
+          {
+            "type": "tree",
+            "variant": 0,
+            "color": "#608e47",
+            "x": -22,
+            "z": 3.6,
+            "yaw": 0,
+            "scale": 0.72
+          },
+          {
+            "type": "bush",
+            "variant": 1,
+            "color": "#8e9c57",
+            "x": -20,
+            "z": 6.9,
+            "yaw": 0,
+            "scale": 0.65
+          },
+          {
+            "type": "baksoStool",
+            "variant": 0,
+            "color": "#759b72",
+            "x": 5.7,
+            "z": 3,
+            "yaw": 48,
+            "scale": 1
+          },
+          {
+            "type": "baksoTeaTable",
+            "variant": 0,
+            "color": "#8d6d4e",
+            "x": 7.4,
+            "z": 3.8,
+            "yaw": 0,
+            "scale": 0.8
+          }
+        ]
+      },
+      "set": "customworld",
+      "follow": "none",
+      "pov": "establishing",
+      "povActor": "guest0",
+      "face": "auto",
+      "power": 1,
+      "speed": 1,
+      "cam": "custom",
+      "travel": "still",
+      "zoom": 0.65,
+      "lift": 0,
+      "pitch": 20,
+      "angle": -17,
+      "cinemaLook": "classic",
+      "cinemaStrength": 0.75,
+      "bg": "#ffdfbc",
+      "captions": false
+    },
+    {
+      "move": "idle",
+      "duration": 3,
+      "text": "",
+      "speaker": "none",
+      "mbah": "idle",
+      "jaka": "idle",
+      "extras": [
+        {
+          "base": "human@1",
+          "name": "Bang Narto",
+          "height": 100,
+          "build": 114,
+          "head": 104,
+          "eyeSize": 105,
+          "shape": "square",
+          "hair": "shortWork",
+          "hairColor": "#2f2425",
+          "brows": "thick",
+          "nose": "big",
+          "detail": "stache",
+          "outfit": "workShirt",
+          "action": "idle",
+          "rig": {
+            "skin": "#ce935f",
+            "shirt": "#8a804e",
+            "accent": "#383e35",
+            "hat": "none",
+            "x": 5.7,
+            "z": 3,
+            "yaw": 48,
+            "fx": "none",
+            "manpu": "none",
+            "prop": "none",
+            "bodyPose": "sitStool",
+            "emotion": "skeptical"
+          }
+        },
+        {
+          "base": "human@1",
+          "name": "Petani Baru",
+          "height": 105,
+          "build": 92,
+          "head": 94,
+          "eyeSize": 96,
+          "shape": "oval",
+          "hair": "part",
+          "hairColor": "#27252a",
+          "brows": "thick",
+          "nose": "small",
+          "detail": "none",
+          "outfit": "bib",
+          "action": "idle",
+          "rig": {
+            "skin": "#d99b68",
+            "shirt": "#bb8245",
+            "accent": "#4c7869",
+            "hat": "cap",
+            "prop": "none",
+            "x": 18.5,
+            "z": -0.6,
+            "yaw": 0,
+            "fx": "none",
+            "manpu": "none",
+            "emotion": "joy"
+          }
+        }
+      ],
+      "rig": {},
+      "voice": null,
+      "scenery": {
+        "ground": "grass",
+        "items": [
+          {
+            "type": "kios",
+            "variant": 0,
+            "color": "#12735f",
+            "x": 0,
+            "z": -3.6,
+            "yaw": 0,
+            "scale": 1
+          },
+          {
+            "type": "rakWarung",
+            "variant": 0,
+            "color": "#96543a",
+            "x": -4.33,
+            "z": -5.97,
+            "yaw": 0,
+            "scale": 1
+          },
+          {
+            "type": "rakWarung",
+            "variant": 1,
+            "color": "#356659",
+            "x": 0,
+            "z": -5.97,
+            "yaw": 0,
+            "scale": 1
+          },
+          {
+            "type": "rakWarung",
+            "variant": 2,
+            "color": "#703d31",
+            "x": 4.33,
+            "z": -5.97,
+            "yaw": 0,
+            "scale": 1
+          },
+          {
+            "type": "kulkas",
+            "variant": 0,
+            "color": "#e54441",
+            "x": 5.03,
+            "z": -1.94,
+            "yaw": -9,
+            "scale": 1
+          },
+          {
+            "type": "rakWarung",
+            "variant": 2,
+            "color": "#703d31",
+            "x": -5.43,
+            "z": -2.59,
+            "yaw": 77,
+            "scale": 0.88
+          },
+          {
+            "type": "etalase",
+            "variant": 0,
+            "color": "#2a8679",
+            "x": -0.45,
+            "z": 0.06,
+            "yaw": 0,
+            "scale": 1
+          },
+          {
+            "type": "stoples",
+            "variant": 0,
+            "color": "#e15f30",
+            "x": -2.65,
+            "z": 0.04,
+            "yaw": 0,
+            "scale": 1
+          },
+          {
+            "type": "stoples",
+            "variant": 2,
+            "color": "#a84fb5",
+            "x": 1.89,
+            "z": 0.05,
+            "yaw": 0,
+            "scale": 1
+          },
+          {
+            "type": "renceng",
+            "variant": 0,
+            "color": "#d74127",
+            "x": -3.48,
+            "z": 0.42,
+            "yaw": 0,
+            "scale": 1
+          },
+          {
+            "type": "renceng",
+            "variant": 1,
+            "color": "#339ba5",
+            "x": 3.46,
+            "z": 0.36,
+            "yaw": 0,
+            "scale": 1
+          },
+          {
+            "type": "galon",
+            "variant": 1,
+            "color": "#88af3a",
+            "x": -4.51,
+            "z": 1.16,
+            "yaw": 14,
+            "scale": 1
+          },
+          {
+            "type": "galon",
+            "variant": 0,
+            "color": "#399acb",
+            "x": 5,
+            "z": 1.44,
+            "yaw": -11,
+            "scale": 1
+          },
+          {
+            "type": "galon",
+            "variant": 2,
+            "color": "#d89654",
+            "x": -5.48,
+            "z": -0.27,
+            "yaw": 0,
+            "scale": 1
+          },
+          {
+            "type": "pelataran",
+            "variant": 0,
+            "color": "#aa8b71",
+            "x": 0,
+            "z": 1.6,
+            "yaw": 0,
+            "scale": 1
+          },
+          {
+            "type": "pelataran",
+            "variant": 2,
+            "color": "#98826c",
+            "x": 0,
+            "z": 7,
+            "yaw": 0,
+            "scale": 1.12
+          },
+          {
+            "type": "kotaJalan",
+            "variant": 0,
+            "color": "#464654",
+            "x": 0,
+            "z": 17,
+            "yaw": 0,
+            "scale": 1
+          },
+          {
+            "type": "kotaJalan",
+            "variant": 0,
+            "color": "#464654",
+            "x": 16,
+            "z": 17,
+            "yaw": 0,
+            "scale": 1
+          },
+          {
+            "type": "kotaJalan",
+            "variant": 0,
+            "color": "#464654",
+            "x": -16,
+            "z": 17,
+            "yaw": 0,
+            "scale": 1
+          },
+          {
+            "type": "kotaTrotoar",
+            "variant": 0,
+            "color": "#b9aa98",
+            "x": 0,
+            "z": 8.4,
+            "yaw": 0,
+            "scale": 1
+          },
+          {
+            "type": "kotaTrotoar",
+            "variant": 2,
+            "color": "#9697aa",
+            "x": 16,
+            "z": 8.4,
+            "yaw": 0,
+            "scale": 1
+          },
+          {
+            "type": "kotaTrotoar",
+            "variant": 1,
+            "color": "#988989",
+            "x": -16,
+            "z": 8.4,
+            "yaw": 0,
+            "scale": 1
+          },
+          {
+            "type": "storyHouse",
+            "variant": 1,
+            "color": "#c6b296",
+            "x": -14,
+            "z": -6,
+            "yaw": 0,
+            "scale": 1.05
+          },
+          {
+            "type": "tree",
+            "variant": 2,
+            "color": "#a7a053",
+            "x": -12,
+            "z": -15,
+            "yaw": 0,
+            "scale": 0.8
+          },
+          {
+            "type": "tree",
+            "variant": 0,
+            "color": "#608e47",
+            "x": -18,
+            "z": -19,
+            "yaw": 0,
+            "scale": 1
+          },
+          {
+            "type": "kotaHunian",
+            "variant": 1,
+            "color": "#b97965",
+            "x": -23,
+            "z": -7,
+            "yaw": 0,
+            "scale": 1
+          },
+          {
+            "type": "kotaRusun",
+            "variant": 1,
+            "color": "#47948b",
+            "x": -21,
+            "z": -21,
+            "yaw": 0,
+            "scale": 0.72
+          },
+          {
+            "type": "kotaHunian",
+            "variant": 0,
+            "color": "#efbe83",
+            "x": -9,
+            "z": -23,
+            "yaw": 0,
+            "scale": 0.84
+          },
+          {
+            "type": "farmMeadow",
+            "variant": 0,
+            "color": "#82a74f",
+            "x": 19,
+            "z": -8,
+            "yaw": 0,
+            "scale": 1
+          },
+          {
+            "type": "farmPath",
+            "variant": 0,
+            "color": "#c4a274",
+            "x": 18.5,
+            "z": -7,
+            "yaw": 0,
+            "scale": 0.92
+          },
+          {
+            "type": "farmPath",
+            "variant": 0,
+            "color": "#c4a274",
+            "x": 16.1,
+            "z": 7.5,
+            "yaw": 90,
+            "scale": 0.62
+          },
+          {
+            "type": "storyHouse",
+            "variant": 0,
+            "color": "#a7aa91",
+            "x": 0,
+            "z": -19.1,
+            "yaw": 0,
+            "scale": 1.04
+          },
+          {
+            "type": "farmCoop",
+            "variant": 1,
+            "color": "#86694b",
+            "x": 7.5,
+            "z": -23,
+            "yaw": 0,
+            "scale": 0.88
+          },
+          {
+            "type": "farmWell",
+            "variant": 0,
+            "color": "#a2a093",
+            "x": 7.6,
+            "z": -15,
+            "yaw": 0,
+            "scale": 0.9
+          },
+          {
+            "type": "farmBed",
+            "variant": 3,
+            "color": "#87573b",
+            "x": 13,
+            "z": -7.9,
+            "yaw": 0,
+            "scale": 1
+          },
+          {
+            "type": "farmBed",
+            "variant": 4,
+            "color": "#87573b",
+            "x": 24,
+            "z": -7.9,
+            "yaw": 0,
+            "scale": 1
+          },
+          {
+            "type": "farmBed",
+            "variant": 5,
+            "color": "#87573b",
+            "x": 13,
+            "z": 2.3,
+            "yaw": 0,
+            "scale": 1
+          },
+          {
+            "type": "farmBed",
+            "variant": 3,
+            "color": "#87573b",
+            "x": 24,
+            "z": 2.3,
+            "yaw": 0,
+            "scale": 1
+          },
+          {
+            "type": "farmBed",
+            "variant": 4,
+            "color": "#87573b",
+            "x": 13,
+            "z": -18.1,
+            "yaw": 0,
+            "scale": 1
+          },
+          {
+            "type": "farmBed",
+            "variant": 5,
+            "color": "#87573b",
+            "x": 24,
+            "z": -18.1,
+            "yaw": 0,
+            "scale": 1
+          },
+          {
+            "type": "farmPond",
+            "variant": 0,
+            "color": "#4d9aaa",
+            "x": 17.8,
+            "z": -24,
+            "yaw": 0,
+            "scale": 0.72
+          },
+          {
+            "type": "farmScarecrow",
+            "variant": 0,
+            "color": "#507b9e",
+            "x": 17.9,
+            "z": -12.8,
+            "yaw": 0,
+            "scale": 0.85
+          },
+          {
+            "type": "farmBasket",
+            "variant": 1,
+            "color": "#b38a52",
+            "x": 16.8,
+            "z": -0.5,
+            "yaw": 0,
+            "scale": 0.83
+          },
+          {
+            "type": "farmToolRack",
+            "variant": 0,
+            "color": "#b28a62",
+            "x": 7.4,
+            "z": -9.7,
+            "yaw": 0,
+            "scale": 0.87
+          },
+          {
+            "type": "farmGrave",
+            "variant": 1,
+            "color": "#96948a",
+            "x": -6.7,
+            "z": -13.3,
+            "yaw": 0,
+            "scale": 0.78
+          },
+          {
+            "type": "fence",
+            "variant": 0,
+            "color": "#ba8a5e",
+            "x": 7.9,
+            "z": -2.9,
+            "yaw": 90,
+            "scale": 0.9
+          },
+          {
+            "type": "fence",
+            "variant": 0,
+            "color": "#ba8a5e",
+            "x": 7.9,
+            "z": -8.9,
+            "yaw": 90,
+            "scale": 0.9
+          },
+          {
+            "type": "fence",
+            "variant": 0,
+            "color": "#ba8a5e",
+            "x": 7.9,
+            "z": -14.9,
+            "yaw": 90,
+            "scale": 0.9
+          },
+          {
+            "type": "tree",
+            "variant": 0,
+            "color": "#608e47",
+            "x": 24,
+            "z": -24,
+            "yaw": 0,
+            "scale": 0.77
+          },
+          {
+            "type": "bush",
+            "variant": 1,
+            "color": "#8e9c57",
+            "x": 8.3,
+            "z": -10.5,
+            "yaw": 0,
+            "scale": 0.66
+          },
+          {
+            "type": "bush",
+            "variant": 0,
+            "color": "#609b4d",
+            "x": 23.9,
+            "z": 7.5,
+            "yaw": 0,
+            "scale": 0.55
+          },
+          {
+            "type": "tree",
+            "variant": 2,
+            "color": "#a7a053",
+            "x": -24,
+            "z": 3,
+            "yaw": 0,
+            "scale": 0.68
+          },
+          {
+            "type": "tree",
+            "variant": 0,
+            "color": "#608e47",
+            "x": -22,
+            "z": 3.6,
+            "yaw": 0,
+            "scale": 0.72
+          },
+          {
+            "type": "bush",
+            "variant": 1,
+            "color": "#8e9c57",
+            "x": -20,
+            "z": 6.9,
+            "yaw": 0,
+            "scale": 0.65
+          },
+          {
+            "type": "baksoStool",
+            "variant": 0,
+            "color": "#759b72",
+            "x": 5.7,
+            "z": 3,
+            "yaw": 48,
+            "scale": 1
+          },
+          {
+            "type": "baksoTeaTable",
+            "variant": 0,
+            "color": "#8d6d4e",
+            "x": 7.4,
+            "z": 3.8,
+            "yaw": 0,
+            "scale": 0.8
+          }
+        ]
+      },
+      "set": "customworld",
+      "follow": "none",
+      "pov": "establishing",
+      "povActor": "guest0",
+      "face": "auto",
+      "power": 1,
+      "speed": 1,
+      "cam": "custom",
+      "travel": "still",
+      "zoom": 0.65,
+      "lift": 0,
+      "pitch": 20,
+      "angle": -17,
+      "cinemaLook": "classic",
+      "cinemaStrength": 0.75,
+      "bg": "#ffdfbc",
+      "captions": false
+    },
+    {
+      "move": "idle",
+      "duration": 3,
+      "text": "",
+      "speaker": "none",
+      "mbah": "idle",
+      "jaka": "idle",
+      "extras": [
+        {
+          "base": "human@1",
+          "name": "Bang Narto",
+          "height": 100,
+          "build": 114,
+          "head": 104,
+          "eyeSize": 105,
+          "shape": "square",
+          "hair": "shortWork",
+          "hairColor": "#2f2425",
+          "brows": "thick",
+          "nose": "big",
+          "detail": "stache",
+          "outfit": "workShirt",
+          "action": "idle",
+          "rig": {
+            "skin": "#ce935f",
+            "shirt": "#8a804e",
+            "accent": "#383e35",
+            "hat": "none",
+            "x": 5.7,
+            "z": 3,
+            "yaw": 48,
+            "fx": "none",
+            "manpu": "none",
+            "prop": "none",
+            "bodyPose": "sitStool",
+            "emotion": "skeptical"
+          }
+        },
+        {
+          "base": "human@1",
+          "name": "Petani Baru",
+          "height": 105,
+          "build": 92,
+          "head": 94,
+          "eyeSize": 96,
+          "shape": "oval",
+          "hair": "part",
+          "hairColor": "#27252a",
+          "brows": "thick",
+          "nose": "small",
+          "detail": "none",
+          "outfit": "bib",
+          "action": "idle",
+          "rig": {
+            "skin": "#d99b68",
+            "shirt": "#bb8245",
+            "accent": "#4c7869",
+            "hat": "cap",
+            "prop": "none",
+            "x": 18.5,
+            "z": -0.6,
+            "yaw": 0,
+            "fx": "none",
+            "manpu": "none",
+            "emotion": "joy"
+          }
+        }
+      ],
+      "rig": {},
+      "voice": null,
+      "scenery": {
+        "ground": "grass",
+        "items": [
+          {
+            "type": "kios",
+            "variant": 0,
+            "color": "#12735f",
+            "x": 0,
+            "z": -3.6,
+            "yaw": 0,
+            "scale": 1
+          },
+          {
+            "type": "rakWarung",
+            "variant": 0,
+            "color": "#96543a",
+            "x": -4.33,
+            "z": -5.97,
+            "yaw": 0,
+            "scale": 1
+          },
+          {
+            "type": "rakWarung",
+            "variant": 1,
+            "color": "#356659",
+            "x": 0,
+            "z": -5.97,
+            "yaw": 0,
+            "scale": 1
+          },
+          {
+            "type": "rakWarung",
+            "variant": 2,
+            "color": "#703d31",
+            "x": 4.33,
+            "z": -5.97,
+            "yaw": 0,
+            "scale": 1
+          },
+          {
+            "type": "kulkas",
+            "variant": 0,
+            "color": "#e54441",
+            "x": 5.03,
+            "z": -1.94,
+            "yaw": -9,
+            "scale": 1
+          },
+          {
+            "type": "rakWarung",
+            "variant": 2,
+            "color": "#703d31",
+            "x": -5.43,
+            "z": -2.59,
+            "yaw": 77,
+            "scale": 0.88
+          },
+          {
+            "type": "etalase",
+            "variant": 0,
+            "color": "#2a8679",
+            "x": -0.45,
+            "z": 0.06,
+            "yaw": 0,
+            "scale": 1
+          },
+          {
+            "type": "stoples",
+            "variant": 0,
+            "color": "#e15f30",
+            "x": -2.65,
+            "z": 0.04,
+            "yaw": 0,
+            "scale": 1
+          },
+          {
+            "type": "stoples",
+            "variant": 2,
+            "color": "#a84fb5",
+            "x": 1.89,
+            "z": 0.05,
+            "yaw": 0,
+            "scale": 1
+          },
+          {
+            "type": "renceng",
+            "variant": 0,
+            "color": "#d74127",
+            "x": -3.48,
+            "z": 0.42,
+            "yaw": 0,
+            "scale": 1
+          },
+          {
+            "type": "renceng",
+            "variant": 1,
+            "color": "#339ba5",
+            "x": 3.46,
+            "z": 0.36,
+            "yaw": 0,
+            "scale": 1
+          },
+          {
+            "type": "galon",
+            "variant": 1,
+            "color": "#88af3a",
+            "x": -4.51,
+            "z": 1.16,
+            "yaw": 14,
+            "scale": 1
+          },
+          {
+            "type": "galon",
+            "variant": 0,
+            "color": "#399acb",
+            "x": 5,
+            "z": 1.44,
+            "yaw": -11,
+            "scale": 1
+          },
+          {
+            "type": "galon",
+            "variant": 2,
+            "color": "#d89654",
+            "x": -5.48,
+            "z": -0.27,
+            "yaw": 0,
+            "scale": 1
+          },
+          {
+            "type": "pelataran",
+            "variant": 0,
+            "color": "#aa8b71",
+            "x": 0,
+            "z": 1.6,
+            "yaw": 0,
+            "scale": 1
+          },
+          {
+            "type": "pelataran",
+            "variant": 2,
+            "color": "#98826c",
+            "x": 0,
+            "z": 7,
+            "yaw": 0,
+            "scale": 1.12
+          },
+          {
+            "type": "kotaJalan",
+            "variant": 0,
+            "color": "#464654",
+            "x": 0,
+            "z": 17,
+            "yaw": 0,
+            "scale": 1
+          },
+          {
+            "type": "kotaJalan",
+            "variant": 0,
+            "color": "#464654",
+            "x": 16,
+            "z": 17,
+            "yaw": 0,
+            "scale": 1
+          },
+          {
+            "type": "kotaJalan",
+            "variant": 0,
+            "color": "#464654",
+            "x": -16,
+            "z": 17,
+            "yaw": 0,
+            "scale": 1
+          },
+          {
+            "type": "kotaTrotoar",
+            "variant": 0,
+            "color": "#b9aa98",
+            "x": 0,
+            "z": 8.4,
+            "yaw": 0,
+            "scale": 1
+          },
+          {
+            "type": "kotaTrotoar",
+            "variant": 2,
+            "color": "#9697aa",
+            "x": 16,
+            "z": 8.4,
+            "yaw": 0,
+            "scale": 1
+          },
+          {
+            "type": "kotaTrotoar",
+            "variant": 1,
+            "color": "#988989",
+            "x": -16,
+            "z": 8.4,
+            "yaw": 0,
+            "scale": 1
+          },
+          {
+            "type": "storyHouse",
+            "variant": 1,
+            "color": "#c6b296",
+            "x": -14,
+            "z": -6,
+            "yaw": 0,
+            "scale": 1.05
+          },
+          {
+            "type": "tree",
+            "variant": 2,
+            "color": "#a7a053",
+            "x": -12,
+            "z": -15,
+            "yaw": 0,
+            "scale": 0.8
+          },
+          {
+            "type": "tree",
+            "variant": 0,
+            "color": "#608e47",
+            "x": -18,
+            "z": -19,
+            "yaw": 0,
+            "scale": 1
+          },
+          {
+            "type": "kotaHunian",
+            "variant": 1,
+            "color": "#b97965",
+            "x": -23,
+            "z": -7,
+            "yaw": 0,
+            "scale": 1
+          },
+          {
+            "type": "kotaRusun",
+            "variant": 1,
+            "color": "#47948b",
+            "x": -21,
+            "z": -21,
+            "yaw": 0,
+            "scale": 0.72
+          },
+          {
+            "type": "kotaHunian",
+            "variant": 0,
+            "color": "#efbe83",
+            "x": -9,
+            "z": -23,
+            "yaw": 0,
+            "scale": 0.84
+          },
+          {
+            "type": "farmMeadow",
+            "variant": 0,
+            "color": "#82a74f",
+            "x": 19,
+            "z": -8,
+            "yaw": 0,
+            "scale": 1
+          },
+          {
+            "type": "farmPath",
+            "variant": 0,
+            "color": "#c4a274",
+            "x": 18.5,
+            "z": -7,
+            "yaw": 0,
+            "scale": 0.92
+          },
+          {
+            "type": "farmPath",
+            "variant": 0,
+            "color": "#c4a274",
+            "x": 16.1,
+            "z": 7.5,
+            "yaw": 90,
+            "scale": 0.62
+          },
+          {
+            "type": "storyHouse",
+            "variant": 0,
+            "color": "#a7aa91",
+            "x": 0,
+            "z": -19.1,
+            "yaw": 0,
+            "scale": 1.04
+          },
+          {
+            "type": "farmCoop",
+            "variant": 1,
+            "color": "#86694b",
+            "x": 7.5,
+            "z": -23,
+            "yaw": 0,
+            "scale": 0.88
+          },
+          {
+            "type": "farmWell",
+            "variant": 0,
+            "color": "#a2a093",
+            "x": 7.6,
+            "z": -15,
+            "yaw": 0,
+            "scale": 0.9
+          },
+          {
+            "type": "farmBed",
+            "variant": 6,
+            "color": "#87573b",
+            "x": 13,
+            "z": -7.9,
+            "yaw": 0,
+            "scale": 1
+          },
+          {
+            "type": "farmBed",
+            "variant": 6,
+            "color": "#87573b",
+            "x": 24,
+            "z": -7.9,
+            "yaw": 0,
+            "scale": 1
+          },
+          {
+            "type": "farmBed",
+            "variant": 4,
+            "color": "#87573b",
+            "x": 13,
+            "z": 2.3,
+            "yaw": 0,
+            "scale": 1
+          },
+          {
+            "type": "farmBed",
+            "variant": 6,
+            "color": "#87573b",
+            "x": 24,
+            "z": 2.3,
+            "yaw": 0,
+            "scale": 1
+          },
+          {
+            "type": "farmBed",
+            "variant": 6,
+            "color": "#87573b",
+            "x": 13,
+            "z": -18.1,
+            "yaw": 0,
+            "scale": 1
+          },
+          {
+            "type": "farmBed",
+            "variant": 5,
+            "color": "#87573b",
+            "x": 24,
+            "z": -18.1,
+            "yaw": 0,
+            "scale": 1
+          },
+          {
+            "type": "farmPond",
+            "variant": 0,
+            "color": "#4d9aaa",
+            "x": 17.8,
+            "z": -24,
+            "yaw": 0,
+            "scale": 0.72
+          },
+          {
+            "type": "farmScarecrow",
+            "variant": 0,
+            "color": "#507b9e",
+            "x": 17.9,
+            "z": -12.8,
+            "yaw": 0,
+            "scale": 0.85
+          },
+          {
+            "type": "farmBasket",
+            "variant": 0,
+            "color": "#b38a52",
+            "x": 16.8,
+            "z": -0.5,
+            "yaw": 0,
+            "scale": 0.83
+          },
+          {
+            "type": "farmToolRack",
+            "variant": 0,
+            "color": "#b28a62",
+            "x": 7.4,
+            "z": -9.7,
+            "yaw": 0,
+            "scale": 0.87
+          },
+          {
+            "type": "farmGrave",
+            "variant": 1,
+            "color": "#96948a",
+            "x": -6.7,
+            "z": -13.3,
+            "yaw": 0,
+            "scale": 0.78
+          },
+          {
+            "type": "fence",
+            "variant": 0,
+            "color": "#ba8a5e",
+            "x": 7.9,
+            "z": -2.9,
+            "yaw": 90,
+            "scale": 0.9
+          },
+          {
+            "type": "fence",
+            "variant": 0,
+            "color": "#ba8a5e",
+            "x": 7.9,
+            "z": -8.9,
+            "yaw": 90,
+            "scale": 0.9
+          },
+          {
+            "type": "fence",
+            "variant": 0,
+            "color": "#ba8a5e",
+            "x": 7.9,
+            "z": -14.9,
+            "yaw": 90,
+            "scale": 0.9
+          },
+          {
+            "type": "tree",
+            "variant": 0,
+            "color": "#608e47",
+            "x": 24,
+            "z": -24,
+            "yaw": 0,
+            "scale": 0.77
+          },
+          {
+            "type": "bush",
+            "variant": 1,
+            "color": "#8e9c57",
+            "x": 8.3,
+            "z": -10.5,
+            "yaw": 0,
+            "scale": 0.66
+          },
+          {
+            "type": "bush",
+            "variant": 0,
+            "color": "#609b4d",
+            "x": 23.9,
+            "z": 7.5,
+            "yaw": 0,
+            "scale": 0.55
+          },
+          {
+            "type": "tree",
+            "variant": 2,
+            "color": "#a7a053",
+            "x": -24,
+            "z": 3,
+            "yaw": 0,
+            "scale": 0.68
+          },
+          {
+            "type": "tree",
+            "variant": 0,
+            "color": "#608e47",
+            "x": -22,
+            "z": 3.6,
+            "yaw": 0,
+            "scale": 0.72
+          },
+          {
+            "type": "bush",
+            "variant": 1,
+            "color": "#8e9c57",
+            "x": -20,
+            "z": 6.9,
+            "yaw": 0,
+            "scale": 0.65
+          },
+          {
+            "type": "baksoStool",
+            "variant": 0,
+            "color": "#759b72",
+            "x": 5.7,
+            "z": 3,
+            "yaw": 48,
+            "scale": 1
+          },
+          {
+            "type": "baksoTeaTable",
+            "variant": 0,
+            "color": "#8d6d4e",
+            "x": 7.4,
+            "z": 3.8,
+            "yaw": 0,
+            "scale": 0.8
+          }
+        ]
+      },
+      "set": "customworld",
+      "follow": "none",
+      "pov": "establishing",
+      "povActor": "guest0",
+      "face": "auto",
+      "power": 1,
+      "speed": 1,
+      "cam": "custom",
+      "travel": "still",
+      "zoom": 0.65,
+      "lift": 0,
+      "pitch": 20,
+      "angle": -17,
+      "cinemaLook": "classic",
+      "cinemaStrength": 0.75,
+      "bg": "#ffdfbc",
+      "captions": false
+    }
+  ]
+}

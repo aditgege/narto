@@ -1,0 +1,108 @@
+# Source-only public repository. Everything else stays local.
+/*
+!/.gitignore
+!/index.html
+!/manifest.json
+!/README.md
+!/AGENTS.md
+!/*.md
+!/Panduan AI.txt
+!/src/
+!/vendor/
+!/Branding/
+!/test/
+/test/*
+!/test/action.cjs
+!/test/adaptive-grip.cjs
+!/test/agent-integrated-assets.cjs
+!/test/alien-bases.cjs
+!/test/arm.cjs
+!/test/bakso-kit.cjs
+!/test/checkout.cjs
+!/test/chronid-base.cjs
+!/test/cinema-pov.cjs
+!/test/cinema-v3.cjs
+!/test/costume-*.cjs
+!/test/dialogue.cjs
+!/test/face-rig*.cjs
+!/test/farm*.cjs
+!/test/generator.cjs
+!/test/grip.cjs
+!/test/hybrid-*.js
+!/test/hybrid-face-preview.cjs
+!/test/jojo*.cjs
+!/test/kota.cjs
+!/test/mars-cast*.cjs
+!/test/mars-props.cjs
+!/test/mars-terrain.cjs
+!/test/mulas-creature-*-preview.cjs
+!/test/mulas-creature-preview.cjs
+!/test/pacing-*.cjs
+!/test/portal-multiplanet.cjs
+!/test/posture-v2.cjs
+!/test/production-qc-v1.cjs
+!/test/scenery*.cjs
+!/test/studio.cjs
+!/test/ubi-mouth.cjs
+!/test/wardrobe.cjs
+!/Agent Multiplanet Starter.json
+!/Agent Multiplanet Starter.raw.json
+!/Alien Base Species Test.json
+!/Camera Coverage Test.json
+!/Chronid Base Model.json
+!/Costume Pack Test.json
+!/Dunia 3D.json
+!/Genggaman dan POV.json
+!/Jojo Mart - Kebun Belakang.json
+!/Jojo Mart.json
+!/Kasir - Jaka.json
+!/Kasir - Ubi.json
+!/Kota Jojo Mart.json
+!/Mars Cast - Rig Test.json
+!/Mars Starter Colony.json
+!/Mars Story Locations.json
+!/Mulai kosong.json
+!/Portal Multiplanet Test.json
+!/Set kampung V6.json
+!/Tes *.json
+!/Food Familiar V* Preview.html
+!/Hybrid Face - Prototype.html
+!/Mars Prop Catalog.html
+
+# Episode scripts, voice assets and references must never be published.
+/naskah/
+/audio/
+/example/
+/Voice Cast.json
+/Tiga Hari Mulas - Continuity.md
+*.mp4
+*.avi
+*.webm
+*.mov
+*.mkv
+*.mp3
+*.wav
+*.zip
+*.7z
+*.log
+*.tmp
+*.pyc
+__pycache__/
+node_modules/
+.cache/
+.venv/
+venv/
+.DS_Store
+Thumbs.db
+.env
+.env.*
+*.key
+*.pem
+*.pfx
+*.token
+*secret*.json
+*credential*.json
+*download.json
+*receipt*.json
+*publishing-status.json
+!/.gitattributes

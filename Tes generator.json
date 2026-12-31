@@ -1,0 +1,145 @@
+{
+  "name": "Tes generator",
+  "aspect": "16:9",
+  "clips": [
+    {
+      "duration": 3,
+      "cam": "custom",
+      "extras": [
+        {
+          "name": "Nara",
+          "hair": "twins",
+          "outfit": "bib",
+          "detail": "blush",
+          "action": "wave",
+          "rig": {
+            "x": -3.8,
+            "hand": "peace",
+            "eyes": "round"
+          }
+        },
+        {
+          "name": "Pak Darto",
+          "height": 92,
+          "build": 144,
+          "head": 99,
+          "hair": "bald",
+          "detail": "stache",
+          "nose": "big",
+          "brows": "mad",
+          "shape": "square",
+          "outfit": "polo",
+          "action": "nod",
+          "rig": {
+            "shirt": "#198e7a",
+            "skin": "#ca7848",
+            "glasses": "round",
+            "manpu": "anger",
+            "enter": 0.24,
+            "exit": 0.87
+          }
+        },
+        {
+          "name": "Rio",
+          "height": 118,
+          "build": 76,
+          "head": 87,
+          "hair": "curl",
+          "hairColor": "#201c27",
+          "shape": "long",
+          "detail": "spots",
+          "outfit": "jacket",
+          "brows": "sad",
+          "action": "shrug",
+          "rig": {
+            "shirt": "#fac841",
+            "skin": "#ae5739",
+            "gear": "pack",
+            "x": 3.8
+          }
+        }
+      ],
+      "travel": "orbit",
+      "bg": "#c1ebdd"
+    },
+    {
+      "duration": 3,
+      "set": "village",
+      "cam": "custom",
+      "extras": [
+        {
+          "name": "Rio",
+          "height": 118,
+          "build": 76,
+          "head": 87,
+          "hair": "curl",
+          "hairColor": "#201c27",
+          "shape": "long",
+          "detail": "spots",
+          "outfit": "jacket",
+          "brows": "sad",
+          "action": "idle",
+          "rig": {
+            "shirt": "#fac841",
+            "skin": "#ae5739",
+            "gear": "pack",
+            "x": -1.55,
+            "z": -2,
+            "endX": 1.55,
+            "endZ": 2,
+            "prop": "phone",
+            "manpu": "question",
+            "enter": 0.38,
+            "exit": 0.95,
+            "turn": -22
+          }
+        }
+      ],
+      "angle": 12,
+      "pitch": 13
+    },
+    {
+      "duration": 2.5,
+      "cam": "jaka",
+      "jaka": "wave",
+      "extras": [
+        {
+          "name": "Pak Darto",
+          "height": 92,
+          "build": 144,
+          "head": 99,
+          "hair": "bald",
+          "detail": "stache",
+          "nose": "big",
+          "brows": "mad",
+          "shape": "square",
+          "outfit": "polo",
+          "action": "shock",
+          "rig": {
+            "shirt": "#198e7a",
+            "skin": "#ca7848",
+            "glasses": "round",
+            "manpu": "sweat",
+            "enter": 0.24,
+            "exit": 0.87,
+            "x": -3.85,
+            "prop": "bottle"
+          }
+        },
+        {
+          "name": "Nara",
+          "hair": "twins",
+          "outfit": "bib",
+          "detail": "blush",
+          "action": "laugh",
+          "rig": {
+            "x": 3.85,
+            "hand": "peace",
+            "eyes": "round"
+          }
+        }
+      ],
+      "bg": "#e1d6ff"
+    }
+  ]
+}

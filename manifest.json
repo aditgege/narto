@@ -1,0 +1,4711 @@
+{
+  "schema": "klenik-8.7",
+  "kota": {
+    "districts": {
+      "kampung": "Gang permukiman",
+      "niaga": "Jalan niaga",
+      "transit": "Koridor transit"
+    },
+    "types": [
+      "kotaRuko",
+      "kotaMakan",
+      "kotaBengkel",
+      "kotaHunian",
+      "kotaRusun",
+      "kotaMenara",
+      "kotaLapak",
+      "kotaGang",
+      "kotaJalan",
+      "kotaTrotoar",
+      "kotaHalte",
+      "kotaTiang",
+      "kotaRambu",
+      "kotaLalin",
+      "kotaAngkot",
+      "kotaMobil",
+      "kotaPohon",
+      "kotaBangku",
+      "kotaSampah",
+      "kotaIklan"
+    ]
+  },
+  "cinemaV3": {
+    "version": 3,
+    "actingCues": {
+      "none": {
+        "label": "Tanpa cue",
+        "anticipation": 0,
+        "settle": 0,
+        "lift": 0,
+        "head": 0,
+        "roll": 0,
+        "lean": 0,
+        "turn": 0,
+        "stretch": 0
+      },
+      "notice": {
+        "label": "Melirik lalu sadar",
+        "anticipation": 0.16,
+        "settle": 0.42,
+        "lift": 0.07,
+        "head": -0.11,
+        "roll": 0.09,
+        "lean": -0.035,
+        "turn": 0.14,
+        "stretch": 0.016
+      },
+      "present": {
+        "label": "Menunjukkan / menegaskan",
+        "anticipation": 0.2,
+        "settle": 0.48,
+        "lift": 0.26,
+        "head": -0.07,
+        "roll": 0.045,
+        "lean": -0.055,
+        "turn": 0.06,
+        "stretch": 0.012
+      },
+      "flinch": {
+        "label": "Terkejut / mundur sedikit",
+        "anticipation": 0.12,
+        "settle": 0.52,
+        "lift": 0.18,
+        "head": -0.18,
+        "roll": 0.055,
+        "lean": -0.14,
+        "turn": 0.035,
+        "stretch": 0.035
+      },
+      "resolve": {
+        "label": "Meyakinkan / tekad",
+        "anticipation": 0.2,
+        "settle": 0.48,
+        "lift": 0.2,
+        "head": 0.13,
+        "roll": 0.025,
+        "lean": 0.09,
+        "turn": 0.035,
+        "stretch": 0.018
+      },
+      "doubleTake": {
+        "label": "Reaksi melihat dua kali",
+        "anticipation": 0.14,
+        "settle": 0.62,
+        "lift": 0.06,
+        "head": -0.1,
+        "roll": 0.105,
+        "lean": -0.045,
+        "turn": 0.28,
+        "stretch": 0.022
+      }
+    },
+    "looks": {
+      "classic": {
+        "label": "Original",
+        "hemi": 1,
+        "key": 1,
+        "rim": 1,
+        "fill": 1,
+        "vignette": 0
+      },
+      "warm": {
+        "label": "Warung hangat",
+        "hemi": 1.02,
+        "key": 1.12,
+        "rim": 0.92,
+        "fill": 1.12,
+        "keyColor": 16768939,
+        "rimColor": 16763268,
+        "fillColor": 14084346,
+        "vignette": 0.1
+      },
+      "suspense": {
+        "label": "Malam misterius",
+        "hemi": 0.72,
+        "key": 0.9,
+        "rim": 1.28,
+        "fill": 0.78,
+        "keyColor": 16766627,
+        "rimColor": 8497883,
+        "fillColor": 10008536,
+        "fog": 2373963,
+        "fogDensity": 0.01,
+        "vignette": 0.27
+      },
+      "cosmic": {
+        "label": "Cahaya dimensi",
+        "hemi": 0.85,
+        "key": 1.05,
+        "rim": 1.38,
+        "fill": 1.18,
+        "keyColor": 12905983,
+        "rimColor": 11371495,
+        "fillColor": 9297887,
+        "fog": 3689833,
+        "fogDensity": 0.008,
+        "vignette": 0.16
+      },
+      "dramatic": {
+        "label": "Drama / fokus",
+        "hemi": 0.68,
+        "key": 1.26,
+        "rim": 1.32,
+        "fill": 0.66,
+        "keyColor": 16766621,
+        "rimColor": 8829426,
+        "fillColor": 16769211,
+        "vignette": 0.23
+      }
+    },
+    "defaultCue": "none",
+    "defaultLook": "classic",
+    "defaultStrength": 0.75,
+    "actionAnchor": "motionAt is fraction of clip; anticipation/settle in seconds. Human/Jaka and generator extras only, no automatic edits to old shots."
+  },
+  "audioMixer": {
+    "buses": {
+      "ambience": "Ambience / lingkungan",
+      "foley": "Foley / kontak",
+      "object": "Objek / interaksi",
+      "tension": "Tension / suspense",
+      "impact": "Impact / reveal",
+      "transition": "Transisi / whoosh",
+      "music": "Musik milik pengguna"
+    },
+    "ducked": [
+      "ambience",
+      "tension",
+      "transition",
+      "music"
+    ],
+    "sampleRate": 48000,
+    "pan": [
+      -1,
+      1
+    ],
+    "fadeMax": 5,
+    "defaultDuck": 0.44,
+    "headroom": 0.96
+  },
+  "productionQC": {
+    "qcFps": 4,
+    "storyboardSamples": [
+      0.1,
+      0.5,
+      0.9
+    ],
+    "maxPreviewSamples": 60,
+    "thumbWidth": 180,
+    "frameFps": 24
+  },
+  "pacing": {
+    "fps": 24,
+    "hookSeconds": 1.5,
+    "voiceLead": [
+      0.08,
+      0.17
+    ],
+    "voiceTail": [
+      0.13,
+      0.33
+    ],
+    "responseGap": [
+      0.15,
+      0.4
+    ],
+    "reaction": [
+      0.3,
+      0.7
+    ],
+    "intentionalHold": [
+      0.6,
+      1.15
+    ],
+    "visualInsert": [
+      0.65,
+      1.6
+    ],
+    "dialogueShot": [
+      1.3,
+      2.5
+    ],
+    "longShotReview": 3.2,
+    "visualOnlyReview": 2.4,
+    "walkUnits": 3.75,
+    "runUnits": 6.2,
+    "walkRange": [
+      2.8,
+      4.8
+    ],
+    "runRange": [
+      4.7,
+      7.8
+    ],
+    "roomUnitsPerMetre": 3.3
+  },
+  "propKit": {
+    "rupiah500": {
+      "grip": 0.205,
+      "action": "tossCatch",
+      "category": "warung"
+    },
+    "receiptSlip": {
+      "grip": 0.2,
+      "action": "inspect",
+      "category": "warung"
+    },
+    "qrisCard": {
+      "grip": 0.21,
+      "action": "inspect",
+      "category": "warung"
+    },
+    "shoppingBag": {
+      "grip": 0.85,
+      "action": "give",
+      "category": "warung"
+    },
+    "snackPack": {
+      "grip": 0.3,
+      "action": "give",
+      "category": "warung"
+    },
+    "wrappedCandy": {
+      "grip": 0.19,
+      "action": "tossCatch",
+      "category": "warung"
+    },
+    "miniGalon": {
+      "grip": 0.92,
+      "action": "give",
+      "category": "warung"
+    },
+    "umbrellaFolded": {
+      "grip": 0.64,
+      "action": "inspect",
+      "category": "warung"
+    },
+    "coffeeCup": {
+      "grip": 0.28,
+      "action": "sip",
+      "category": "warung"
+    },
+    "waferBite": {
+      "grip": 0.18,
+      "action": "bite",
+      "category": "warung"
+    },
+    "timeDriver": {
+      "grip": 0.26,
+      "action": "inspect",
+      "category": "multiverse"
+    },
+    "dimensionCase": {
+      "grip": 0,
+      "action": "give",
+      "category": "multiverse"
+    },
+    "runeTalisman": {
+      "grip": 0.08,
+      "action": "float",
+      "category": "multiverse"
+    },
+    "chronalCell": {
+      "grip": 0.27,
+      "action": "float",
+      "category": "multiverse"
+    }
+  },
+  "propActions": {
+    "give": [
+      "Ambil → serahkan → bawa",
+      0,
+      8.4
+    ],
+    "deliver": [
+      "Ambil → serahkan → taruh",
+      0,
+      10
+    ],
+    "take": [
+      "Ambil dan bawa",
+      0,
+      3.4
+    ],
+    "pass": [
+      "Serahkan dari tangan",
+      3.15,
+      8.4
+    ],
+    "place": [
+      "Taruh dari tangan",
+      7.85,
+      10
+    ],
+    "move": [
+      "Ambil dan taruh sendiri",
+      0,
+      10
+    ],
+    "inspect": [
+      "Lihat benda dekat",
+      0,
+      3.4
+    ],
+    "tossCatch": [
+      "Lempar dan tangkap",
+      0,
+      3.4
+    ],
+    "drop": [
+      "Jatuhkan benda",
+      0,
+      3.4
+    ],
+    "float": [
+      "Lepas dan levitasi",
+      0,
+      4.4
+    ],
+    "sip": [
+      "Minum",
+      0,
+      3.8
+    ],
+    "bite": [
+      "Gigit dan makan wafer",
+      0,
+      3.8
+    ],
+    "resize": [
+      "Susut dan membesar",
+      0,
+      4.4
+    ]
+  },
+  "propPaceV2": {
+    "give": 5.8,
+    "deliver": 7.2,
+    "take": 2.1,
+    "pass": 3.3,
+    "place": 1.5,
+    "move": 6,
+    "inspect": 1.7,
+    "tossCatch": 2.1,
+    "drop": 1.65,
+    "float": 2.45,
+    "sip": 2.55,
+    "bite": 2.55,
+    "resize": 2.5
+  },
+  "checkout": {
+    "phases": {
+      "semua": [
+        "Transaksi lengkap",
+        0,
+        13
+      ],
+      "ambil": [
+        "Ambil & pindai",
+        0,
+        2.5
+      ],
+      "serahkan": [
+        "Serahkan barang",
+        2.5,
+        5
+      ],
+      "bayar": [
+        "Bayar tunai",
+        5,
+        8
+      ],
+      "kembali": [
+        "Beri kembalian",
+        8,
+        11
+      ],
+      "bawa": [
+        "Bawa belanjaan",
+        11,
+        13
+      ]
+    },
+    "products": [
+      "kopi",
+      "mi",
+      "teh",
+      "susu",
+      "ufo"
+    ],
+    "buyers": [
+      "jaka",
+      "ubi"
+    ],
+    "amounts": [
+      [
+        8000,
+        10000
+      ],
+      [
+        3000,
+        5000
+      ],
+      [
+        5000,
+        10000
+      ],
+      [
+        15000,
+        20000
+      ],
+      [
+        40000,
+        50000
+      ],
+      [
+        80000,
+        100000
+      ]
+    ]
+  },
+  "jojo": {
+    "shots": {
+      "depan": "Depan toko",
+      "kasir": "Meja kasir",
+      "jaga": "Ganti sif",
+      "gaib": "Penunggu",
+      "tamu": "Teras",
+      "portal": "Pintu Multiverse",
+      "bakso": "Tengah malam / Mang Ujang"
+    },
+    "shifts": {
+      "warungMalam": "Malam",
+      "warungGaib": "Jam gaib",
+      "warungSiang": "Siang"
+    },
+    "portalDestinations": [
+      {
+        "id": "closed",
+        "label": "Pintu biasa (tertutup)",
+        "kind": "closed",
+        "description": "Pintu kayu, portal tidak aktif."
+      },
+      {
+        "id": "orbit",
+        "label": "Orbit bintang kembar",
+        "kind": "star-system",
+        "description": "Antara dua matahari dan planet bercincin; stasiun antarbintang."
+      },
+      {
+        "id": "pyra",
+        "label": "Pyra — planet gurun",
+        "kind": "planet",
+        "description": "Dataran merah, gurun batu, dua bulan dan matahari jingga."
+      },
+      {
+        "id": "verda",
+        "label": "Verda — planet hutan",
+        "kind": "planet",
+        "description": "Hutan bioluminesen, flora raksasa dan bulan hijau."
+      },
+      {
+        "id": "nivora",
+        "label": "Nivora — planet es",
+        "kind": "planet",
+        "description": "Gletser, menara kristal dan aurora ungu-biru."
+      },
+      {
+        "id": "thalassa",
+        "label": "Thalassa — planet samudra",
+        "kind": "planet",
+        "description": "Gelombang laut turquoise, pulau terapung dan planet cincin."
+      },
+      {
+        "id": "mirror",
+        "label": "Neo Jojo — dimensi alternatif",
+        "kind": "dimension",
+        "description": "Kota paralel, langit ungu, gedung neon dan lorong magenta."
+      },
+      {
+        "id": "ancient",
+        "label": "Bumi era purba",
+        "kind": "time",
+        "description": "Lembah hijau, gunung dan siluet vegetasi purba."
+      }
+    ]
+  },
+  "scenery": {
+    "types": {
+      "house": {
+        "label": "Rumah",
+        "size": [
+          10,
+          12,
+          8
+        ],
+        "colors": [
+          "#e8bf89",
+          "#8bb4a0",
+          "#d9a0a3"
+        ],
+        "variants": [
+          "Genteng",
+          "Kayu",
+          "Plester"
+        ]
+      },
+      "shop": {
+        "label": "Warung",
+        "size": [
+          9,
+          9,
+          6
+        ],
+        "colors": [
+          "#e0b679",
+          "#81b5ad",
+          "#e39879"
+        ],
+        "variants": [
+          "Tenda",
+          "Bambu",
+          "Kios"
+        ]
+      },
+      "tree": {
+        "label": "Pohon",
+        "size": [
+          7,
+          10,
+          7
+        ],
+        "colors": [
+          "#608e47",
+          "#91a951",
+          "#a7a053"
+        ],
+        "variants": [
+          "Rindang",
+          "Pinus",
+          "Palem"
+        ]
+      },
+      "bush": {
+        "label": "Semak",
+        "size": [
+          3,
+          2,
+          3
+        ],
+        "colors": [
+          "#609b4d",
+          "#8e9c57",
+          "#b5a45d"
+        ],
+        "variants": [
+          "Daun",
+          "Bunga",
+          "Rimbun"
+        ]
+      },
+      "table": {
+        "label": "Meja",
+        "size": [
+          4.5,
+          2.6,
+          3
+        ],
+        "colors": [
+          "#ac764d",
+          "#c7a77c",
+          "#63877e"
+        ],
+        "variants": [
+          "Kayu",
+          "Bundar",
+          "Piknik"
+        ]
+      },
+      "chair": {
+        "label": "Kursi",
+        "size": [
+          2,
+          3.2,
+          2
+        ],
+        "colors": [
+          "#bf8753",
+          "#7ba4a0",
+          "#c99076"
+        ],
+        "variants": [
+          "Sandaran",
+          "Bangku",
+          "Plastik"
+        ]
+      },
+      "crate": {
+        "label": "Peti",
+        "size": [
+          2,
+          1.9,
+          2
+        ],
+        "colors": [
+          "#b58852",
+          "#997558",
+          "#83a198"
+        ],
+        "variants": [
+          "Kayu",
+          "Keranjang",
+          "Karung"
+        ]
+      },
+      "light": {
+        "label": "Lampu jalan",
+        "size": [
+          1.5,
+          8,
+          1.5
+        ],
+        "colors": [
+          "#755746",
+          "#476d68",
+          "#8f7f60"
+        ],
+        "variants": [
+          "Lentera",
+          "Tiang",
+          "Ganda"
+        ]
+      },
+      "fence": {
+        "label": "Pagar",
+        "size": [
+          6,
+          2.5,
+          1
+        ],
+        "colors": [
+          "#ba8a5e",
+          "#d0bc9c",
+          "#7d9789"
+        ],
+        "variants": [
+          "Kayu",
+          "Bambu",
+          "Piket"
+        ]
+      },
+      "rock": {
+        "label": "Batu",
+        "size": [
+          3.5,
+          2.1,
+          3
+        ],
+        "colors": [
+          "#91928a",
+          "#c0a68c",
+          "#606f79"
+        ],
+        "variants": [
+          "Bulat",
+          "Karang",
+          "Bertumpuk"
+        ]
+      },
+      "road": {
+        "label": "Jalan",
+        "size": [
+          7,
+          0.03,
+          12
+        ],
+        "colors": [
+          "#c99566",
+          "#b5a7a0",
+          "#aa916d"
+        ],
+        "variants": [
+          "Tanah",
+          "Batu",
+          "Setapak"
+        ]
+      },
+      "cart": {
+        "label": "Gerobak",
+        "size": [
+          5,
+          4.8,
+          3
+        ],
+        "colors": [
+          "#d0a167",
+          "#7ca492",
+          "#c17d5e"
+        ],
+        "variants": [
+          "Atap",
+          "Terbuka",
+          "Kain"
+        ]
+      },
+      "marsCabin": {
+        "label": "Habitat kapsul",
+        "size": [
+          12,
+          9,
+          14
+        ],
+        "variants": [
+          "Standard",
+          "Panorama",
+          "Service"
+        ],
+        "colors": [
+          "#da8055",
+          "#5dabb1",
+          "#8298ad"
+        ],
+        "family": "mars"
+      },
+      "marsRoom": {
+        "label": "Interior pribadi",
+        "size": [
+          12,
+          7,
+          14
+        ],
+        "variants": [
+          "Cozy",
+          "Lab pribadi",
+          "Kebun pribadi"
+        ],
+        "colors": [
+          "#dd8b5d",
+          "#66b8b1",
+          "#8ca865"
+        ],
+        "family": "mars"
+      },
+      "marsAirlock": {
+        "label": "Airlock",
+        "size": [
+          7,
+          8,
+          7
+        ],
+        "variants": [
+          "Transit",
+          "Cargo",
+          "Emergency"
+        ],
+        "colors": [
+          "#e6a24e",
+          "#86a4b4",
+          "#d35b55"
+        ],
+        "family": "mars"
+      },
+      "marsCorridor": {
+        "label": "Koridor modular",
+        "size": [
+          7,
+          7,
+          12
+        ],
+        "variants": [
+          "Tertutup",
+          "Panorama",
+          "Service"
+        ],
+        "colors": [
+          "#cf9159",
+          "#64aeb5",
+          "#8495aa"
+        ],
+        "family": "mars"
+      },
+      "marsGarden": {
+        "label": "Kubah taman",
+        "size": [
+          18,
+          10,
+          14
+        ],
+        "variants": [
+          "Taman",
+          "Hidroponik",
+          "Kolam"
+        ],
+        "colors": [
+          "#77ac67",
+          "#5baab5",
+          "#64a7c8"
+        ],
+        "family": "mars"
+      },
+      "marsCommons": {
+        "label": "Ruang komunal",
+        "size": [
+          16,
+          7,
+          13
+        ],
+        "variants": [
+          "Kantin",
+          "Lounge",
+          "Arcade"
+        ],
+        "colors": [
+          "#df9c57",
+          "#6eafab",
+          "#a58dcc"
+        ],
+        "family": "mars"
+      },
+      "marsSolar": {
+        "label": "Panel surya",
+        "size": [
+          10,
+          6,
+          6
+        ],
+        "variants": [
+          "Twin array",
+          "Wide array",
+          "Compact"
+        ],
+        "colors": [
+          "#506c99",
+          "#5266a8",
+          "#447f91"
+        ],
+        "family": "mars"
+      },
+      "marsLife": {
+        "label": "Life support",
+        "size": [
+          8,
+          8,
+          6
+        ],
+        "variants": [
+          "Oksigen",
+          "Air",
+          "Power"
+        ],
+        "colors": [
+          "#5bb5ad",
+          "#64a6cf",
+          "#e7ad4f"
+        ],
+        "family": "mars"
+      },
+      "marsRover": {
+        "label": "Rover",
+        "size": [
+          7,
+          5,
+          10
+        ],
+        "variants": [
+          "Scout",
+          "Cargo",
+          "Rescue"
+        ],
+        "colors": [
+          "#dba05a",
+          "#859caa",
+          "#dd7768"
+        ],
+        "family": "mars"
+      },
+      "marsCargo": {
+        "label": "Cargo rack",
+        "size": [
+          5,
+          5,
+          4
+        ],
+        "variants": [
+          "Supply",
+          "Food",
+          "Tools"
+        ],
+        "colors": [
+          "#ca955b",
+          "#7fb685",
+          "#81a3b7"
+        ],
+        "family": "mars"
+      },
+      "storyRoom": {
+        "label": "Ruang rumah Jaka",
+        "size": [
+          20,
+          9,
+          17
+        ],
+        "variants": [
+          "Sore",
+          "Siang",
+          "Malam"
+        ],
+        "colors": [
+          "#a6a38d",
+          "#c3bda1",
+          "#817e74"
+        ],
+        "family": "story"
+      },
+      "storySofa": {
+        "label": "Sofa lama",
+        "size": [
+          6.8,
+          3.4,
+          3.2
+        ],
+        "variants": [
+          "Hijau pudar",
+          "Kain cokelat",
+          "Bangku kayu"
+        ],
+        "colors": [
+          "#818975",
+          "#9e8168",
+          "#ad845f"
+        ],
+        "family": "story"
+      },
+      "storyTable": {
+        "label": "Meja keluarga",
+        "size": [
+          5.8,
+          2.6,
+          3
+        ],
+        "variants": [
+          "Makan sederhana",
+          "Tagihan & receh",
+          "Berkas warisan"
+        ],
+        "colors": [
+          "#89624a",
+          "#89624a",
+          "#89624a"
+        ],
+        "family": "story"
+      },
+      "storyCupboard": {
+        "label": "Lemari & TV",
+        "size": [
+          4.8,
+          5.8,
+          2.1
+        ],
+        "variants": [
+          "TV tabung",
+          "Lemari buku",
+          "Lemari tua"
+        ],
+        "colors": [
+          "#8e694c",
+          "#977a58",
+          "#83634d"
+        ],
+        "family": "story"
+      },
+      "storyFan": {
+        "label": "Kipas & lampu",
+        "size": [
+          2.3,
+          6,
+          2.3
+        ],
+        "variants": [
+          "Kipas meja",
+          "Kipas lantai",
+          "Lampu berdiri"
+        ],
+        "colors": [
+          "#b5b5a4",
+          "#889b94",
+          "#b29b79"
+        ],
+        "family": "story"
+      },
+      "storyKitchen": {
+        "label": "Sudut dapur",
+        "size": [
+          6.5,
+          4,
+          2.8
+        ],
+        "variants": [
+          "Dapur gas",
+          "Rak makan",
+          "Bak cuci"
+        ],
+        "colors": [
+          "#9b836a",
+          "#ac926e",
+          "#7a8982"
+        ],
+        "family": "story"
+      },
+      "storyHouse": {
+        "label": "Rumah sederhana",
+        "size": [
+          11,
+          10,
+          12
+        ],
+        "variants": [
+          "Plester usang",
+          "Atap seng",
+          "Rumah petak"
+        ],
+        "colors": [
+          "#a7aa91",
+          "#c6b296",
+          "#9caeab"
+        ],
+        "family": "story"
+      },
+      "storyLane": {
+        "label": "Jalan kampung",
+        "size": [
+          7,
+          0.05,
+          30
+        ],
+        "variants": [
+          "Jalan tanah",
+          "Setapak",
+          "Halaman"
+        ],
+        "colors": [
+          "#ad946d",
+          "#b6a17d",
+          "#a5a07c"
+        ],
+        "family": "story"
+      },
+      "storyShuttle": {
+        "label": "Pesawat koloni",
+        "size": [
+          12,
+          11,
+          18
+        ],
+        "variants": [
+          "Landing",
+          "Supplies",
+          "Crew"
+        ],
+        "colors": [
+          "#d88f56",
+          "#9ab3b9",
+          "#76b3b0"
+        ],
+        "family": "story"
+      },
+      "ufo": {
+        "owner": "ubi",
+        "label": "UFO",
+        "size": [
+          9,
+          5,
+          9
+        ],
+        "colors": [
+          "#81c7e8",
+          "#9e91f3",
+          "#81ebbc"
+        ],
+        "variants": [
+          "Mendarat",
+          "Melayang",
+          "Patroli"
+        ]
+      },
+      "pod": {
+        "owner": "ubi",
+        "label": "Kapsul",
+        "size": [
+          3,
+          5,
+          3
+        ],
+        "colors": [
+          "#57c9ec",
+          "#7ee582",
+          "#e782cc"
+        ],
+        "variants": [
+          "Telur alien",
+          "Klon",
+          "Mutan"
+        ]
+      },
+      "console": {
+        "owner": "ubi",
+        "label": "Konsol",
+        "size": [
+          4,
+          3.6,
+          2
+        ],
+        "colors": [
+          "#5682c6",
+          "#7754a6",
+          "#ab3d5a"
+        ],
+        "variants": [
+          "Radar",
+          "Navigasi",
+          "Darurat"
+        ]
+      },
+      "beacon": {
+        "owner": "ubi",
+        "label": "Pemancar",
+        "size": [
+          2,
+          4,
+          2
+        ],
+        "colors": [
+          "#45e6ea",
+          "#ffbe45",
+          "#fa6683"
+        ],
+        "variants": [
+          "Antena",
+          "Parabola",
+          "Sinyal"
+        ]
+      },
+      "altar": {
+        "owner": "mbah",
+        "label": "Meja ritual",
+        "size": [
+          4,
+          2.7,
+          2
+        ],
+        "colors": [
+          "#925135",
+          "#673758",
+          "#355453"
+        ],
+        "variants": [
+          "Sesajen",
+          "Ramalan",
+          "Ramuan"
+        ]
+      },
+      "censer": {
+        "owner": "mbah",
+        "label": "Dupa",
+        "size": [
+          1.6,
+          2,
+          1.6
+        ],
+        "colors": [
+          "#ba5c35",
+          "#484250",
+          "#b78737"
+        ],
+        "variants": [
+          "Hio",
+          "Bara",
+          "Ratus"
+        ]
+      },
+      "relics": {
+        "owner": "mbah",
+        "label": "Rak pusaka",
+        "size": [
+          4,
+          4.6,
+          1.5
+        ],
+        "colors": [
+          "#784731",
+          "#49313a",
+          "#93562c"
+        ],
+        "variants": [
+          "Jamu",
+          "Tengkorak",
+          "Gulungan"
+        ]
+      },
+      "mat": {
+        "owner": "mbah",
+        "label": "Alas ritual",
+        "size": [
+          5,
+          0.1,
+          5
+        ],
+        "colors": [
+          "#662859",
+          "#975e37",
+          "#332a46"
+        ],
+        "variants": [
+          "Rajah",
+          "Anyaman",
+          "Lingkar lilin"
+        ]
+      },
+      "scooter": {
+        "owner": "jaka",
+        "label": "Motor",
+        "size": [
+          2,
+          3.5,
+          5.8
+        ],
+        "colors": [
+          "#f9ac26",
+          "#32ac78",
+          "#e34b42"
+        ],
+        "variants": [
+          "Skuter",
+          "Kurir",
+          "Balap"
+        ]
+      },
+      "claw": {
+        "owner": "jaka",
+        "label": "Mesin hoki",
+        "size": [
+          3,
+          5.5,
+          2.6
+        ],
+        "colors": [
+          "#f24e59",
+          "#6a49ba",
+          "#f8a632"
+        ],
+        "variants": [
+          "Kapsul",
+          "Bola emas",
+          "Jackpot"
+        ]
+      },
+      "loot": {
+        "owner": "jaka",
+        "label": "Hadiah",
+        "size": [
+          2,
+          2,
+          2
+        ],
+        "colors": [
+          "#ec4b69",
+          "#438565",
+          "#ffb436"
+        ],
+        "variants": [
+          "Kado",
+          "Uang",
+          "Piala"
+        ]
+      },
+      "desk": {
+        "owner": "jaka",
+        "label": "Meja Jaka",
+        "size": [
+          5,
+          4.4,
+          2.5
+        ],
+        "colors": [
+          "#895b43",
+          "#343354",
+          "#a26636"
+        ],
+        "variants": [
+          "Komputer",
+          "Streaming",
+          "Servis"
+        ]
+      },
+      "kios": {
+        "family": "warung",
+        "label": "Kios 24 jam",
+        "size": [
+          14,
+          10,
+          7
+        ],
+        "variants": [
+          "Hijau",
+          "Merah",
+          "Biru"
+        ],
+        "colors": [
+          "#12735f",
+          "#ac342d",
+          "#236486"
+        ]
+      },
+      "etalase": {
+        "family": "warung",
+        "label": "Etalase",
+        "size": [
+          6.2,
+          2.5,
+          1.66
+        ],
+        "variants": [
+          "Sembako",
+          "Jajanan",
+          "Ramuan"
+        ],
+        "colors": [
+          "#2a8679",
+          "#b64130",
+          "#715393"
+        ]
+      },
+      "renceng": {
+        "family": "warung",
+        "label": "Renceng",
+        "size": [
+          1.4,
+          3,
+          0.2
+        ],
+        "variants": [
+          "Kopi",
+          "Sampo",
+          "Bumbu"
+        ],
+        "colors": [
+          "#d74127",
+          "#339ba5",
+          "#f4aa21"
+        ]
+      },
+      "rakWarung": {
+        "family": "warung",
+        "label": "Rak dagang",
+        "size": [
+          4.35,
+          6,
+          1.4
+        ],
+        "variants": [
+          "Mi instan",
+          "Botol",
+          "Campur"
+        ],
+        "colors": [
+          "#96543a",
+          "#356659",
+          "#703d31"
+        ]
+      },
+      "kulkas": {
+        "family": "warung",
+        "label": "Kulkas",
+        "size": [
+          2.5,
+          6.4,
+          2
+        ],
+        "variants": [
+          "Minuman",
+          "Susu",
+          "Eliksir"
+        ],
+        "colors": [
+          "#e54441",
+          "#1784b0",
+          "#59418c"
+        ]
+      },
+      "galon": {
+        "family": "warung",
+        "label": "Stok depan",
+        "size": [
+          2.3,
+          2,
+          1.1
+        ],
+        "variants": [
+          "Galon",
+          "Gas melon",
+          "Beras"
+        ],
+        "colors": [
+          "#399acb",
+          "#88af3a",
+          "#d89654"
+        ]
+      },
+      "stoples": {
+        "family": "warung",
+        "label": "Toples",
+        "size": [
+          1.2,
+          1.6,
+          1.2
+        ],
+        "variants": [
+          "Kerupuk",
+          "Permen",
+          "Mata alien"
+        ],
+        "colors": [
+          "#e15f30",
+          "#38b898",
+          "#a84fb5"
+        ]
+      },
+      "penunggu": {
+        "family": "warung",
+        "label": "Penunggu",
+        "size": [
+          1.6,
+          5,
+          1.4
+        ],
+        "variants": [
+          "Mint",
+          "Ungu",
+          "Bara"
+        ],
+        "colors": [
+          "#73ffd7",
+          "#c28bff",
+          "#ff8146"
+        ]
+      },
+      "papan404": {
+        "family": "warung",
+        "label": "Papan jalan",
+        "size": [
+          2.9,
+          4.1,
+          1.3
+        ],
+        "variants": [
+          "Buka",
+          "Pulsa",
+          "Gaib"
+        ],
+        "colors": [
+          "#11735a",
+          "#d64438",
+          "#614399"
+        ]
+      },
+      "pelataran": {
+        "family": "warung",
+        "label": "Pelataran",
+        "size": [
+          17,
+          0.1,
+          8
+        ],
+        "variants": [
+          "Teras",
+          "Gang",
+          "Trotoar"
+        ],
+        "colors": [
+          "#aa8b71",
+          "#626881",
+          "#98826c"
+        ]
+      },
+      "portalDoor": {
+        "family": "warung",
+        "label": "Pintu Multiverse",
+        "size": [
+          4.4,
+          7.1,
+          3.4
+        ],
+        "variants": [
+          "Pintu biasa (tertutup)",
+          "Orbit bintang kembar",
+          "Pyra — planet gurun",
+          "Verda — planet hutan",
+          "Nivora — planet es",
+          "Thalassa — planet samudra",
+          "Neo Jojo — dimensi alternatif",
+          "Bumi era purba"
+        ],
+        "colors": [
+          "#12735f",
+          "#12735f",
+          "#12735f",
+          "#12735f",
+          "#12735f",
+          "#12735f",
+          "#12735f",
+          "#12735f"
+        ],
+        "destinations": [
+          {
+            "id": "closed",
+            "label": "Pintu biasa (tertutup)",
+            "kind": "closed",
+            "description": "Pintu kayu, portal tidak aktif."
+          },
+          {
+            "id": "orbit",
+            "label": "Orbit bintang kembar",
+            "kind": "star-system",
+            "description": "Antara dua matahari dan planet bercincin; stasiun antarbintang."
+          },
+          {
+            "id": "pyra",
+            "label": "Pyra — planet gurun",
+            "kind": "planet",
+            "description": "Dataran merah, gurun batu, dua bulan dan matahari jingga."
+          },
+          {
+            "id": "verda",
+            "label": "Verda — planet hutan",
+            "kind": "planet",
+            "description": "Hutan bioluminesen, flora raksasa dan bulan hijau."
+          },
+          {
+            "id": "nivora",
+            "label": "Nivora — planet es",
+            "kind": "planet",
+            "description": "Gletser, menara kristal dan aurora ungu-biru."
+          },
+          {
+            "id": "thalassa",
+            "label": "Thalassa — planet samudra",
+            "kind": "planet",
+            "description": "Gelombang laut turquoise, pulau terapung dan planet cincin."
+          },
+          {
+            "id": "mirror",
+            "label": "Neo Jojo — dimensi alternatif",
+            "kind": "dimension",
+            "description": "Kota paralel, langit ungu, gedung neon dan lorong magenta."
+          },
+          {
+            "id": "ancient",
+            "label": "Bumi era purba",
+            "kind": "time",
+            "description": "Lembah hijau, gunung dan siluet vegetasi purba."
+          }
+        ],
+        "description": "Pintu samping Jojo Mart. Variant 0 tertutup; 1–7 menunjukkan tujuan. Ulangi posisi dan skala ketika mengubah variant."
+      },
+      "kotaRuko": {
+        "family": "kota",
+        "label": "Ruko",
+        "variants": [
+          "Apotek",
+          "Penatu",
+          "Pangkas rambut"
+        ],
+        "size": [
+          8,
+          16,
+          8
+        ],
+        "colors": [
+          "#189876",
+          "#3571b2",
+          "#bd4d43"
+        ]
+      },
+      "kotaMakan": {
+        "family": "kota",
+        "label": "Kedai",
+        "variants": [
+          "Nasi Padang",
+          "Kopi sore",
+          "Mi ayam"
+        ],
+        "size": [
+          8,
+          10,
+          8
+        ],
+        "colors": [
+          "#ad4140",
+          "#c07943",
+          "#158782"
+        ]
+      },
+      "kotaBengkel": {
+        "family": "kota",
+        "label": "Bengkel",
+        "variants": [
+          "Tambal ban",
+          "Servis motor",
+          "Cuci motor"
+        ],
+        "size": [
+          8,
+          10,
+          8
+        ],
+        "colors": [
+          "#c35334",
+          "#286a95",
+          "#307f89"
+        ]
+      },
+      "kotaHunian": {
+        "family": "kota",
+        "label": "Hunian",
+        "variants": [
+          "Rumah teras",
+          "Kos balkon",
+          "Kontrakan"
+        ],
+        "size": [
+          8,
+          14,
+          8
+        ],
+        "colors": [
+          "#efbe83",
+          "#b97965",
+          "#689993"
+        ]
+      },
+      "kotaRusun": {
+        "family": "kota",
+        "label": "Rusun",
+        "variants": [
+          "Blok A",
+          "Blok B bertangga",
+          "Rusun toko"
+        ],
+        "size": [
+          12,
+          25,
+          9
+        ],
+        "colors": [
+          "#cf846a",
+          "#47948b",
+          "#697fa0"
+        ]
+      },
+      "kotaMenara": {
+        "family": "kota",
+        "label": "Gedung",
+        "variants": [
+          "Perkantoran",
+          "Hotel",
+          "Menara antena"
+        ],
+        "size": [
+          12,
+          35,
+          9
+        ],
+        "colors": [
+          "#396885",
+          "#a86458",
+          "#496678"
+        ]
+      },
+      "kotaLapak": {
+        "family": "kota",
+        "label": "Lapak",
+        "variants": [
+          "Buah",
+          "Martabak",
+          "Bunga"
+        ],
+        "size": [
+          5,
+          6,
+          3
+        ],
+        "colors": [
+          "#e28536",
+          "#228574",
+          "#c5576e"
+        ]
+      },
+      "kotaGang": {
+        "family": "kota",
+        "label": "Mulut gang",
+        "variants": [
+          "Gapura RT",
+          "Pos ronda",
+          "Lorong gaib"
+        ],
+        "size": [
+          8,
+          8,
+          4
+        ],
+        "colors": [
+          "#c45145",
+          "#467c70",
+          "#704c8b"
+        ]
+      },
+      "kotaJalan": {
+        "family": "kota",
+        "label": "Aspal",
+        "variants": [
+          "Dua arah",
+          "Zebra cross",
+          "Simpang"
+        ],
+        "size": [
+          16,
+          0.04,
+          14
+        ],
+        "colors": [
+          "#464654",
+          "#4c505d",
+          "#41424f"
+        ]
+      },
+      "kotaTrotoar": {
+        "family": "kota",
+        "label": "Trotoar",
+        "variants": [
+          "Pemandu",
+          "Saluran air",
+          "Parkir"
+        ],
+        "size": [
+          16,
+          0.1,
+          4
+        ],
+        "colors": [
+          "#b9aa98",
+          "#988989",
+          "#9697aa"
+        ]
+      },
+      "kotaHalte": {
+        "family": "kota",
+        "label": "Halte",
+        "variants": [
+          "Angkot",
+          "Bus kota",
+          "Pangkalan ojek"
+        ],
+        "size": [
+          8,
+          7,
+          3
+        ],
+        "colors": [
+          "#23789e",
+          "#c14939",
+          "#279567"
+        ]
+      },
+      "kotaTiang": {
+        "family": "kota",
+        "label": "Tiang",
+        "variants": [
+          "Listrik berkabel",
+          "Lampu lengkung",
+          "Trafo"
+        ],
+        "size": [
+          16,
+          13.6,
+          2.2
+        ],
+        "colors": [
+          "#645353",
+          "#375766",
+          "#545b71"
+        ]
+      },
+      "kotaRambu": {
+        "family": "kota",
+        "label": "Rambu",
+        "variants": [
+          "Petunjuk arah",
+          "Dilarang parkir",
+          "Penyeberangan"
+        ],
+        "size": [
+          4,
+          6,
+          1
+        ],
+        "colors": [
+          "#087660",
+          "#bc403d",
+          "#2e699b"
+        ]
+      },
+      "kotaLalin": {
+        "family": "kota",
+        "label": "Lalu lintas",
+        "variants": [
+          "Lampu merah",
+          "Pembatas",
+          "Kerucut jalan"
+        ],
+        "size": [
+          2,
+          7,
+          1
+        ],
+        "colors": [
+          "#e5a636",
+          "#cf5040",
+          "#f47725"
+        ]
+      },
+      "kotaAngkot": {
+        "family": "kota",
+        "label": "Angkutan",
+        "variants": [
+          "Angkot 04",
+          "Mikrobus",
+          "Mobil boks"
+        ],
+        "size": [
+          10,
+          5,
+          5
+        ],
+        "colors": [
+          "#30856e",
+          "#e49332",
+          "#4785a9"
+        ]
+      },
+      "kotaMobil": {
+        "family": "kota",
+        "label": "Mobil",
+        "variants": [
+          "Hatchback",
+          "Taksi",
+          "Pikap"
+        ],
+        "size": [
+          10,
+          4,
+          5
+        ],
+        "colors": [
+          "#b94743",
+          "#4b9eca",
+          "#366e6d"
+        ]
+      },
+      "kotaPohon": {
+        "family": "kota",
+        "label": "Penghijauan",
+        "variants": [
+          "Ketapang",
+          "Palem kipas",
+          "Bougenvil"
+        ],
+        "size": [
+          5,
+          10,
+          5
+        ],
+        "colors": [
+          "#43845c",
+          "#77a544",
+          "#497445"
+        ]
+      },
+      "kotaBangku": {
+        "family": "kota",
+        "label": "Ruang publik",
+        "variants": [
+          "Bangku kayu",
+          "Parkir sepeda",
+          "Pot beton"
+        ],
+        "size": [
+          4,
+          3,
+          2
+        ],
+        "colors": [
+          "#ad6940",
+          "#469898",
+          "#7c8b86"
+        ]
+      },
+      "kotaSampah": {
+        "family": "kota",
+        "label": "Kebersihan",
+        "variants": [
+          "Sampah terpilah",
+          "Kontainer",
+          "Gerobak sampah"
+        ],
+        "size": [
+          4,
+          3,
+          2
+        ],
+        "colors": [
+          "#28976e",
+          "#287279",
+          "#d69436"
+        ]
+      },
+      "kotaIklan": {
+        "family": "kota",
+        "label": "Reklame",
+        "variants": [
+          "Iklan sirup",
+          "Papan bioskop",
+          "Paranormal"
+        ],
+        "size": [
+          8,
+          10,
+          2
+        ],
+        "colors": [
+          "#e35c3b",
+          "#235787",
+          "#663497"
+        ]
+      },
+      "farmMeadow": {
+        "label": "Lahan kebun luas",
+        "size": [
+          26,
+          0.08,
+          37
+        ],
+        "variants": [
+          "Rumput desa",
+          "Gersang"
+        ],
+        "colors": [
+          "#82a74f",
+          "#ad9a66"
+        ],
+        "family": "farm"
+      },
+      "farmBed": {
+        "label": "Bedeng tanaman",
+        "size": [
+          9,
+          1.9,
+          9.5
+        ],
+        "variants": [
+          "Terbengkalai",
+          "Baru dicangkul",
+          "Bibit tumbuh",
+          "Kubis siap panen",
+          "Tomat berbuah",
+          "Jagung siap panen",
+          "Habis panen"
+        ],
+        "colors": [
+          "#8b8854",
+          "#87573b",
+          "#87573b",
+          "#87573b",
+          "#87573b",
+          "#87573b",
+          "#87573b"
+        ],
+        "family": "farm"
+      },
+      "farmPath": {
+        "label": "Jalur kebun",
+        "size": [
+          2.8,
+          0.08,
+          33
+        ],
+        "variants": [
+          "Tanah padat",
+          "Setapak batu"
+        ],
+        "colors": [
+          "#c4a274",
+          "#b4a48b"
+        ],
+        "family": "farm"
+      },
+      "farmPond": {
+        "label": "Kolam ikan",
+        "size": [
+          7,
+          0.36,
+          6
+        ],
+        "variants": [
+          "Kolam jernih",
+          "Kolam berlumut"
+        ],
+        "colors": [
+          "#4d9aaa",
+          "#729c72"
+        ],
+        "family": "farm"
+      },
+      "farmCoop": {
+        "label": "Kandang ayam",
+        "size": [
+          5.5,
+          5.1,
+          5
+        ],
+        "variants": [
+          "Bersih",
+          "Kandang tua"
+        ],
+        "colors": [
+          "#be8056",
+          "#86694b"
+        ],
+        "family": "farm"
+      },
+      "farmWell": {
+        "label": "Sumur kebun",
+        "size": [
+          3.5,
+          5,
+          3.5
+        ],
+        "variants": [
+          "Batu",
+          "Bata"
+        ],
+        "colors": [
+          "#a2a093",
+          "#bd815a"
+        ],
+        "family": "farm"
+      },
+      "farmScarecrow": {
+        "label": "Orang-orangan sawah",
+        "size": [
+          2.8,
+          4,
+          1.2
+        ],
+        "variants": [
+          "Baju biru",
+          "Kemeja merah"
+        ],
+        "colors": [
+          "#507b9e",
+          "#b25843"
+        ],
+        "family": "farm"
+      },
+      "farmBasket": {
+        "label": "Keranjang panen",
+        "size": [
+          1.5,
+          1.1,
+          1.5
+        ],
+        "variants": [
+          "Kosong",
+          "Sayuran",
+          "Tomat"
+        ],
+        "colors": [
+          "#b38a52",
+          "#b38a52",
+          "#b38a52"
+        ],
+        "family": "farm"
+      },
+      "farmGrave": {
+        "label": "Makam kakek",
+        "size": [
+          2,
+          1.5,
+          4
+        ],
+        "variants": [
+          "Makam sederhana",
+          "Bunga kenangan"
+        ],
+        "colors": [
+          "#96948a",
+          "#96948a"
+        ],
+        "family": "farm"
+      },
+      "farmToolRack": {
+        "label": "Peralatan berkebun",
+        "size": [
+          3.5,
+          3.8,
+          1.5
+        ],
+        "variants": [
+          "Cangkul & sekop",
+          "Peralatan tua"
+        ],
+        "colors": [
+          "#b28a62",
+          "#886747"
+        ],
+        "family": "farm"
+      },
+      "alienGalon": {
+        "family": "warung",
+        "label": "Galon Samudra",
+        "size": [
+          1.16,
+          1.65,
+          1.16
+        ],
+        "variants": [
+          "Di lantai",
+          "Di atas etalase"
+        ],
+        "colors": [
+          "#57bacd",
+          "#57bacd"
+        ],
+        "description": "Tabung pemampat samudra. Varian 0 beralas di tanah, 1 di atas etalase Jojo Mart (Y 2.37). Pusaran internal di-update per waktu klip. Gunakan posisi x/z sesuai meja."
+      },
+      "baksoCart": {
+        "family": "warung",
+        "label": "Gerobak Bakso Ujang",
+        "size": [
+          6.4,
+          5.64,
+          3.1
+        ],
+        "variants": [
+          "Buka / jualan",
+          "Tutup / istirahat"
+        ],
+        "colors": [
+          "#8aa69a",
+          "#8aa69a"
+        ],
+        "description": "Gerobak asli 3D, dua roda berjari-jari, kaca, mangkuk, bakso, panci, gagang dorong, lampu dan tulisan. Depan menghadap +Z, gagang di -X; varian 0 panci beruap, 1 tertutup."
+      },
+      "baksoStool": {
+        "family": "warung",
+        "label": "Bangku plastik Ujang",
+        "size": [
+          1.33,
+          1.1,
+          1.33
+        ],
+        "variants": [
+          "Hijau",
+          "Merah",
+          "Biru"
+        ],
+        "colors": [
+          "#759b72",
+          "#b75b4f",
+          "#5d859d"
+        ],
+        "description": "Tinggi 1.10 unit; cocok dengan bodyPose sitStool pada skala karakter 100%."
+      },
+      "baksoTeaTable": {
+        "family": "warung",
+        "label": "Meja kopi rendah",
+        "size": [
+          2.35,
+          1.69,
+          1.7
+        ],
+        "variants": [
+          "Kayu",
+          "Hijau"
+        ],
+        "colors": [
+          "#8d6d4e",
+          "#739082"
+        ],
+        "description": "Meja rendah dua teman; permukaan Y=1.65."
+      },
+      "baksoBowl": {
+        "family": "warung",
+        "label": "Mangkuk Bakso",
+        "size": [
+          0.98,
+          0.52,
+          0.98
+        ],
+        "variants": [
+          "Meja rendah",
+          "Etalase",
+          "Lantai"
+        ],
+        "colors": [
+          "#f1e1c8",
+          "#f1e1c8",
+          "#f1e1c8"
+        ],
+        "description": "Mangkuk bakso isi bakso, mie, sawi dan sendok. Varian 0 Y=1.65, 1 Y=3.02, 2 dasar 0."
+      },
+      "baksoCoffee": {
+        "family": "warung",
+        "label": "Gelas kopi",
+        "size": [
+          0.57,
+          0.67,
+          0.57
+        ],
+        "variants": [
+          "Meja rendah",
+          "Etalase",
+          "Lantai"
+        ],
+        "colors": [
+          "#e7dfcf",
+          "#e7dfcf",
+          "#e7dfcf"
+        ],
+        "description": "Gelas kopi hitam berisi pada Y yang sama dengan mangkuk."
+      },
+      "jojoPlasticChair": {
+        "family": "warung",
+        "label": "Kursi plastik promo",
+        "size": [
+          1.8,
+          2.88,
+          1.8
+        ],
+        "variants": [
+          "Satu kursi",
+          "Tumpukan 6 kursi",
+          "Tumpukan 5 kursi"
+        ],
+        "colors": [
+          "#43966a",
+          "#43966a",
+          "#43966a"
+        ],
+        "description": "Seat top 1.10; use sitStool. Variant stacked nests physically."
+      },
+      "jojoNoodleCartons": {
+        "family": "warung",
+        "label": "Stok lima dus mi",
+        "size": [
+          0.86,
+          1.7,
+          0.53
+        ],
+        "variants": [
+          "Lima dus"
+        ],
+        "colors": [
+          "#d1a365"
+        ],
+        "description": "Lima dus yang sama dengan prop noodleCrates, tersusun di lantai."
+      }
+    },
+    "grounds": {
+      "grass": {
+        "label": "Rumput kampung",
+        "color": "#89ad54"
+      },
+      "sand": {
+        "label": "Tanah kering",
+        "color": "#d4b28b"
+      },
+      "paving": {
+        "label": "Halaman batu",
+        "color": "#b6b0a2"
+      },
+      "mars": {
+        "label": "Regolith Mars",
+        "color": "#b76c4b"
+      },
+      "storyRoom": {
+        "label": "Lantai rumah Jaka",
+        "color": "#a6a49a"
+      },
+      "storyYard": {
+        "label": "Halaman kampung",
+        "color": "#87966a"
+      },
+      "warungMalam": {
+        "label": "Jojo Mart · Malam",
+        "color": "#393750"
+      },
+      "warungGaib": {
+        "label": "Jojo Mart · Jam gaib",
+        "color": "#252341"
+      },
+      "warungSiang": {
+        "label": "Jojo Mart · Siang",
+        "color": "#988c83"
+      }
+    },
+    "limit": 60,
+    "unitsPerMetre": 3.3,
+    "scale": [
+      0.5,
+      1.5
+    ],
+    "coordinates": [
+      -24,
+      24
+    ]
+  },
+  "generator": {
+    "default": {
+      "base": "human@1",
+      "name": "Nara",
+      "height": 98,
+      "build": 96,
+      "head": 103,
+      "eyeSize": 105,
+      "shape": "round",
+      "hair": "twins",
+      "hairColor": "#442340",
+      "brows": "thick",
+      "nose": "small",
+      "detail": "blush",
+      "outfit": "bib",
+      "action": "idle",
+      "rig": {
+        "skin": "#e39a62",
+        "shirt": "#ff674d",
+        "accent": "#254477"
+      }
+    },
+    "presets": {
+      "mafia": {
+        "base": "human@1",
+        "name": "Bos Mafia",
+        "height": 98,
+        "build": 126,
+        "head": 103,
+        "eyeSize": 105,
+        "shape": "square",
+        "hair": "part",
+        "hairColor": "#201c27",
+        "brows": "mad",
+        "nose": "small",
+        "detail": "stache",
+        "outfit": "suit",
+        "action": "idle",
+        "rig": {
+          "skin": "#e39a62",
+          "shirt": "#282338",
+          "accent": "#141526",
+          "hat": "fedora",
+          "glasses": "sun",
+          "prop": "case",
+          "gear": "chain"
+        }
+      },
+      "petir": {
+        "base": "human@1",
+        "name": "Jawara Petir",
+        "height": 98,
+        "build": 96,
+        "head": 103,
+        "eyeSize": 105,
+        "shape": "round",
+        "hair": "punk",
+        "hairColor": "#332350",
+        "brows": "mad",
+        "nose": "small",
+        "detail": "paint",
+        "outfit": "gi",
+        "action": "idle",
+        "rig": {
+          "skin": "#e39a62",
+          "shirt": "#167b89",
+          "accent": "#411b50",
+          "fx": "surge",
+          "tone": "gold",
+          "eyes": "round"
+        }
+      },
+      "plasma": {
+        "base": "human@1",
+        "name": "Pendekar Plasma",
+        "height": 98,
+        "build": 96,
+        "head": 103,
+        "eyeSize": 105,
+        "shape": "round",
+        "hair": "braids",
+        "hairColor": "#ef7551",
+        "brows": "mad",
+        "nose": "small",
+        "detail": "scar",
+        "outfit": "armor",
+        "action": "idle",
+        "rig": {
+          "skin": "#e39a62",
+          "shirt": "#38296c",
+          "accent": "#20324b",
+          "fx": "beam",
+          "tone": "azure",
+          "eyes": "round"
+        }
+      },
+      "sultan": {
+        "base": "human@1",
+        "name": "Sultan Receh",
+        "height": 98,
+        "build": 131,
+        "head": 103,
+        "eyeSize": 105,
+        "shape": "round",
+        "hair": "pompadour",
+        "hairColor": "#221627",
+        "brows": "thick",
+        "nose": "small",
+        "detail": "curly",
+        "outfit": "batik",
+        "action": "idle",
+        "rig": {
+          "skin": "#e39a62",
+          "shirt": "#9b293e",
+          "accent": "#412737",
+          "hat": "crown",
+          "prop": "cash",
+          "glasses": "mono",
+          "fx": "money"
+        }
+      },
+      "mistik": {
+        "base": "human@1",
+        "name": "Dukun Dimensi",
+        "height": 98,
+        "build": 96,
+        "head": 103,
+        "eyeSize": 105,
+        "shape": "long",
+        "hair": "sage",
+        "hairColor": "#efeee4",
+        "brows": "thick",
+        "nose": "small",
+        "detail": "third",
+        "outfit": "cape",
+        "action": "idle",
+        "rig": {
+          "skin": "#e39a62",
+          "shirt": "#4c315e",
+          "accent": "#241430",
+          "hat": "horns",
+          "prop": "scepter",
+          "fx": "seal",
+          "tone": "violet"
+        }
+      },
+      "badut": {
+        "base": "human@1",
+        "name": "Badut Galaksi",
+        "height": 82,
+        "build": 96,
+        "head": 103,
+        "eyeSize": 105,
+        "shape": "round",
+        "hair": "afro",
+        "hairColor": "#419fc3",
+        "brows": "thick",
+        "nose": "big",
+        "detail": "blush",
+        "outfit": "clown",
+        "action": "idle",
+        "rig": {
+          "skin": "#e39a62",
+          "shirt": "#ec3b57",
+          "accent": "#443d91",
+          "gear": "ruff",
+          "prop": "duck",
+          "manpu": "dizzy"
+        }
+      },
+      "koki": {
+        "base": "human@1",
+        "name": "Koki Nyasar",
+        "height": 85,
+        "build": 141,
+        "head": 103,
+        "eyeSize": 105,
+        "shape": "round",
+        "hair": "bowl",
+        "hairColor": "#442340",
+        "brows": "thick",
+        "nose": "small",
+        "detail": "mole",
+        "outfit": "chef",
+        "action": "idle",
+        "rig": {
+          "skin": "#e39a62",
+          "shirt": "#ede9d8",
+          "accent": "#363647",
+          "hat": "pot",
+          "prop": "pan",
+          "manpu": "hunger"
+        }
+      },
+      "mutan": {
+        "base": "human@1",
+        "name": "Profesor Mutan",
+        "height": 98,
+        "build": 96,
+        "head": 103,
+        "eyeSize": 105,
+        "shape": "round",
+        "hair": "tentacle",
+        "hairColor": "#7039a4",
+        "brows": "thick",
+        "nose": "small",
+        "detail": "third",
+        "outfit": "lab",
+        "action": "idle",
+        "rig": {
+          "skin": "#77bb86",
+          "shirt": "#dde5ef",
+          "accent": "#192844",
+          "glasses": "hypno",
+          "prop": "orb",
+          "fx": "toxic"
+        }
+      },
+      "pilot": {
+        "base": "human@1",
+        "name": "Pilot Kosmik",
+        "height": 111,
+        "build": 96,
+        "head": 103,
+        "eyeSize": 105,
+        "shape": "round",
+        "hair": "bald",
+        "hairColor": "#442340",
+        "brows": "thick",
+        "nose": "small",
+        "detail": "none",
+        "outfit": "space",
+        "action": "idle",
+        "rig": {
+          "skin": "#e39a62",
+          "shirt": "#ebdfe1",
+          "accent": "#223657",
+          "hat": "ufo",
+          "gear": "tank",
+          "glasses": "visor",
+          "prop": "phone"
+        }
+      },
+      "vampir": {
+        "base": "human@1",
+        "name": "Ratu Malam",
+        "height": 98,
+        "build": 96,
+        "head": 103,
+        "eyeSize": 105,
+        "shape": "oval",
+        "hair": "buns",
+        "hairColor": "#271535",
+        "brows": "thick",
+        "nose": "small",
+        "detail": "mole",
+        "outfit": "cape",
+        "action": "idle",
+        "rig": {
+          "skin": "#dfbcd2",
+          "shirt": "#96254b",
+          "accent": "#2b143a",
+          "gear": "bat",
+          "prop": "rose",
+          "fx": "dread"
+        }
+      },
+      "jamur": {
+        "base": "human@1",
+        "name": "Jamur Hidup",
+        "height": 78,
+        "build": 96,
+        "head": 112,
+        "eyeSize": 105,
+        "shape": "round",
+        "hair": "bob",
+        "hairColor": "#ece5c9",
+        "brows": "thick",
+        "nose": "small",
+        "detail": "spots",
+        "outfit": "bib",
+        "action": "idle",
+        "rig": {
+          "skin": "#e39a62",
+          "shirt": "#fcab45",
+          "accent": "#325d54",
+          "hat": "mushroom",
+          "gear": "wings",
+          "manpu": "love"
+        }
+      },
+      "ajaib": {
+        "base": "human@1",
+        "name": "Tukang Ajaib",
+        "height": 98,
+        "build": 96,
+        "head": 103,
+        "eyeSize": 105,
+        "shape": "long",
+        "hair": "bald",
+        "hairColor": "#442340",
+        "brows": "thick",
+        "nose": "big",
+        "detail": "curly",
+        "outfit": "stripes",
+        "action": "idle",
+        "rig": {
+          "skin": "#e39a62",
+          "shirt": "#268567",
+          "accent": "#312b4a",
+          "hat": "fish",
+          "prop": "plunger",
+          "gear": "float",
+          "manpu": "panic"
+        }
+      },
+      "alien_bumkin": {
+        "base": "alien@bumkin",
+        "name": "Bumkin",
+        "height": 87,
+        "build": 114,
+        "head": 117,
+        "eyeSize": 96,
+        "shape": "round",
+        "hair": "bald",
+        "hairColor": "#442340",
+        "brows": "thick",
+        "nose": "small",
+        "detail": "none",
+        "outfit": "space",
+        "action": "idle",
+        "rig": {
+          "skin": "#e3a8c4",
+          "shirt": "#c5dfc9",
+          "accent": "#456979",
+          "hat": "none",
+          "glasses": "none",
+          "gear": "none"
+        }
+      },
+      "alien_cephalid": {
+        "base": "alien@cephalid",
+        "name": "Cephalid Explorer",
+        "height": 105,
+        "build": 85,
+        "head": 111,
+        "eyeSize": 107,
+        "shape": "long",
+        "hair": "bald",
+        "hairColor": "#442340",
+        "brows": "flat",
+        "nose": "small",
+        "detail": "none",
+        "outfit": "space",
+        "action": "idle",
+        "rig": {
+          "skin": "#8bd4b6",
+          "shirt": "#dce5e8",
+          "accent": "#385567",
+          "hat": "none",
+          "glasses": "none",
+          "gear": "none"
+        }
+      },
+      "alien_cyclops": {
+        "base": "alien@cyclops",
+        "name": "Cyclops Merchant",
+        "height": 86,
+        "build": 113,
+        "head": 113,
+        "eyeSize": 103,
+        "shape": "round",
+        "hair": "bald",
+        "hairColor": "#442340",
+        "brows": "thick",
+        "nose": "small",
+        "detail": "none",
+        "outfit": "bib",
+        "action": "idle",
+        "rig": {
+          "skin": "#bfa2e4",
+          "shirt": "#f1b55e",
+          "accent": "#574b7c",
+          "hat": "none",
+          "glasses": "none",
+          "gear": "none"
+        }
+      },
+      "alien_insectoid": {
+        "base": "alien@insectoid",
+        "name": "Chitin Traveller",
+        "height": 119,
+        "build": 76,
+        "head": 101,
+        "eyeSize": 107,
+        "shape": "long",
+        "hair": "bald",
+        "hairColor": "#442340",
+        "brows": "flat",
+        "nose": "small",
+        "detail": "none",
+        "outfit": "armor",
+        "action": "idle",
+        "rig": {
+          "skin": "#d7b965",
+          "shirt": "#596660",
+          "accent": "#383e4e",
+          "hat": "none",
+          "glasses": "none",
+          "gear": "none"
+        }
+      },
+      "alien_chronid": {
+        "base": "alien@chronid",
+        "name": "Chronid",
+        "height": 94,
+        "build": 92,
+        "head": 108,
+        "eyeSize": 115,
+        "shape": "oval",
+        "hair": "bald",
+        "hairColor": "#442340",
+        "brows": "sad",
+        "nose": "small",
+        "detail": "none",
+        "outfit": "space",
+        "action": "idle",
+        "rig": {
+          "skin": "#db9670",
+          "shirt": "#657c89",
+          "accent": "#35495a",
+          "hat": "none",
+          "glasses": "none",
+          "gear": "none"
+        }
+      },
+      "alien_gelatin": {
+        "base": "alien@gelatin",
+        "name": "Gelatin Drifter",
+        "height": 76,
+        "build": 141,
+        "head": 119,
+        "eyeSize": 111,
+        "shape": "round",
+        "hair": "bald",
+        "hairColor": "#442340",
+        "brows": "sad",
+        "nose": "small",
+        "detail": "none",
+        "outfit": "tee",
+        "action": "idle",
+        "rig": {
+          "skin": "#74b6db",
+          "shirt": "#9c5b91",
+          "accent": "#574069",
+          "hat": "none",
+          "glasses": "none",
+          "gear": "none"
+        }
+      },
+      "marsJaka": {
+        "base": "human@1",
+        "name": "Jaka — Misi Mars",
+        "height": 103,
+        "build": 86,
+        "head": 94,
+        "eyeSize": 96,
+        "shape": "oval",
+        "hair": "shortWork",
+        "hairColor": "#27252a",
+        "brows": "thick",
+        "nose": "small",
+        "detail": "wearyFace",
+        "outfit": "workShirt",
+        "action": "idle",
+        "rig": {
+          "skin": "#d48d58",
+          "shirt": "#78846d",
+          "accent": "#3b4752"
+        }
+      },
+      "marsFather": {
+        "base": "human@1",
+        "name": "Ayah Jaka — Misi Mars",
+        "height": 102,
+        "build": 112,
+        "head": 98,
+        "eyeSize": 89,
+        "shape": "square",
+        "hair": "silverPart",
+        "hairColor": "#676267",
+        "brows": "thick",
+        "nose": "big",
+        "detail": "fatherFace",
+        "outfit": "fatherShirt",
+        "action": "idle",
+        "rig": {
+          "skin": "#cb8959",
+          "shirt": "#a59476",
+          "accent": "#4b4942"
+        }
+      },
+      "costume_denim": {
+        "base": "human@1",
+        "name": "Denim jacket",
+        "height": 100,
+        "build": 98,
+        "head": 101,
+        "eyeSize": 105,
+        "shape": "round",
+        "hair": "shortWork",
+        "hairColor": "#442340",
+        "brows": "thick",
+        "nose": "small",
+        "detail": "none",
+        "outfit": "denim",
+        "action": "idle",
+        "rig": {
+          "skin": "#e39a62",
+          "shirt": "#537796",
+          "accent": "#d6b08a",
+          "hat": "none",
+          "glasses": "none",
+          "gear": "none",
+          "prop": "none"
+        }
+      },
+      "costume_pajamas": {
+        "base": "human@1",
+        "name": "Pajama set",
+        "height": 100,
+        "build": 98,
+        "head": 101,
+        "eyeSize": 105,
+        "shape": "round",
+        "hair": "messy",
+        "hairColor": "#442340",
+        "brows": "thick",
+        "nose": "small",
+        "detail": "none",
+        "outfit": "pajamas",
+        "action": "idle",
+        "rig": {
+          "skin": "#e39a62",
+          "shirt": "#ada4dc",
+          "accent": "#f5e5bc",
+          "hat": "none",
+          "glasses": "none",
+          "gear": "none",
+          "prop": "none"
+        }
+      },
+      "costume_raincoat": {
+        "base": "human@1",
+        "name": "Raincoat",
+        "height": 100,
+        "build": 98,
+        "head": 101,
+        "eyeSize": 105,
+        "shape": "round",
+        "hair": "bald",
+        "hairColor": "#442340",
+        "brows": "thick",
+        "nose": "small",
+        "detail": "none",
+        "outfit": "raincoat",
+        "action": "idle",
+        "rig": {
+          "skin": "#e39a62",
+          "shirt": "#e8b535",
+          "accent": "#47566a",
+          "hat": "cap",
+          "glasses": "none",
+          "gear": "none",
+          "prop": "none"
+        }
+      },
+      "costume_sporty": {
+        "base": "human@1",
+        "name": "Track jacket",
+        "height": 100,
+        "build": 98,
+        "head": 101,
+        "eyeSize": 105,
+        "shape": "round",
+        "hair": "part",
+        "hairColor": "#442340",
+        "brows": "thick",
+        "nose": "small",
+        "detail": "none",
+        "outfit": "sporty",
+        "action": "idle",
+        "rig": {
+          "skin": "#e39a62",
+          "shirt": "#496b87",
+          "accent": "#e9d5b8",
+          "hat": "cap",
+          "glasses": "none",
+          "gear": "none",
+          "prop": "none"
+        }
+      },
+      "costume_warungApron": {
+        "base": "human@1",
+        "name": "Warung apron",
+        "height": 100,
+        "build": 98,
+        "head": 101,
+        "eyeSize": 105,
+        "shape": "round",
+        "hair": "shortWork",
+        "hairColor": "#442340",
+        "brows": "thick",
+        "nose": "small",
+        "detail": "none",
+        "outfit": "warungApron",
+        "action": "idle",
+        "rig": {
+          "skin": "#e39a62",
+          "shirt": "#d09b66",
+          "accent": "#497c63",
+          "hat": "peci",
+          "glasses": "none",
+          "gear": "none",
+          "prop": "none"
+        }
+      },
+      "costume_mechanic": {
+        "base": "human@1",
+        "name": "Mechanic coveralls",
+        "height": 100,
+        "build": 98,
+        "head": 101,
+        "eyeSize": 105,
+        "shape": "round",
+        "hair": "shortWork",
+        "hairColor": "#442340",
+        "brows": "thick",
+        "nose": "small",
+        "detail": "none",
+        "outfit": "mechanic",
+        "action": "idle",
+        "rig": {
+          "skin": "#e39a62",
+          "shirt": "#596b83",
+          "accent": "#e5a449",
+          "hat": "cap",
+          "glasses": "none",
+          "gear": "none",
+          "prop": "none"
+        }
+      },
+      "costume_courier": {
+        "base": "human@1",
+        "name": "Delivery vest",
+        "height": 100,
+        "build": 98,
+        "head": 101,
+        "eyeSize": 105,
+        "shape": "round",
+        "hair": "shortWork",
+        "hairColor": "#442340",
+        "brows": "thick",
+        "nose": "small",
+        "detail": "none",
+        "outfit": "courier",
+        "action": "idle",
+        "rig": {
+          "skin": "#e39a62",
+          "shirt": "#268d73",
+          "accent": "#e0d3ac",
+          "hat": "cap",
+          "glasses": "none",
+          "gear": "none",
+          "prop": "none"
+        }
+      },
+      "costume_medic": {
+        "base": "human@1",
+        "name": "Medic scrubs",
+        "height": 100,
+        "build": 98,
+        "head": 101,
+        "eyeSize": 105,
+        "shape": "round",
+        "hair": "part",
+        "hairColor": "#442340",
+        "brows": "thick",
+        "nose": "small",
+        "detail": "none",
+        "outfit": "medic",
+        "action": "idle",
+        "rig": {
+          "skin": "#e39a62",
+          "shirt": "#63b6be",
+          "accent": "#f5ead9",
+          "hat": "none",
+          "glasses": "none",
+          "gear": "none",
+          "prop": "none"
+        }
+      },
+      "costume_guardUniform": {
+        "base": "human@1",
+        "name": "Security uniform",
+        "height": 100,
+        "build": 98,
+        "head": 101,
+        "eyeSize": 105,
+        "shape": "round",
+        "hair": "shortWork",
+        "hairColor": "#442340",
+        "brows": "thick",
+        "nose": "small",
+        "detail": "none",
+        "outfit": "guardUniform",
+        "action": "idle",
+        "rig": {
+          "skin": "#e39a62",
+          "shirt": "#334c64",
+          "accent": "#dcb765",
+          "hat": "cap",
+          "glasses": "none",
+          "gear": "none",
+          "prop": "none"
+        }
+      },
+      "costume_royalGuard": {
+        "base": "human@1",
+        "name": "Royal guard",
+        "height": 100,
+        "build": 98,
+        "head": 101,
+        "eyeSize": 105,
+        "shape": "round",
+        "hair": "part",
+        "hairColor": "#442340",
+        "brows": "thick",
+        "nose": "small",
+        "detail": "none",
+        "outfit": "royalGuard",
+        "action": "idle",
+        "rig": {
+          "skin": "#e39a62",
+          "shirt": "#904b4b",
+          "accent": "#e2b66e",
+          "hat": "crown",
+          "glasses": "none",
+          "gear": "none",
+          "prop": "none"
+        }
+      },
+      "costume_merchantRobe": {
+        "base": "human@1",
+        "name": "Wandering merchant",
+        "height": 100,
+        "build": 98,
+        "head": 101,
+        "eyeSize": 105,
+        "shape": "round",
+        "hair": "sage",
+        "hairColor": "#442340",
+        "brows": "thick",
+        "nose": "small",
+        "detail": "none",
+        "outfit": "merchantRobe",
+        "action": "idle",
+        "rig": {
+          "skin": "#e39a62",
+          "shirt": "#967344",
+          "accent": "#5c8579",
+          "hat": "none",
+          "glasses": "none",
+          "gear": "none",
+          "prop": "none"
+        }
+      },
+      "costume_wanderer": {
+        "base": "human@1",
+        "name": "Desert wanderer",
+        "height": 100,
+        "build": 98,
+        "head": 101,
+        "eyeSize": 105,
+        "shape": "round",
+        "hair": "bald",
+        "hairColor": "#442340",
+        "brows": "thick",
+        "nose": "small",
+        "detail": "none",
+        "outfit": "wanderer",
+        "action": "idle",
+        "rig": {
+          "skin": "#e39a62",
+          "shirt": "#d0b58c",
+          "accent": "#795879",
+          "hat": "none",
+          "glasses": "none",
+          "gear": "none",
+          "prop": "none"
+        }
+      },
+      "costume_ronin": {
+        "base": "human@1",
+        "name": "Ronin traveller",
+        "height": 100,
+        "build": 98,
+        "head": 101,
+        "eyeSize": 105,
+        "shape": "round",
+        "hair": "ponytail",
+        "hairColor": "#442340",
+        "brows": "thick",
+        "nose": "small",
+        "detail": "none",
+        "outfit": "ronin",
+        "action": "idle",
+        "rig": {
+          "skin": "#e39a62",
+          "shirt": "#5d6985",
+          "accent": "#a65b4a",
+          "hat": "none",
+          "glasses": "none",
+          "gear": "none",
+          "prop": "none"
+        }
+      },
+      "costume_mysticRobe": {
+        "base": "human@1",
+        "name": "Ritual robe",
+        "height": 100,
+        "build": 98,
+        "head": 101,
+        "eyeSize": 105,
+        "shape": "round",
+        "hair": "sage",
+        "hairColor": "#442340",
+        "brows": "thick",
+        "nose": "small",
+        "detail": "none",
+        "outfit": "mysticRobe",
+        "action": "idle",
+        "rig": {
+          "skin": "#e39a62",
+          "shirt": "#59466d",
+          "accent": "#d7b76b",
+          "hat": "witch",
+          "glasses": "none",
+          "gear": "none",
+          "prop": "none"
+        }
+      },
+      "costume_retroPilot": {
+        "base": "human@1",
+        "name": "Retro space pilot",
+        "height": 100,
+        "build": 98,
+        "head": 101,
+        "eyeSize": 105,
+        "shape": "round",
+        "hair": "bald",
+        "hairColor": "#442340",
+        "brows": "thick",
+        "nose": "small",
+        "detail": "none",
+        "outfit": "retroPilot",
+        "action": "idle",
+        "rig": {
+          "skin": "#e39a62",
+          "shirt": "#bd765b",
+          "accent": "#e2d6ab",
+          "hat": "none",
+          "glasses": "none",
+          "gear": "none",
+          "prop": "none"
+        }
+      },
+      "costume_quantumSuit": {
+        "base": "human@1",
+        "name": "Quantum suit",
+        "height": 100,
+        "build": 98,
+        "head": 101,
+        "eyeSize": 105,
+        "shape": "round",
+        "hair": "bald",
+        "hairColor": "#442340",
+        "brows": "thick",
+        "nose": "small",
+        "detail": "none",
+        "outfit": "quantumSuit",
+        "action": "idle",
+        "rig": {
+          "skin": "#e39a62",
+          "shirt": "#343953",
+          "accent": "#69d8ca",
+          "hat": "none",
+          "glasses": "none",
+          "gear": "none",
+          "prop": "none"
+        }
+      },
+      "costume_salvageSuit": {
+        "base": "human@1",
+        "name": "Scrap collector",
+        "height": 100,
+        "build": 98,
+        "head": 101,
+        "eyeSize": 105,
+        "shape": "round",
+        "hair": "shortWork",
+        "hairColor": "#442340",
+        "brows": "thick",
+        "nose": "small",
+        "detail": "none",
+        "outfit": "salvageSuit",
+        "action": "idle",
+        "rig": {
+          "skin": "#e39a62",
+          "shirt": "#94966d",
+          "accent": "#dfaa64",
+          "hat": "none",
+          "glasses": "none",
+          "gear": "none",
+          "prop": "none"
+        }
+      },
+      "costume_bioSuit": {
+        "base": "human@1",
+        "name": "Alien bio-suit",
+        "height": 100,
+        "build": 98,
+        "head": 101,
+        "eyeSize": 105,
+        "shape": "round",
+        "hair": "bald",
+        "hairColor": "#442340",
+        "brows": "thick",
+        "nose": "small",
+        "detail": "none",
+        "outfit": "bioSuit",
+        "action": "idle",
+        "rig": {
+          "skin": "#e39a62",
+          "shirt": "#557e76",
+          "accent": "#ecc0db",
+          "hat": "none",
+          "glasses": "none",
+          "gear": "none",
+          "prop": "none"
+        }
+      },
+      "costume_noodleCup": {
+        "base": "human@1",
+        "name": "Cup mi berjalan",
+        "height": 100,
+        "build": 98,
+        "head": 101,
+        "eyeSize": 105,
+        "shape": "round",
+        "hair": "bald",
+        "hairColor": "#442340",
+        "brows": "thick",
+        "nose": "small",
+        "detail": "none",
+        "outfit": "noodleCup",
+        "action": "idle",
+        "rig": {
+          "skin": "#e39a62",
+          "shirt": "#de6942",
+          "accent": "#fae3a1",
+          "hat": "none",
+          "glasses": "none",
+          "gear": "none",
+          "prop": "none"
+        }
+      },
+      "costume_chipPacket": {
+        "base": "human@1",
+        "name": "Bungkus ciki",
+        "height": 100,
+        "build": 98,
+        "head": 101,
+        "eyeSize": 105,
+        "shape": "round",
+        "hair": "bald",
+        "hairColor": "#442340",
+        "brows": "thick",
+        "nose": "small",
+        "detail": "none",
+        "outfit": "chipPacket",
+        "action": "idle",
+        "rig": {
+          "skin": "#e39a62",
+          "shirt": "#df9f3e",
+          "accent": "#8f463b",
+          "hat": "none",
+          "glasses": "none",
+          "gear": "none",
+          "prop": "none"
+        }
+      },
+      "costume_waterJug": {
+        "base": "human@1",
+        "name": "Galon berjalan",
+        "height": 100,
+        "build": 98,
+        "head": 101,
+        "eyeSize": 105,
+        "shape": "round",
+        "hair": "bald",
+        "hairColor": "#442340",
+        "brows": "thick",
+        "nose": "small",
+        "detail": "none",
+        "outfit": "waterJug",
+        "action": "idle",
+        "rig": {
+          "skin": "#e39a62",
+          "shirt": "#67b9c9",
+          "accent": "#29759d",
+          "hat": "none",
+          "glasses": "none",
+          "gear": "none",
+          "prop": "none"
+        }
+      },
+      "costume_riceCooker": {
+        "base": "human@1",
+        "name": "Rice cooker",
+        "height": 100,
+        "build": 98,
+        "head": 101,
+        "eyeSize": 105,
+        "shape": "round",
+        "hair": "bald",
+        "hairColor": "#442340",
+        "brows": "thick",
+        "nose": "small",
+        "detail": "none",
+        "outfit": "riceCooker",
+        "action": "idle",
+        "rig": {
+          "skin": "#e39a62",
+          "shirt": "#f0dfc7",
+          "accent": "#d66c77",
+          "hat": "none",
+          "glasses": "none",
+          "gear": "none",
+          "prop": "none"
+        }
+      },
+      "costume_crtSuit": {
+        "base": "human@1",
+        "name": "TV tabung",
+        "height": 100,
+        "build": 98,
+        "head": 101,
+        "eyeSize": 105,
+        "shape": "round",
+        "hair": "bald",
+        "hairColor": "#442340",
+        "brows": "thick",
+        "nose": "small",
+        "detail": "none",
+        "outfit": "crtSuit",
+        "action": "idle",
+        "rig": {
+          "skin": "#e39a62",
+          "shirt": "#766a55",
+          "accent": "#9ad5b0",
+          "hat": "none",
+          "glasses": "none",
+          "gear": "none",
+          "prop": "none"
+        }
+      },
+      "costume_parcelBox": {
+        "base": "human@1",
+        "name": "Kardus paket",
+        "height": 100,
+        "build": 98,
+        "head": 101,
+        "eyeSize": 105,
+        "shape": "round",
+        "hair": "bald",
+        "hairColor": "#442340",
+        "brows": "thick",
+        "nose": "small",
+        "detail": "none",
+        "outfit": "parcelBox",
+        "action": "idle",
+        "rig": {
+          "skin": "#e39a62",
+          "shirt": "#be9665",
+          "accent": "#f0d59a",
+          "hat": "none",
+          "glasses": "none",
+          "gear": "none",
+          "prop": "none"
+        }
+      },
+      "costume_durianSuit": {
+        "base": "human@1",
+        "name": "Durian hidup",
+        "height": 100,
+        "build": 98,
+        "head": 101,
+        "eyeSize": 105,
+        "shape": "round",
+        "hair": "bald",
+        "hairColor": "#442340",
+        "brows": "thick",
+        "nose": "small",
+        "detail": "none",
+        "outfit": "durianSuit",
+        "action": "idle",
+        "rig": {
+          "skin": "#e39a62",
+          "shirt": "#829b4a",
+          "accent": "#c1ca68",
+          "hat": "none",
+          "glasses": "none",
+          "gear": "none",
+          "prop": "none"
+        }
+      },
+      "costume_saucerSuit": {
+        "base": "human@1",
+        "name": "Piring terbang",
+        "height": 100,
+        "build": 98,
+        "head": 101,
+        "eyeSize": 105,
+        "shape": "round",
+        "hair": "bald",
+        "hairColor": "#442340",
+        "brows": "thick",
+        "nose": "small",
+        "detail": "none",
+        "outfit": "saucerSuit",
+        "action": "idle",
+        "rig": {
+          "skin": "#e39a62",
+          "shirt": "#778ca9",
+          "accent": "#78d9e4",
+          "hat": "none",
+          "glasses": "none",
+          "gear": "none",
+          "prop": "none"
+        }
+      },
+      "mat": {
+        "base": "human@1",
+        "name": "Cak Mat",
+        "height": 100,
+        "build": 118,
+        "head": 99,
+        "eyeSize": 105,
+        "shape": "square",
+        "hair": "part",
+        "hairColor": "#25202b",
+        "brows": "thick",
+        "nose": "big",
+        "detail": "stache",
+        "outfit": "stripes",
+        "action": "idle",
+        "rig": {
+          "skin": "#c87e4e",
+          "shirt": "#d43633",
+          "accent": "#263649",
+          "hat": "peci"
+        }
+      },
+      "imah": {
+        "base": "human@1",
+        "name": "Mbak Imah",
+        "height": 97,
+        "build": 102,
+        "head": 103,
+        "eyeSize": 111,
+        "shape": "oval",
+        "hair": "buns",
+        "hairColor": "#392439",
+        "brows": "thick",
+        "nose": "small",
+        "detail": "mole",
+        "outfit": "bib",
+        "action": "idle",
+        "rig": {
+          "skin": "#de935e",
+          "shirt": "#fcaf39",
+          "accent": "#26776d",
+          "glasses": "round"
+        }
+      },
+      "narto": {
+        "base": "human@1",
+        "name": "Bang Narto",
+        "height": 100,
+        "build": 114,
+        "head": 104,
+        "eyeSize": 105,
+        "shape": "square",
+        "hair": "shortWork",
+        "hairColor": "#2f2425",
+        "brows": "thick",
+        "nose": "big",
+        "detail": "stache",
+        "outfit": "workShirt",
+        "action": "idle",
+        "rig": {
+          "skin": "#ce935f",
+          "shirt": "#8a804e",
+          "accent": "#383e35",
+          "hat": "none"
+        }
+      },
+      "ujangBakso": {
+        "base": "human@1",
+        "name": "Mang Ujang",
+        "height": 102,
+        "build": 91,
+        "head": 103,
+        "eyeSize": 97,
+        "shape": "long",
+        "hair": "silverPart",
+        "hairColor": "#403c3b",
+        "brows": "flat",
+        "nose": "long",
+        "detail": "goatee",
+        "outfit": "baksoApron",
+        "action": "idle",
+        "rig": {
+          "skin": "#bb8054",
+          "shirt": "#bf9258",
+          "accent": "#41535a",
+          "hat": "none"
+        }
+      }
+    },
+    "options": {
+      "base": {
+        "human@1": "Human",
+        "alien@cephalid": "Cephalid",
+        "alien@cyclops": "Cyclops",
+        "alien@insectoid": "Insectoid",
+        "alien@gelatin": "Gelatin",
+        "alien@bumkin": "Bumkin (Kepala Belah)",
+        "alien@chronid": "Chronid (Cranial Fan)"
+      },
+      "shape": {
+        "oval": "Oval",
+        "round": "Bulat",
+        "square": "Kotak",
+        "long": "Lonjong"
+      },
+      "hair": {
+        "messy": "Acak",
+        "part": "Klimis",
+        "curl": "Keriting",
+        "bob": "Bob",
+        "bun": "Cepol",
+        "twins": "Kuncir",
+        "hawk": "Mohawk",
+        "bald": "Botak",
+        "pompadour": "Jambul",
+        "waves": "Ombak",
+        "braids": "Kepang",
+        "afro": "Afro",
+        "bowl": "Mangkok",
+        "punk": "Duri",
+        "locs": "Gimbal",
+        "ponytail": "Ekor kuda",
+        "buns": "Dua cepol",
+        "sage": "Pertapa",
+        "tentacle": "Tentakel",
+        "sprout": "Tunas",
+        "shortWork": "Pendek berantakan",
+        "silverPart": "Belah samping uban"
+      },
+      "brows": {
+        "flat": "Datar",
+        "thick": "Tebal",
+        "mad": "Galak",
+        "sad": "Sendu"
+      },
+      "nose": {
+        "small": "Kecil",
+        "big": "Bulatan",
+        "long": "Mancung"
+      },
+      "detail": {
+        "none": "Polos",
+        "stache": "Kumis",
+        "beard": "Janggut",
+        "spots": "Bintik",
+        "blush": "Pipi merah",
+        "scar": "Bekas luka",
+        "goatee": "Janggut tipis",
+        "mole": "Tahi lalat",
+        "curly": "Kumis lentik",
+        "paint": "Cat wajah",
+        "bandage": "Plester",
+        "third": "Mata ketiga",
+        "wearyFace": "Wajah lelah",
+        "fatherFace": "Kumis & garis usia"
+      },
+      "outfit": {
+        "hoodie": "Hoodie",
+        "polo": "Kemeja",
+        "stripes": "Garis",
+        "jacket": "Jaket",
+        "bib": "Overall",
+        "tee": "Kaos",
+        "suit": "Jas mafia",
+        "gi": "Pesilat",
+        "lab": "Jas lab",
+        "armor": "Baja",
+        "batik": "Batik",
+        "sailor": "Pelaut",
+        "chef": "Koki",
+        "jersey": "Jersey",
+        "cape": "Penyihir",
+        "bones": "Kerangka",
+        "space": "Astronaut",
+        "clown": "Badut",
+        "workShirt": "Kaos kerja sederhana",
+        "fatherShirt": "Kemeja bapak sederhana",
+        "denim": "Denim jacket",
+        "pajamas": "Pajama set",
+        "raincoat": "Raincoat",
+        "sporty": "Track jacket",
+        "warungApron": "Warung apron",
+        "mechanic": "Mechanic coveralls",
+        "courier": "Delivery vest",
+        "medic": "Medic scrubs",
+        "guardUniform": "Security uniform",
+        "royalGuard": "Royal guard",
+        "merchantRobe": "Wandering merchant",
+        "wanderer": "Desert wanderer",
+        "ronin": "Ronin traveller",
+        "mysticRobe": "Ritual robe",
+        "retroPilot": "Retro space pilot",
+        "quantumSuit": "Quantum suit",
+        "salvageSuit": "Scrap collector",
+        "bioSuit": "Alien bio-suit",
+        "noodleCup": "Cup mi berjalan",
+        "chipPacket": "Bungkus ciki",
+        "waterJug": "Galon berjalan",
+        "riceCooker": "Rice cooker",
+        "crtSuit": "TV tabung",
+        "parcelBox": "Kardus paket",
+        "durianSuit": "Durian hidup",
+        "saucerSuit": "Piring terbang",
+        "baksoApron": "Celemek Mang Ujang"
+      }
+    },
+    "bounds": {
+      "height": [
+        75,
+        120
+      ],
+      "build": [
+        70,
+        148
+      ],
+      "head": [
+        80,
+        120
+      ],
+      "eyeSize": [
+        70,
+        120
+      ]
+    },
+    "limit": 4,
+    "motions": [
+      "idle",
+      "talk",
+      "wave",
+      "shrug",
+      "nod",
+      "laugh",
+      "luck",
+      "shock",
+      "walk",
+      "run",
+      "jump",
+      "crouch"
+    ],
+    "costumes": {
+      "denim": {
+        "name": "Denim jacket",
+        "cat": "daily",
+        "shirt": "#537796",
+        "accent": "#d6b08a",
+        "hair": "shortWork",
+        "hat": "none"
+      },
+      "pajamas": {
+        "name": "Pajama set",
+        "cat": "daily",
+        "shirt": "#ada4dc",
+        "accent": "#f5e5bc",
+        "hair": "messy",
+        "hat": "none"
+      },
+      "raincoat": {
+        "name": "Raincoat",
+        "cat": "daily",
+        "shirt": "#e8b535",
+        "accent": "#47566a",
+        "hair": "bald",
+        "hat": "cap"
+      },
+      "sporty": {
+        "name": "Track jacket",
+        "cat": "daily",
+        "shirt": "#496b87",
+        "accent": "#e9d5b8",
+        "hair": "part",
+        "hat": "cap"
+      },
+      "warungApron": {
+        "name": "Warung apron",
+        "cat": "work",
+        "shirt": "#d09b66",
+        "accent": "#497c63",
+        "hair": "shortWork",
+        "hat": "peci"
+      },
+      "mechanic": {
+        "name": "Mechanic coveralls",
+        "cat": "work",
+        "shirt": "#596b83",
+        "accent": "#e5a449",
+        "hair": "shortWork",
+        "hat": "cap"
+      },
+      "courier": {
+        "name": "Delivery vest",
+        "cat": "work",
+        "shirt": "#268d73",
+        "accent": "#e0d3ac",
+        "hair": "shortWork",
+        "hat": "cap"
+      },
+      "medic": {
+        "name": "Medic scrubs",
+        "cat": "work",
+        "shirt": "#63b6be",
+        "accent": "#f5ead9",
+        "hair": "part",
+        "hat": "none"
+      },
+      "guardUniform": {
+        "name": "Security uniform",
+        "cat": "work",
+        "shirt": "#334c64",
+        "accent": "#dcb765",
+        "hair": "shortWork",
+        "hat": "cap"
+      },
+      "royalGuard": {
+        "name": "Royal guard",
+        "cat": "fantasy",
+        "shirt": "#904b4b",
+        "accent": "#e2b66e",
+        "hair": "part",
+        "hat": "crown"
+      },
+      "merchantRobe": {
+        "name": "Wandering merchant",
+        "cat": "fantasy",
+        "shirt": "#967344",
+        "accent": "#5c8579",
+        "hair": "sage",
+        "hat": "none"
+      },
+      "wanderer": {
+        "name": "Desert wanderer",
+        "cat": "fantasy",
+        "shirt": "#d0b58c",
+        "accent": "#795879",
+        "hair": "bald",
+        "hat": "none"
+      },
+      "ronin": {
+        "name": "Ronin traveller",
+        "cat": "fantasy",
+        "shirt": "#5d6985",
+        "accent": "#a65b4a",
+        "hair": "ponytail",
+        "hat": "none"
+      },
+      "mysticRobe": {
+        "name": "Ritual robe",
+        "cat": "fantasy",
+        "shirt": "#59466d",
+        "accent": "#d7b76b",
+        "hair": "sage",
+        "hat": "witch"
+      },
+      "retroPilot": {
+        "name": "Retro space pilot",
+        "cat": "future",
+        "shirt": "#bd765b",
+        "accent": "#e2d6ab",
+        "hair": "bald",
+        "hat": "none"
+      },
+      "quantumSuit": {
+        "name": "Quantum suit",
+        "cat": "future",
+        "shirt": "#343953",
+        "accent": "#69d8ca",
+        "hair": "bald",
+        "hat": "none"
+      },
+      "salvageSuit": {
+        "name": "Scrap collector",
+        "cat": "future",
+        "shirt": "#94966d",
+        "accent": "#dfaa64",
+        "hair": "shortWork",
+        "hat": "none"
+      },
+      "bioSuit": {
+        "name": "Alien bio-suit",
+        "cat": "future",
+        "shirt": "#557e76",
+        "accent": "#ecc0db",
+        "hair": "bald",
+        "hat": "none"
+      },
+      "noodleCup": {
+        "name": "Cup mi berjalan",
+        "cat": "absurd",
+        "shirt": "#de6942",
+        "accent": "#fae3a1",
+        "hair": "bald",
+        "hat": "none"
+      },
+      "chipPacket": {
+        "name": "Bungkus ciki",
+        "cat": "absurd",
+        "shirt": "#df9f3e",
+        "accent": "#8f463b",
+        "hair": "bald",
+        "hat": "none"
+      },
+      "waterJug": {
+        "name": "Galon berjalan",
+        "cat": "absurd",
+        "shirt": "#67b9c9",
+        "accent": "#29759d",
+        "hair": "bald",
+        "hat": "none"
+      },
+      "riceCooker": {
+        "name": "Rice cooker",
+        "cat": "absurd",
+        "shirt": "#f0dfc7",
+        "accent": "#d66c77",
+        "hair": "bald",
+        "hat": "none"
+      },
+      "crtSuit": {
+        "name": "TV tabung",
+        "cat": "absurd",
+        "shirt": "#766a55",
+        "accent": "#9ad5b0",
+        "hair": "bald",
+        "hat": "none"
+      },
+      "parcelBox": {
+        "name": "Kardus paket",
+        "cat": "absurd",
+        "shirt": "#be9665",
+        "accent": "#f0d59a",
+        "hair": "bald",
+        "hat": "none"
+      },
+      "durianSuit": {
+        "name": "Durian hidup",
+        "cat": "absurd",
+        "shirt": "#829b4a",
+        "accent": "#c1ca68",
+        "hair": "bald",
+        "hat": "none"
+      },
+      "saucerSuit": {
+        "name": "Piring terbang",
+        "cat": "absurd",
+        "shirt": "#778ca9",
+        "accent": "#78d9e4",
+        "hair": "bald",
+        "hat": "none"
+      }
+    },
+    "outfitCategories": {
+      "daily": {
+        "label": "Sehari-hari",
+        "ids": [
+          "hoodie",
+          "polo",
+          "stripes",
+          "jacket",
+          "bib",
+          "tee",
+          "workShirt",
+          "fatherShirt",
+          "batik",
+          "jersey",
+          "denim",
+          "pajamas",
+          "raincoat",
+          "sporty"
+        ]
+      },
+      "work": {
+        "label": "Profesi",
+        "ids": [
+          "suit",
+          "lab",
+          "chef",
+          "sailor",
+          "warungApron",
+          "mechanic",
+          "courier",
+          "medic",
+          "guardUniform"
+        ]
+      },
+      "fantasy": {
+        "label": "Fantasi",
+        "ids": [
+          "gi",
+          "armor",
+          "cape",
+          "bones",
+          "clown",
+          "royalGuard",
+          "merchantRobe",
+          "wanderer",
+          "ronin",
+          "mysticRobe"
+        ]
+      },
+      "future": {
+        "label": "Antariksa",
+        "ids": [
+          "space",
+          "retroPilot",
+          "quantumSuit",
+          "salvageSuit",
+          "bioSuit"
+        ]
+      },
+      "absurd": {
+        "label": "Nyeleneh",
+        "ids": [
+          "noodleCup",
+          "chipPacket",
+          "waterJug",
+          "riceCooker",
+          "crtSuit",
+          "parcelBox",
+          "durianSuit",
+          "saucerSuit"
+        ]
+      }
+    }
+  },
+  "assets": {
+    "glasses": {
+      "none": "Tanpa",
+      "round": "Bulat",
+      "sun": "Hitam",
+      "star": "Bintang",
+      "visor": "Visor",
+      "patch": "Bajak laut",
+      "mono": "Monokel",
+      "pixel": "Piksel",
+      "hypno": "Hipnotis"
+    },
+    "gear": {
+      "none": "Tanpa",
+      "pack": "Ransel",
+      "scarf": "Syal",
+      "phones": "Headphone",
+      "chain": "Rantai emas",
+      "wings": "Sayap",
+      "bat": "Kelelawar",
+      "bow": "Dasi kupu",
+      "tank": "Roket",
+      "tentacles": "Gurita",
+      "float": "Pelampung",
+      "ruff": "Kerah sirkus"
+    },
+    "prop": {
+      "none": "Kosong",
+      "fan": "Kipas",
+      "phone": "Ponsel",
+      "bottle": "Botol",
+      "glass": "Gelas es teh",
+      "broom": "Sapu",
+      "box": "Paket",
+      "wand": "Tongkat",
+      "jimat": "Jimat",
+      "case": "Koper",
+      "cash": "Uang",
+      "mic": "Mikrofon",
+      "rose": "Mawar",
+      "scepter": "Tongkat mata",
+      "duck": "Bebek",
+      "plunger": "Sedot WC",
+      "noodles": "Mi instan",
+      "fish": "Ikan",
+      "pan": "Wajan",
+      "hammer": "Palu",
+      "orb": "Bola ramal",
+      "scanner": "Pemindai",
+      "remote": "Remote UFO",
+      "specimen": "Spesimen",
+      "keris": "Keris",
+      "incense": "Dupa",
+      "elixir": "Ramuan",
+      "coin": "Koin hoki",
+      "ticket": "Kupon",
+      "clover": "Semanggi",
+      "rupiah500": "Koin Rp500",
+      "receiptSlip": "Struk belanja",
+      "qrisCard": "Kartu QRIS (fiktif)",
+      "shoppingBag": "Kantong belanja",
+      "snackPack": "Bungkus ciki",
+      "wrappedCandy": "Permen bungkus",
+      "miniGalon": "Galon berpegangan",
+      "umbrellaFolded": "Payung lipat",
+      "coffeeCup": "Kopi takeaway",
+      "waferBite": "Wafer cokelat",
+      "timeDriver": "Pengendali waktu",
+      "dimensionCase": "Koper dimensi",
+      "runeTalisman": "Jimat prismatik",
+      "chronalCell": "Inti temporal",
+      "noodleCrates": "Lima dus mi instan"
+    },
+    "manpu": {
+      "none": "Tanpa",
+      "anger": "Kesal",
+      "sweat": "Gugup",
+      "question": "Bingung",
+      "alert": "Kaget",
+      "love": "Suka",
+      "shine": "Takjub",
+      "gloom": "Suram",
+      "sleep": "Tidur",
+      "panic": "Panik",
+      "idea": "Ide",
+      "rage": "Murka",
+      "broken": "Patah hati",
+      "dizzy": "Pusing",
+      "hunger": "Lapar",
+      "sob": "Menangis",
+      "skull": "K.O.",
+      "curse": "Terkutuk",
+      "greed": "Cuan",
+      "laugh": "Ngakak",
+      "music": "Bersenandung",
+      "shock": "Tersambar",
+      "freeze": "Beku",
+      "quiet": "Hening",
+      "sick": "Mual",
+      "soul": "Roh lepas",
+      "poop": "Apes",
+      "target": "Fokus",
+      "clock": "Menunggu"
+    },
+    "hat": {
+      "none": "Tanpa",
+      "fedora": "Fedora",
+      "crown": "Mahkota",
+      "peci": "Peci",
+      "cap": "Topi bisbol",
+      "witch": "Penyihir",
+      "horns": "Tanduk",
+      "halo": "Halo",
+      "rabbit": "Kelinci",
+      "pot": "Panci",
+      "ufo": "UFO",
+      "fish": "Ikan",
+      "mushroom": "Jamur",
+      "toilet": "Sedot WC",
+      "chairCrown": "Kursi plastik (di kepala)"
+    },
+    "fx": {
+      "none": "Tanpa",
+      "surge": "Bangkit",
+      "beam": "Sinar plasma",
+      "bolt": "Petir",
+      "nova": "Ledakan",
+      "seal": "Rajah",
+      "void": "Pusaran",
+      "speed": "Kecepatan",
+      "impact": "Hantaman",
+      "money": "Hujan uang",
+      "toxic": "Asap racun",
+      "dread": "Intimidasi",
+      "petal": "Bunga",
+      "storm": "Hujan",
+      "timeRewind": "Putar balik waktu",
+      "timeFreeze": "Waktu berhenti",
+      "portalPulse": "Retakan dimensi",
+      "gravityFlip": "Gravitasi terbalik",
+      "sizePulse": "Pulse perubahan skala"
+    },
+    "tone": {
+      "gold": "Emas",
+      "azure": "Biru es",
+      "violet": "Ungu",
+      "ruby": "Merah",
+      "acid": "Lumut",
+      "pink": "Merah muda"
+    },
+    "aim": {
+      "auto": "Otomatis",
+      "right": "Kanan",
+      "left": "Kiri",
+      "up": "Atas"
+    }
+  },
+  "baseColors": {
+    "ubi": {
+      "shirt": "#ff750e",
+      "skin": "#b3df28",
+      "accent": "#2854bd"
+    },
+    "mbah": {
+      "shirt": "#292027",
+      "skin": "#e79a55",
+      "accent": "#7d3b20"
+    },
+    "jaka": {
+      "shirt": "#ffb719",
+      "skin": "#d98449",
+      "accent": "#28344c"
+    }
+  },
+  "models": {
+    "ubi": {
+      "model": "ubi@1",
+      "motions": [
+        "pull",
+        "shock",
+        "laugh",
+        "wave",
+        "magic",
+        "dance",
+        "idle",
+        "talk",
+        "pay",
+        "walk",
+        "run",
+        "jump",
+        "crouch"
+      ]
+    },
+    "mbah": {
+      "model": "mbah@1",
+      "motions": [
+        "idle",
+        "talk",
+        "grin",
+        "cast",
+        "fail",
+        "laugh",
+        "shock",
+        "nod",
+        "stand",
+        "rise",
+        "sitDown",
+        "sit",
+        "walk",
+        "run",
+        "jump",
+        "crouch"
+      ]
+    },
+    "jaka": {
+      "model": "jaka@1",
+      "motions": [
+        "idle",
+        "talk",
+        "wave",
+        "shrug",
+        "nod",
+        "laugh",
+        "luck",
+        "shock",
+        "walk",
+        "run",
+        "jump",
+        "crouch"
+      ]
+    }
+  },
+  "sets": [
+    "studio",
+    "village",
+    "customworld"
+  ],
+  "cameras": [
+    "chase",
+    "follow"
+  ],
+  "pov": [
+    "normal",
+    "establishing",
+    "twoShot",
+    "fullShot",
+    "mediumShot",
+    "closeUp",
+    "extremeClose",
+    "reaction",
+    "detail",
+    "front",
+    "rear",
+    "profileLeft",
+    "profileRight",
+    "threeQuarterL",
+    "threeQuarterR",
+    "highAngle",
+    "overhead",
+    "wormEye",
+    "dutch",
+    "first",
+    "shoulder",
+    "otsLeft",
+    "otsRight",
+    "left",
+    "right",
+    "top",
+    "low"
+  ],
+  "povActor": [
+    "auto",
+    "ubi",
+    "mbah",
+    "jaka",
+    "guest0",
+    "guest1",
+    "guest2",
+    "guest3"
+  ],
+  "cameraPresets": {
+    "normal": {
+      "label": "Kamera utama",
+      "description": "Kamera utama proyek atau framing kustom lama.",
+      "category": "Dasar"
+    },
+    "establishing": {
+      "label": "Establishing / wide",
+      "description": "Perkenalkan warung, portal, lingkungan dan posisi semua tokoh.",
+      "category": "Coverage cerita"
+    },
+    "twoShot": {
+      "label": "Two-shot",
+      "description": "Dua tokoh berbicara atau berinteraksi dalam komposisi yang sama.",
+      "category": "Coverage cerita"
+    },
+    "fullShot": {
+      "label": "Full body",
+      "description": "Seluruh tubuh, cocok untuk berjalan dan aksi fisik.",
+      "category": "Coverage cerita"
+    },
+    "mediumShot": {
+      "label": "Medium / pinggang",
+      "description": "Dialog dengan gestur tangan serta ekspresi.",
+      "category": "Coverage cerita"
+    },
+    "closeUp": {
+      "label": "Close-up wajah",
+      "description": "Kejutan, emosi, dialog atau reveal.",
+      "category": "Coverage cerita"
+    },
+    "extremeClose": {
+      "label": "Extreme close-up",
+      "description": "Detail mata atau reaksi yang sangat kuat.",
+      "category": "Coverage cerita"
+    },
+    "reaction": {
+      "label": "Reaction shot",
+      "description": "Otomatis pilih lawan bicara; ekspresi memberi punchline.",
+      "category": "Coverage cerita"
+    },
+    "detail": {
+      "label": "Detail genggaman",
+      "description": "Fokus barang, transaksi, atau benda di tangan.",
+      "category": "Coverage cerita"
+    },
+    "front": {
+      "label": "Depan / eye-level",
+      "description": "Tampak depan, setinggi mata tokoh.",
+      "category": "Arah kamera"
+    },
+    "rear": {
+      "label": "Belakang / third person",
+      "description": "Ikuti arah pandang dan langkah tokoh dari belakang.",
+      "category": "Arah kamera"
+    },
+    "profileLeft": {
+      "label": "Profil kiri 90°",
+      "description": "Siluet, hubungan ruang, gerak menyamping.",
+      "category": "Arah kamera"
+    },
+    "profileRight": {
+      "label": "Profil kanan 90°",
+      "description": "Siluet, hubungan ruang, gerak menyamping.",
+      "category": "Arah kamera"
+    },
+    "threeQuarterL": {
+      "label": "Tiga perempat kiri",
+      "description": "Sudut 45° untuk volume wajah dan gerak natural.",
+      "category": "Arah kamera"
+    },
+    "threeQuarterR": {
+      "label": "Tiga perempat kanan",
+      "description": "Sudut 45° untuk volume wajah dan gerak natural.",
+      "category": "Arah kamera"
+    },
+    "highAngle": {
+      "label": "High angle",
+      "description": "Kamera sedikit di atas mata untuk situasi rentan.",
+      "category": "Arah kamera"
+    },
+    "overhead": {
+      "label": "Bird’s-eye / overhead",
+      "description": "Tampak nyaris tegak lurus dari atas untuk peta atau aksi.",
+      "category": "Arah kamera"
+    },
+    "wormEye": {
+      "label": "Worm’s-eye / rendah",
+      "description": "Kamera dekat lantai menghadap atas, untuk tokoh besar.",
+      "category": "Arah kamera"
+    },
+    "dutch": {
+      "label": "Dutch tilt",
+      "description": "Horizon miring untuk situasi absurd atau mistis.",
+      "category": "Arah kamera"
+    },
+    "first": {
+      "label": "Dari mata tokoh (POV)",
+      "description": "Penonton melihat apa yang sedang dilihat tokoh.",
+      "category": "Interaksi"
+    },
+    "shoulder": {
+      "label": "Dari bahu tokoh (lama)",
+      "description": "Sudut bahu yang kompatibel dengan proyek sebelumnya.",
+      "category": "Interaksi"
+    },
+    "otsLeft": {
+      "label": "Over-the-shoulder kiri",
+      "description": "Pundak kiri foreground, fokus pada lawan bicara.",
+      "category": "Interaksi"
+    },
+    "otsRight": {
+      "label": "Over-the-shoulder kanan",
+      "description": "Pundak kanan foreground, fokus pada lawan bicara.",
+      "category": "Interaksi"
+    },
+    "left": {
+      "label": "Samping kiri (detail)",
+      "description": "Sudut kiri untuk transaksi atau properti.",
+      "category": "Sudut lama"
+    },
+    "right": {
+      "label": "Samping kanan (detail)",
+      "description": "Sudut kanan untuk transaksi atau properti.",
+      "category": "Sudut lama"
+    },
+    "top": {
+      "label": "Dari atas (detail)",
+      "description": "Sudut atas untuk transaksi atau properti.",
+      "category": "Sudut lama"
+    },
+    "low": {
+      "label": "Dari bawah (detail)",
+      "description": "Sudut bawah yang kompatibel dengan proyek lama.",
+      "category": "Sudut lama"
+    }
+  },
+  "cameraControls": {
+    "angle": [
+      -180,
+      180
+    ],
+    "pitch": [
+      4,
+      74
+    ],
+    "zoom": [
+      0.55,
+      1.75
+    ],
+    "lift": [
+      -2,
+      2
+    ],
+    "travel": [
+      "still",
+      "chase",
+      "push",
+      "back",
+      "orbit",
+      "punch"
+    ],
+    "autoTarget": "speaker",
+    "reactionAutoTarget": "nearest listener",
+    "legacyAutoTarget": "prop/first visible"
+  },
+  "cast": {
+    "trio": [
+      "ubi",
+      "mbah",
+      "jaka"
+    ],
+    "duo": [
+      "ubi",
+      "mbah"
+    ],
+    "close": [
+      "ubi",
+      "mbah"
+    ],
+    "friends": [
+      "ubi",
+      "jaka"
+    ],
+    "pair": [
+      "mbah",
+      "jaka"
+    ],
+    "ubi": [
+      "ubi"
+    ],
+    "mbah": [
+      "mbah"
+    ],
+    "jaka": [
+      "jaka"
+    ],
+    "custom": []
+  },
+  "defaults": {
+    "aspect": "9:16",
+    "resolution": 720,
+    "fps": 24
+  },
+  "poses": {
+    "motionCue": [
+      "none",
+      "notice",
+      "present",
+      "flinch",
+      "resolve",
+      "doubleTake"
+    ],
+    "motionAt": [
+      0,
+      1
+    ],
+    "motionStrength": [
+      0,
+      1
+    ],
+    "motionSide": [
+      "left",
+      "right"
+    ],
+    "propSize": [
+      70,
+      135
+    ],
+    "emotion": [
+      "auto",
+      "neutral",
+      "fear",
+      "shock",
+      "serious",
+      "smug",
+      "skeptical",
+      "joy",
+      "sad",
+      "angry",
+      "confused",
+      "relieved",
+      "devastated"
+    ],
+    "emotionFrom": [
+      "auto",
+      "neutral",
+      "fear",
+      "shock",
+      "serious",
+      "smug",
+      "skeptical",
+      "joy",
+      "sad",
+      "angry",
+      "confused",
+      "relieved",
+      "devastated"
+    ],
+    "emotionStrength": [
+      0,
+      1
+    ],
+    "emotionStart": [
+      0,
+      0.99
+    ],
+    "emotionEnd": [
+      0.01,
+      1
+    ],
+    "bodyPose": [
+      "auto",
+      "weary",
+      "listen",
+      "reveal",
+      "hope",
+      "embrace",
+      "stunned",
+      "crushed",
+      "plead",
+      "resolve",
+      "duelBrace",
+      "duelRecoil",
+      "kneel",
+      "sitStool"
+    ],
+    "bodyPoseFrom": [
+      "auto",
+      "weary",
+      "listen",
+      "reveal",
+      "hope",
+      "embrace",
+      "stunned",
+      "crushed",
+      "plead",
+      "resolve",
+      "duelBrace",
+      "duelRecoil",
+      "kneel",
+      "sitStool"
+    ],
+    "bodyPoseStart": [
+      0,
+      0.99
+    ],
+    "bodyPoseEnd": [
+      0.01,
+      1
+    ],
+    "gait": [
+      "auto",
+      "walk",
+      "run"
+    ],
+    "stance": [
+      "auto",
+      "sit",
+      "stand"
+    ],
+    "eyes": [
+      "auto",
+      "round",
+      "narrow",
+      "closed"
+    ],
+    "look": [
+      "auto",
+      "left",
+      "right",
+      "front",
+      "up",
+      "down",
+      "closed"
+    ],
+    "hand": [
+      "auto",
+      "open",
+      "point",
+      "peace",
+      "fist"
+    ],
+    "turn": [
+      -65,
+      65
+    ],
+    "yaw": [
+      -180,
+      180
+    ],
+    "x": [
+      -20,
+      20
+    ],
+    "z": [
+      -20,
+      20
+    ],
+    "endX": [
+      -20,
+      20
+    ],
+    "endZ": [
+      -20,
+      20
+    ],
+    "start": [
+      0,
+      0.99
+    ],
+    "end": [
+      0.01,
+      1
+    ],
+    "delay": [
+      0,
+      0.99
+    ]
+  }
+}

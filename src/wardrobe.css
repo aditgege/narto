@@ -1,0 +1,62 @@
+#character{color:var(--accent);border-color:#52603d}
+#studioKit{padding:0;width:min(974px,96vw);max-height:96dvh;overflow:auto}
+.kitHead,.kitBottom,.kitSave,#saveRow,#kitViews,#bases,.cue,.swatches{display:flex;align-items:center;gap:10px}
+.kitHead,.kitBottom{padding:13px 22px}
+.kitHead{border-bottom:1px solid var(--line)}
+.kitHead span,#kitMsg{color:var(--muted);font-size:12px}
+#kitClose,#applyLook{margin:0 0 0 auto;width:auto}
+.kitGrid{display:grid;grid-template-columns:1.15fr 1fr}
+.kitLeft,.kitRight{padding:20px;min-width:0}
+.kitLeft{border-right:1px solid var(--line);background:#151619}
+#kitFrame{position:relative;background:#ffe6bd;border-radius:12px;overflow:hidden;display:grid;place-items:center}
+#kitModel{position:absolute;left:18px;top:14px;font-size:16px;color:#46362c}
+#kitPreview{display:block;width:100%;height:auto;max-height:54vh;object-fit:contain;cursor:grab;touch-action:none}
+#kitPlay{background:#241b1cd9;color:white;position:absolute;right:12px;bottom:12px;border-radius:50%}
+#kitViews{justify-content:center;margin:7px 0 12px;gap:3px}
+#kitViews button{font-size:12px}
+.kitSave select,#saveRow input{flex:1;margin:0;padding:9px;font-size:12px}
+#saveRow input{border-radius:7px;background:#28292e}
+#saveRow,#kitMsg{margin-top:9px}
+#kitMsg{display:block;line-height:1.4}
+.kitRight h3{font-size:13px;font-weight:700;margin:16px 0 10px}
+.kitRight h3:first-child{margin-top:0}
+#bases button{padding:3px 3px 7px;flex-direction:column;flex:1;background:#292a30;gap:5px;font-size:12px;border:2px solid transparent;border-radius:11px}
+#bases img{width:100%;height:clamp(58px,9vh,90px);border-radius:6px;object-fit:cover}
+#kitTabs{margin:15px 0}
+#bases button.active,.choices button.active{border-color:var(--accent);color:var(--accent);background:#343c2b}
+.choices{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:7px}
+.choices button{border:1px solid #3b3d46;background:#28292f;flex-direction:column;font-size:11px;padding:8px 1px}
+.choices button:hover,#bases button:hover{background:#383b41}
+#propOptions,#manpuOptions{grid-template-columns:repeat(3,minmax(0,1fr))}
+.choices canvas{width:36px;height:36px}
+#propOptions svg{width:38px;height:38px}
+.swatches{margin:10px 0;gap:8px;flex-wrap:wrap}
+.swatches span{width:94px;font-size:12px}
+.swatches input,.swatches button{display:block;width:23px;height:23px;padding:0;border-radius:50%;cursor:pointer}
+.swatches button.active,.swatches input.active{outline:2px solid var(--accent);outline-offset:2px}
+.swatches input{background:conic-gradient(#ff8888,#ffee86,#86feae,#859aff,#f886ee,#ff8888);padding:3px}
+.swatches input::-webkit-color-swatch-wrapper{padding:0}
+.swatches input::-webkit-color-swatch{border-radius:50%;border:2px solid #26282c}
+.cue{gap:19px}
+.cue label{flex:1}
+.kitBottom{background:var(--panel);border-top:1px solid var(--line)}
+.kitBottom label{display:flex;align-items:center;margin:0 0 0 10px}
+#studioKit .hint{margin:15px 0}
+@media(max-width:1200px){#saved{display:none}}
+@media(max-width:760px){.kitGrid{display:block}#kitPreview{max-height:43vh}.kitBottom{position:sticky;bottom:0;flex-wrap:wrap;padding:10px}.kitBottom label{margin:0;font-size:11px}.kitHead{padding:8px 12px}.kitLeft,.kitRight{padding:12px}}
+
+
+.kitRight{max-height:min(660px,96dvh - 134px);overflow:auto;scrollbar-gutter:stable}
+#kitTabs{position:sticky;top:-20px;z-index:2;box-shadow:0 -15px 0 #1c1d21}
+#kitTabs button{padding:8px 3px;font-size:11px}
+#manpuOptions,#propOptions,#fxOptions{grid-template-columns:repeat(4,minmax(0,1fr))}
+#toneOptions{grid-template-columns:repeat(3,minmax(0,1fr))}
+#fxOptions canvas,.fxTiles canvas,.choices img{display:block;width:100%;height:45px;object-fit:cover;border-radius:5px}
+.choices button.modelIcon,#fxOptions button{padding:4px 4px 8px}
+#toneOptions button,#aimOptions button{flex-direction:row}
+.fxColor{height:14px;width:14px;border-radius:50%}
+#effectCue{position:sticky;bottom:-20px;background:#1c1d21;padding:5px 0 10px}
+#effectCue .hint{margin:9px 0 5px}
+#kitFrame{background:#151619}
+#kitModel{background:#ffffffca;border-radius:6px;padding:4px 9px;font-size:13px}
+#studioKit .cue label{margin:5px 0}

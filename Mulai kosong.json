@@ -1,0 +1,11 @@
+{
+  "name": "Episode baru",
+  "aspect": "9:16",
+  "clips": [
+    {
+      "move": "idle", "duration": 3, "text": "", "speaker": "ubi",
+      "face": "auto", "power": 1, "speed": 1, "cam": "duo", "travel": "still",
+      "zoom": 1, "lift": 0, "angle": 0, "bg": "#ffdfbc", "captions": true
+    }
+  ]
+}

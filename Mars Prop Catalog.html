@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="id"><meta charset="utf-8"><title>Misi Mars — asset kit</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#201b20;color:#f4e3d8;font:15px system-ui,sans-serif}header{padding:26px 34px 15px;display:flex;align-items:flex-end;justify-content:space-between}h1{margin:5px 0 0;font-size:36px;letter-spacing:-1.3px}small{color:#c4a69b;letter-spacing:.05em}p{margin:6px 0;color:#cdb6aa}#grid{display:grid;grid-template-columns:repeat(5,1fr);gap:12px;margin:0 30px 30px}.card{border:1px solid #614d49;background:#382e32;border-radius:12px;overflow:hidden}.card canvas{width:100%;height:auto;display:block}.info{padding:10px 12px 13px}.info b{display:block;font-size:16px}.dims{font-size:12px;color:#d8baac}button{background:#513d3a;color:#ffddbd;border:1px solid #8d6257;border-radius:8px;padding:8px 12px;cursor:pointer}button.active{background:#b26846;color:#fff}#status{font-size:12px;color:#d4b7a9;margin:0 30px 20px}
+</style>
+<header><div><small>PROJECT / MISSION MARS • MODULAR KIT V1</small><h1>First Colony</h1><p>10 reusable models • 3 variants each • Character-scale geometry</p></div><div id="tabs"><button class="active" data-v="0">01 / Default</button> <button data-v="1">02 / Variant</button> <button data-v="2">03 / Variant</button></div></header>
+<div id="grid"></div><div id="status">Interactive model catalog • click a variant to see the alternate design</div>
+<script src="vendor/three.min.js"></script><script src="src/scenery.js"></script><script src="src/mars-props.js"></script><script>
+const T=THREE,renderer=new T.WebGLRenderer({antialias:true,preserveDrawingBuffer:true,alpha:false});renderer.setSize(440,320);renderer.setClearColor(0xb17a63);renderer.outputColorSpace=T.SRGBColorSpace;
+const world=new T.Scene(),mat=new Map();
+const group=(parent,x=0,y=0,z=0)=>{const g=new T.Group();parent.add(g);g.position.set(x,y,z);return g};
+const mesh=(g,geo,c,x,y,z)=>{if(!c.isMaterial&&!mat.has(c))mat.set(c,new T.MeshStandardMaterial({color:c,roughness:.79}));const m=new T.Mesh(geo,c.isMaterial?c:mat.get(c));g.add(m);m.position.set(x,y,z);return m};
+const ball=(g,c,x,y,z,a,b,d,geo)=>{const m=mesh(g,geo,c,x,y,z);m.scale.set(a,b,d);return m};
+const shadow=(g,x,z,w,d)=>{const m=new T.Mesh(new T.CircleGeometry(1,48),new T.MeshBasicMaterial({color:0x624337,transparent:true,opacity:.25,depthWrite:false}));g.add(m);m.position.set(x,.008,z);m.rotation.x=-Math.PI/2;m.scale.set(w*.5,d*.5,1);return m};
+world.add(new T.HemisphereLight(0xffe7d1,0xa5897d,2.1));const sun=new T.DirectionalLight(0xffe0c1,2.7);sun.position.set(16,24,13);world.add(sun);const fill=new T.DirectionalLight(0xc1efff,.8);fill.position.set(-10,8,-10);world.add(fill);
+const kit=buildScenery({T,world,group,mesh,ball,shadow});
+function show(v){
+ grid.replaceChildren();
+ for(const [type,meta] of Object.entries(marsTypes)){
+  const o=sceneAsset(type,v);kit.update({ground:'mars',items:[o]});
+  const {size}=kit.bounds(o);
+  const span=Math.max(size[0],size[2],size[1]*1.3)*.80;
+  const cam=new T.OrthographicCamera(-span,span,span*320/440,-span*320/440,.1,250);
+  const focus=new T.Vector3(0,size[1]*.37,0);cam.position.set(38,30,48).add(focus);cam.lookAt(focus);renderer.render(world,cam);
+  const card=document.createElement('article');card.className='card';const can=document.createElement('canvas');can.width=440;can.height=320;can.getContext('2d').drawImage(renderer.domElement,0,0);card.append(can);
+  const info=document.createElement('div');info.className='info';info.innerHTML='<b>'+meta.variants[v]+' · '+meta.label+'</b><span class="dims">'+(size[0]/3.3).toFixed(1)+' × '+(size[2]/3.3).toFixed(1)+' m · H '+(size[1]/3.3).toFixed(1)+' m</span>';card.append(info);grid.append(card);
+ }
+ document.body.dataset.ready='true';
+}
+for(const b of tabs.children)b.onclick=()=>{for(const a of tabs.children)a.classList.toggle('active',a===b);show(+b.dataset.v)};show(0);
+</script></html>

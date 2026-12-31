@@ -1,0 +1,4 @@
+const fs=require('fs'),p='src/scenery-editor.js';let s=fs.readFileSync(p,'utf8');const a="sceneOptions($('sceneGround'),Object.entries(sceneGrounds)";if(!s.includes('const farmTab=')){if(!s.includes(a))throw Error('mark missing'); s=s.replace(a,"const farmTab=document.createElement('button');farmTab.dataset.owner='farm';farmTab.textContent='Kebun';$('sceneGroups').append(farmTab);\n"+a);}
+const b="if(owner==='kota')$('sceneKit').textContent='Pakai contoh kawasan'";if(!s.includes("owner==='farm')$('sceneKit')"))s=s.replace(b,b+"\n if(owner==='farm')$('sceneKit').textContent='Pakai set kebun Jojo Mart'");
+fs.writeFileSync(p,s);
+const f='src/farm.js';let d=fs.readFileSync(f,'utf8');d=d.replace("add('farmGrave',1,22.4,-24,0,.78)","add('farmGrave',1,19.6,-24,0,.78)").replace(";add('baksoCoffee',0,7.4,3.8,0,.60)","");fs.writeFileSync(f,d);

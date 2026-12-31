@@ -1,0 +1,132 @@
+{
+  "name": "Uji dunia 3D",
+  "aspect": "16:9",
+  "clips": [
+    {
+      "move": "idle",
+      "duration": 6,
+      "text": "",
+      "speaker": "ubi",
+      "mbah": "idle",
+      "jaka": "idle",
+      "rig": {
+        "ubi": {
+          "x": -3.5,
+          "z": -5.5,
+          "via": [
+            [
+              -2,
+              -1
+            ],
+            [
+              1.5,
+              1
+            ]
+          ],
+          "endX": 3,
+          "endZ": 5.5
+        }
+      },
+      "set": "village",
+      "follow": "ubi",
+      "face": "auto",
+      "power": 1,
+      "speed": 1,
+      "cam": "ubi",
+      "travel": "still",
+      "zoom": 0.92,
+      "lift": 0,
+      "pitch": 14,
+      "angle": 25,
+      "bg": "#ffdfbc",
+      "captions": true
+    },
+    {
+      "move": "idle",
+      "duration": 6,
+      "text": "",
+      "speaker": "ubi",
+      "mbah": "idle",
+      "jaka": "idle",
+      "rig": {
+        "jaka": {
+          "x": 0.5,
+          "z": 6,
+          "via": [
+            [
+              0.3,
+              1
+            ],
+            [
+              -2.2,
+              -2.6
+            ]
+          ],
+          "endX": -6,
+          "endZ": -3.2
+        }
+      },
+      "set": "village",
+      "follow": "jaka",
+      "face": "auto",
+      "power": 1,
+      "speed": 1,
+      "cam": "jaka",
+      "travel": "chase",
+      "zoom": 0.82,
+      "lift": 0,
+      "pitch": 18,
+      "angle": 0,
+      "bg": "#ffdfbc",
+      "captions": true
+    },
+    {
+      "move": "idle",
+      "duration": 3,
+      "text": "",
+      "speaker": "ubi",
+      "mbah": "grin",
+      "jaka": "luck",
+      "rig": {},
+      "set": "village",
+      "follow": "none",
+      "face": "auto",
+      "power": 1,
+      "speed": 1,
+      "cam": "trio",
+      "travel": "orbit",
+      "zoom": 1,
+      "lift": 0,
+      "pitch": 22,
+      "angle": -12,
+      "bg": "#ffdfbc",
+      "captions": true
+    },
+    {
+      "move": "wave",
+      "duration": 3,
+      "text": "",
+      "speaker": "ubi",
+      "mbah": "nod",
+      "jaka": "shrug",
+      "rig": {
+        "ubi": {
+          "hand": "peace"
+        }
+      },
+      "set": "studio",
+      "follow": "none",
+      "face": "auto",
+      "power": 1,
+      "speed": 1,
+      "cam": "trio",
+      "travel": "still",
+      "zoom": 1,
+      "lift": 0,
+      "pitch": 16,
+      "angle": 0,
+      "bg": "#ffdfbc",
+      "captions": true
+    }
+  ]
+}

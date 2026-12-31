@@ -1,0 +1,22 @@
+{
+  "name":"Jojo Mart - Agent Multiplanet Starter",
+  "aspect":"9:16",
+  "clips":[
+    {
+      "jojo":"portal","tujuanPortal":"closed","duration":3,"pov":"establishing",
+      "extras":[{"preset":"costume_warungApron","name":"Narto","action":"idle","rig":{"x":-5.9,"z":1.8,"yaw":-20}}]
+    },
+    {
+      "jojo":"portal","tujuanPortal":"orbit","duration":3,"pov":"establishing",
+      "extras":[{"preset":"costume_warungApron","name":"Narto","action":"idle","rig":{"x":-5.9,"z":1.8,"yaw":-20}},{"preset":"alien_bumkin","name":"Bumkin","outfit":"saucerSuit","action":"walk","rig":{"shirt":"#778ca9","accent":"#78d9e4","x":-9.1,"z":0.65,"endX":-9.1,"endZ":3.0}}]
+    },
+    {
+      "jojo":"portal","tujuanPortal":"verda","duration":3,"pov":"mediumShot","povActor":"guest1","speaker":"guest1","text":"Bang, sini jual ciki?",
+      "extras":[{"preset":"costume_warungApron","name":"Narto","action":"idle","rig":{"x":-5.9,"z":1.8,"yaw":-20}},{"preset":"alien_bumkin","name":"Bumkin","outfit":"saucerSuit","action":"talk","rig":{"shirt":"#778ca9","accent":"#78d9e4","x":-9.1,"z":3.0,"yaw":20}}]
+    },
+    {
+      "jojo":"portal","tujuanPortal":"thalassa","duration":3,"pov":"reaction","speaker":"guest1","povActor":"guest0",
+      "extras":[{"preset":"costume_warungApron","name":"Narto","action":"idle","rig":{"x":-5.9,"z":1.8,"yaw":-20,"emotion":"shock"}},{"preset":"alien_bumkin","name":"Bumkin","outfit":"saucerSuit","action":"idle","rig":{"shirt":"#778ca9","accent":"#78d9e4","x":-9.1,"z":3.0,"yaw":20}}]
+    }
+  ]
+}

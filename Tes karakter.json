@@ -1,0 +1,56 @@
+{
+  "name": "Tes karakter",
+  "aspect": "16:9",
+  "clips": [
+    {
+      "duration": 2.5,
+      "tags": "studio ubi.idle ubi.glasses.round ubi.gear.phones ubi.prop.fan ubi.manpu.sweat",
+      "rig": {
+        "ubi": {
+          "enter": 0.17,
+          "exit": 0.89,
+          "eyes": "round",
+          "look": "right"
+        }
+      },
+      "travel": "orbit",
+      "bg": "#ffe0ad"
+    },
+    {
+      "duration": 2.5,
+      "tags": "studio mbah.grin mbah.gear.scarf mbah.prop.wand mbah.manpu.anger",
+      "rig": {
+        "mbah": {
+          "shirt": "#473064",
+          "enter": 0.22,
+          "exit": 0.9
+        }
+      },
+      "travel": "push",
+      "zoom": 0.86,
+      "bg": "#ddcdff"
+    },
+    {
+      "duration": 3,
+      "tags": "village jaka.idle follow.jaka jaka.gear.pack jaka.prop.phone jaka.manpu.question",
+      "rig": {
+        "jaka": {
+          "z": -3,
+          "x": -1,
+          "endX": 1,
+          "endZ": 2.7,
+          "enter": 0.28,
+          "exit": 0.88,
+          "turn": -12,
+          "shirt": "#288675"
+        }
+      },
+      "angle": 22
+    },
+    {
+      "duration": 2,
+      "tags": "studio ubi.idle mbah.idle jaka.idle ubi.prop.box ubi.glasses.sun mbah.gear.phones mbah.prop.bottle jaka.glasses.star ubi.manpu.alert mbah.manpu.gloom jaka.manpu.shine",
+      "zoom": 0.91
+    }
+  ]
+}

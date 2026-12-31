@@ -1,0 +1,303 @@
+{
+  "name": "Set kampung V6",
+  "aspect": "16:9",
+  "clips": [
+    {
+      "move": "wave",
+      "duration": 3,
+      "text": "",
+      "speaker": "ubi",
+      "mbah": "idle",
+      "jaka": "nod",
+      "extras": [],
+      "rig": {},
+      "scenery": {
+        "ground": "grass",
+        "items": [
+          {
+            "type": "road",
+            "variant": 2,
+            "color": "#aa916d",
+            "x": 0,
+            "z": 1,
+            "yaw": 0,
+            "scale": 1.5
+          },
+          {
+            "type": "house",
+            "variant": 0,
+            "color": "#e8bf89",
+            "x": -10,
+            "z": -11,
+            "yaw": 0,
+            "scale": 1
+          },
+          {
+            "type": "shop",
+            "variant": 0,
+            "color": "#cf7456",
+            "x": 8,
+            "z": -9,
+            "yaw": -13,
+            "scale": 1
+          },
+          {
+            "type": "tree",
+            "variant": 0,
+            "color": "#608e47",
+            "x": -18,
+            "z": -4,
+            "yaw": 0,
+            "scale": 1
+          },
+          {
+            "type": "tree",
+            "variant": 2,
+            "color": "#a7a053",
+            "x": 18,
+            "z": -12,
+            "yaw": 20,
+            "scale": 1
+          },
+          {
+            "type": "fence",
+            "variant": 1,
+            "color": "#d0bc9c",
+            "x": -12,
+            "z": -4,
+            "yaw": 0,
+            "scale": 1
+          },
+          {
+            "type": "cart",
+            "variant": 0,
+            "color": "#d0a167",
+            "x": 12,
+            "z": 0,
+            "yaw": -22,
+            "scale": 1
+          },
+          {
+            "type": "table",
+            "variant": 0,
+            "color": "#ac764d",
+            "x": 8,
+            "z": 4,
+            "yaw": 0,
+            "scale": 1
+          },
+          {
+            "type": "chair",
+            "variant": 0,
+            "color": "#bf8753",
+            "x": 8,
+            "z": 6.7,
+            "yaw": 180,
+            "scale": 1
+          },
+          {
+            "type": "crate",
+            "variant": 0,
+            "color": "#b58852",
+            "x": 13,
+            "z": -5,
+            "yaw": 0,
+            "scale": 1
+          },
+          {
+            "type": "light",
+            "variant": 0,
+            "color": "#755746",
+            "x": -5,
+            "z": 3,
+            "yaw": 0,
+            "scale": 1
+          },
+          {
+            "type": "bush",
+            "variant": 1,
+            "color": "#8e9c57",
+            "x": -8,
+            "z": 6,
+            "yaw": 0,
+            "scale": 1
+          },
+          {
+            "type": "rock",
+            "variant": 0,
+            "color": "#91928a",
+            "x": 16,
+            "z": 6,
+            "yaw": 0,
+            "scale": 1
+          }
+        ]
+      },
+      "set": "customworld",
+      "follow": "none",
+      "face": "auto",
+      "power": 1,
+      "speed": 1,
+      "cam": "friends",
+      "travel": "still",
+      "zoom": 0.63,
+      "lift": 0,
+      "pitch": 17,
+      "angle": 12,
+      "bg": "#ffdfbc",
+      "captions": true
+    },
+    {
+      "move": "idle",
+      "duration": 4,
+      "text": "",
+      "speaker": "ubi",
+      "mbah": "idle",
+      "jaka": "wave",
+      "extras": [],
+      "rig": {
+        "jaka": {
+          "x": 0,
+          "z": 7,
+          "endZ": -5,
+          "delay": 0.35
+        }
+      },
+      "scenery": {
+        "ground": "grass",
+        "items": [
+          {
+            "type": "road",
+            "variant": 2,
+            "color": "#aa916d",
+            "x": 0,
+            "z": 1,
+            "yaw": 0,
+            "scale": 1.5
+          },
+          {
+            "type": "house",
+            "variant": 0,
+            "color": "#e8bf89",
+            "x": -10,
+            "z": -11,
+            "yaw": 0,
+            "scale": 1
+          },
+          {
+            "type": "shop",
+            "variant": 0,
+            "color": "#cf7456",
+            "x": 8,
+            "z": -9,
+            "yaw": -13,
+            "scale": 1
+          },
+          {
+            "type": "tree",
+            "variant": 0,
+            "color": "#608e47",
+            "x": -18,
+            "z": -4,
+            "yaw": 0,
+            "scale": 1
+          },
+          {
+            "type": "tree",
+            "variant": 2,
+            "color": "#a7a053",
+            "x": 18,
+            "z": -12,
+            "yaw": 20,
+            "scale": 1
+          },
+          {
+            "type": "fence",
+            "variant": 1,
+            "color": "#d0bc9c",
+            "x": -12,
+            "z": -4,
+            "yaw": 0,
+            "scale": 1
+          },
+          {
+            "type": "cart",
+            "variant": 0,
+            "color": "#d0a167",
+            "x": 12,
+            "z": 0,
+            "yaw": -22,
+            "scale": 1
+          },
+          {
+            "type": "table",
+            "variant": 0,
+            "color": "#ac764d",
+            "x": 8,
+            "z": 4,
+            "yaw": 0,
+            "scale": 1
+          },
+          {
+            "type": "chair",
+            "variant": 0,
+            "color": "#bf8753",
+            "x": 8,
+            "z": 6.7,
+            "yaw": 180,
+            "scale": 1
+          },
+          {
+            "type": "crate",
+            "variant": 0,
+            "color": "#b58852",
+            "x": 13,
+            "z": -5,
+            "yaw": 0,
+            "scale": 1
+          },
+          {
+            "type": "light",
+            "variant": 0,
+            "color": "#755746",
+            "x": -5,
+            "z": 3,
+            "yaw": 0,
+            "scale": 1
+          },
+          {
+            "type": "bush",
+            "variant": 1,
+            "color": "#8e9c57",
+            "x": -8,
+            "z": 6,
+            "yaw": 0,
+            "scale": 1
+          },
+          {
+            "type": "rock",
+            "variant": 0,
+            "color": "#91928a",
+            "x": 16,
+            "z": 6,
+            "yaw": 0,
+            "scale": 1
+          }
+        ]
+      },
+      "set": "customworld",
+      "follow": "jaka",
+      "face": "auto",
+      "power": 1,
+      "speed": 1,
+      "cam": "jaka",
+      "travel": "chase",
+      "zoom": 0.85,
+      "lift": 0,
+      "pitch": 22,
+      "angle": 0,
+      "bg": "#ffdfbc",
+      "captions": true
+    }
+  ]
+}

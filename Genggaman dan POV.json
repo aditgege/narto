@@ -1,0 +1,1426 @@
+{
+  "name": "Genggaman dan POV",
+  "aspect": "9:16",
+  "clips": [
+    {
+      "move": "idle",
+      "duration": 1.65,
+      "text": "",
+      "speaker": "ubi",
+      "mbah": "idle",
+      "jaka": "idle",
+      "extras": [],
+      "rig": {
+        "ubi": {
+          "prop": "bottle",
+          "propSize": 104
+        }
+      },
+      "voice": null,
+      "scenery": {
+        "ground": "grass",
+        "items": []
+      },
+      "set": "studio",
+      "follow": "none",
+      "pov": "detail",
+      "povActor": "auto",
+      "face": "auto",
+      "power": 1,
+      "speed": 1,
+      "cam": "ubi",
+      "travel": "orbit",
+      "zoom": 1.04,
+      "lift": 0,
+      "pitch": 16,
+      "angle": -9,
+      "bg": "#c2e7dc",
+      "captions": true
+    },
+    {
+      "move": "idle",
+      "duration": 1.65,
+      "text": "",
+      "speaker": "ubi",
+      "mbah": "idle",
+      "jaka": "idle",
+      "extras": [],
+      "rig": {
+        "jaka": {
+          "prop": "glass",
+          "propSize": 114
+        }
+      },
+      "voice": null,
+      "scenery": {
+        "ground": "grass",
+        "items": []
+      },
+      "set": "studio",
+      "follow": "none",
+      "pov": "detail",
+      "povActor": "auto",
+      "face": "auto",
+      "power": 1,
+      "speed": 1,
+      "cam": "jaka",
+      "travel": "orbit",
+      "zoom": 1.04,
+      "lift": 0,
+      "pitch": 16,
+      "angle": 8,
+      "bg": "#ffe1b2",
+      "captions": true
+    },
+    {
+      "move": "idle",
+      "duration": 1.3,
+      "text": "",
+      "speaker": "ubi",
+      "mbah": "stand",
+      "jaka": "idle",
+      "extras": [],
+      "rig": {
+        "mbah": {
+          "prop": "broom",
+          "propSize": 100
+        }
+      },
+      "voice": null,
+      "scenery": {
+        "ground": "grass",
+        "items": []
+      },
+      "set": "studio",
+      "follow": "none",
+      "pov": "normal",
+      "povActor": "auto",
+      "face": "auto",
+      "power": 1,
+      "speed": 1,
+      "cam": "mbah",
+      "travel": "push",
+      "zoom": 0.96,
+      "lift": 0,
+      "pitch": 16,
+      "angle": 5,
+      "bg": "#f4ca98",
+      "captions": true
+    },
+    {
+      "move": "idle",
+      "duration": 1.35,
+      "text": "",
+      "speaker": "ubi",
+      "mbah": "stand",
+      "jaka": "idle",
+      "extras": [],
+      "rig": {
+        "mbah": {
+          "prop": "broom",
+          "propSize": 100
+        }
+      },
+      "voice": null,
+      "scenery": {
+        "ground": "grass",
+        "items": []
+      },
+      "set": "studio",
+      "follow": "none",
+      "pov": "detail",
+      "povActor": "auto",
+      "face": "auto",
+      "power": 1,
+      "speed": 1,
+      "cam": "mbah",
+      "travel": "orbit",
+      "zoom": 1.04,
+      "lift": 0,
+      "pitch": 16,
+      "angle": 13,
+      "bg": "#f4ca98",
+      "captions": true
+    },
+    {
+      "move": "idle",
+      "duration": 1.65,
+      "text": "",
+      "speaker": "ubi",
+      "mbah": "idle",
+      "jaka": "idle",
+      "extras": [],
+      "rig": {
+        "jaka": {
+          "prop": "phone",
+          "propSize": 113
+        }
+      },
+      "voice": null,
+      "scenery": {
+        "ground": "grass",
+        "items": []
+      },
+      "set": "studio",
+      "follow": "none",
+      "pov": "detail",
+      "povActor": "auto",
+      "face": "auto",
+      "power": 1,
+      "speed": 1,
+      "cam": "jaka",
+      "travel": "orbit",
+      "zoom": 1.04,
+      "lift": 0,
+      "pitch": 16,
+      "angle": -4,
+      "bg": "#ccddf3",
+      "captions": true
+    },
+    {
+      "move": "idle",
+      "duration": 2.5,
+      "text": "",
+      "speaker": "guest0",
+      "mbah": "idle",
+      "jaka": "idle",
+      "extras": [
+        {
+          "base": "human@1",
+          "name": "Cak Mat",
+          "height": 100,
+          "build": 118,
+          "head": 99,
+          "eyeSize": 105,
+          "shape": "square",
+          "hair": "part",
+          "hairColor": "#25202b",
+          "brows": "thick",
+          "nose": "big",
+          "detail": "stache",
+          "outfit": "stripes",
+          "action": "idle",
+          "rig": {
+            "skin": "#c87e4e",
+            "shirt": "#d43633",
+            "accent": "#263649",
+            "hat": "peci",
+            "x": 0.57,
+            "z": -1.35,
+            "yaw": -18
+          }
+        }
+      ],
+      "rig": {
+        "jaka": {
+          "x": -1.39,
+          "z": 1.47,
+          "yaw": 110
+        }
+      },
+      "voice": null,
+      "scenery": {
+        "ground": "warungMalam",
+        "items": [
+          {
+            "type": "kios",
+            "variant": 0,
+            "color": "#12735f",
+            "x": 0,
+            "z": -3.6,
+            "yaw": 0,
+            "scale": 1
+          },
+          {
+            "type": "pelataran",
+            "variant": 0,
+            "color": "#aa8b71",
+            "x": 0,
+            "z": 0.54,
+            "yaw": 0,
+            "scale": 1
+          },
+          {
+            "type": "pelataran",
+            "variant": 1,
+            "color": "#626881",
+            "x": 0,
+            "z": 9.99,
+            "yaw": 0,
+            "scale": 1.37
+          },
+          {
+            "type": "rakWarung",
+            "variant": 0,
+            "color": "#96543a",
+            "x": -4.33,
+            "z": -5.97,
+            "yaw": 0,
+            "scale": 1
+          },
+          {
+            "type": "rakWarung",
+            "variant": 1,
+            "color": "#356659",
+            "x": 0,
+            "z": -5.97,
+            "yaw": 0,
+            "scale": 1
+          },
+          {
+            "type": "rakWarung",
+            "variant": 2,
+            "color": "#703d31",
+            "x": 4.33,
+            "z": -5.97,
+            "yaw": 0,
+            "scale": 1
+          },
+          {
+            "type": "kulkas",
+            "variant": 0,
+            "color": "#e54441",
+            "x": 5.03,
+            "z": -1.94,
+            "yaw": -9,
+            "scale": 1
+          },
+          {
+            "type": "rakWarung",
+            "variant": 2,
+            "color": "#703d31",
+            "x": -5.43,
+            "z": -2.59,
+            "yaw": 77,
+            "scale": 0.88
+          },
+          {
+            "type": "etalase",
+            "variant": 0,
+            "color": "#2a8679",
+            "x": 0,
+            "z": 0,
+            "yaw": 0,
+            "scale": 1
+          },
+          {
+            "type": "galon",
+            "variant": 1,
+            "color": "#88af3a",
+            "x": -4.51,
+            "z": 1.16,
+            "yaw": 14,
+            "scale": 1
+          },
+          {
+            "type": "galon",
+            "variant": 0,
+            "color": "#399acb",
+            "x": 5,
+            "z": 1.44,
+            "yaw": -11,
+            "scale": 1
+          },
+          {
+            "type": "galon",
+            "variant": 2,
+            "color": "#d89654",
+            "x": -5.48,
+            "z": -0.27,
+            "yaw": 0,
+            "scale": 1
+          },
+          {
+            "type": "papan404",
+            "variant": 0,
+            "color": "#11735a",
+            "x": 6.91,
+            "z": 2.87,
+            "yaw": -28,
+            "scale": 0.91
+          },
+          {
+            "type": "scooter",
+            "variant": 0,
+            "color": "#f9ac26",
+            "x": -8.3,
+            "z": 1,
+            "yaw": -35,
+            "scale": 1
+          },
+          {
+            "type": "house",
+            "variant": 1,
+            "color": "#8bb4a0",
+            "x": -15,
+            "z": -4,
+            "yaw": 5,
+            "scale": 1
+          },
+          {
+            "type": "shop",
+            "variant": 2,
+            "color": "#e39879",
+            "x": 15,
+            "z": -3,
+            "yaw": -5,
+            "scale": 1
+          },
+          {
+            "type": "light",
+            "variant": 1,
+            "color": "#476d68",
+            "x": -10,
+            "z": 3,
+            "yaw": 0,
+            "scale": 1
+          },
+          {
+            "type": "tree",
+            "variant": 1,
+            "color": "#91a951",
+            "x": 10.6,
+            "z": -2.9,
+            "yaw": 0,
+            "scale": 1
+          },
+          {
+            "type": "tree",
+            "variant": 2,
+            "color": "#a7a053",
+            "x": -9.1,
+            "z": -6,
+            "yaw": 0,
+            "scale": 1
+          },
+          {
+            "type": "ufo",
+            "variant": 2,
+            "color": "#81ebbc",
+            "x": 1.12,
+            "z": -6.3,
+            "yaw": -6,
+            "scale": 0.66
+          }
+        ]
+      },
+      "set": "customworld",
+      "follow": "none",
+      "pov": "detail",
+      "povActor": "guest0",
+      "face": "auto",
+      "power": 1,
+      "speed": 1,
+      "cam": "jaka",
+      "travel": "still",
+      "zoom": 1,
+      "lift": 0,
+      "pitch": 13,
+      "angle": 13,
+      "bg": "#ffdfbc",
+      "captions": true,
+      "sale": {
+        "phase": "ambil",
+        "product": "kopi",
+        "price": 8000,
+        "paid": 10000
+      }
+    },
+    {
+      "move": "idle",
+      "duration": 2.5,
+      "text": "",
+      "speaker": "guest0",
+      "mbah": "idle",
+      "jaka": "idle",
+      "extras": [
+        {
+          "base": "human@1",
+          "name": "Cak Mat",
+          "height": 100,
+          "build": 118,
+          "head": 99,
+          "eyeSize": 105,
+          "shape": "square",
+          "hair": "part",
+          "hairColor": "#25202b",
+          "brows": "thick",
+          "nose": "big",
+          "detail": "stache",
+          "outfit": "stripes",
+          "action": "idle",
+          "rig": {
+            "skin": "#c87e4e",
+            "shirt": "#d43633",
+            "accent": "#263649",
+            "hat": "peci",
+            "x": 0.57,
+            "z": -1.35,
+            "yaw": -18
+          }
+        }
+      ],
+      "rig": {
+        "jaka": {
+          "x": -1.39,
+          "z": 1.47,
+          "yaw": 110
+        }
+      },
+      "voice": null,
+      "scenery": {
+        "ground": "warungMalam",
+        "items": [
+          {
+            "type": "kios",
+            "variant": 0,
+            "color": "#12735f",
+            "x": 0,
+            "z": -3.6,
+            "yaw": 0,
+            "scale": 1
+          },
+          {
+            "type": "pelataran",
+            "variant": 0,
+            "color": "#aa8b71",
+            "x": 0,
+            "z": 0.54,
+            "yaw": 0,
+            "scale": 1
+          },
+          {
+            "type": "pelataran",
+            "variant": 1,
+            "color": "#626881",
+            "x": 0,
+            "z": 9.99,
+            "yaw": 0,
+            "scale": 1.37
+          },
+          {
+            "type": "rakWarung",
+            "variant": 0,
+            "color": "#96543a",
+            "x": -4.33,
+            "z": -5.97,
+            "yaw": 0,
+            "scale": 1
+          },
+          {
+            "type": "rakWarung",
+            "variant": 1,
+            "color": "#356659",
+            "x": 0,
+            "z": -5.97,
+            "yaw": 0,
+            "scale": 1
+          },
+          {
+            "type": "rakWarung",
+            "variant": 2,
+            "color": "#703d31",
+            "x": 4.33,
+            "z": -5.97,
+            "yaw": 0,
+            "scale": 1
+          },
+          {
+            "type": "kulkas",
+            "variant": 0,
+            "color": "#e54441",
+            "x": 5.03,
+            "z": -1.94,
+            "yaw": -9,
+            "scale": 1
+          },
+          {
+            "type": "rakWarung",
+            "variant": 2,
+            "color": "#703d31",
+            "x": -5.43,
+            "z": -2.59,
+            "yaw": 77,
+            "scale": 0.88
+          },
+          {
+            "type": "etalase",
+            "variant": 0,
+            "color": "#2a8679",
+            "x": 0,
+            "z": 0,
+            "yaw": 0,
+            "scale": 1
+          },
+          {
+            "type": "galon",
+            "variant": 1,
+            "color": "#88af3a",
+            "x": -4.51,
+            "z": 1.16,
+            "yaw": 14,
+            "scale": 1
+          },
+          {
+            "type": "galon",
+            "variant": 0,
+            "color": "#399acb",
+            "x": 5,
+            "z": 1.44,
+            "yaw": -11,
+            "scale": 1
+          },
+          {
+            "type": "galon",
+            "variant": 2,
+            "color": "#d89654",
+            "x": -5.48,
+            "z": -0.27,
+            "yaw": 0,
+            "scale": 1
+          },
+          {
+            "type": "papan404",
+            "variant": 0,
+            "color": "#11735a",
+            "x": 6.91,
+            "z": 2.87,
+            "yaw": -28,
+            "scale": 0.91
+          },
+          {
+            "type": "scooter",
+            "variant": 0,
+            "color": "#f9ac26",
+            "x": -8.3,
+            "z": 1,
+            "yaw": -35,
+            "scale": 1
+          },
+          {
+            "type": "house",
+            "variant": 1,
+            "color": "#8bb4a0",
+            "x": -15,
+            "z": -4,
+            "yaw": 5,
+            "scale": 1
+          },
+          {
+            "type": "shop",
+            "variant": 2,
+            "color": "#e39879",
+            "x": 15,
+            "z": -3,
+            "yaw": -5,
+            "scale": 1
+          },
+          {
+            "type": "light",
+            "variant": 1,
+            "color": "#476d68",
+            "x": -10,
+            "z": 3,
+            "yaw": 0,
+            "scale": 1
+          },
+          {
+            "type": "tree",
+            "variant": 1,
+            "color": "#91a951",
+            "x": 10.6,
+            "z": -2.9,
+            "yaw": 0,
+            "scale": 1
+          },
+          {
+            "type": "tree",
+            "variant": 2,
+            "color": "#a7a053",
+            "x": -9.1,
+            "z": -6,
+            "yaw": 0,
+            "scale": 1
+          },
+          {
+            "type": "ufo",
+            "variant": 2,
+            "color": "#81ebbc",
+            "x": 1.12,
+            "z": -6.3,
+            "yaw": -6,
+            "scale": 0.66
+          }
+        ]
+      },
+      "set": "customworld",
+      "follow": "none",
+      "pov": "shoulder",
+      "povActor": "jaka",
+      "face": "auto",
+      "power": 1,
+      "speed": 1,
+      "cam": "jaka",
+      "travel": "still",
+      "zoom": 1,
+      "lift": 0,
+      "pitch": 13,
+      "angle": 0,
+      "bg": "#ffdfbc",
+      "captions": true,
+      "sale": {
+        "phase": "serahkan",
+        "product": "kopi",
+        "price": 8000,
+        "paid": 10000
+      }
+    },
+    {
+      "move": "idle",
+      "duration": 3,
+      "text": "",
+      "speaker": "guest0",
+      "mbah": "idle",
+      "jaka": "idle",
+      "extras": [
+        {
+          "base": "human@1",
+          "name": "Cak Mat",
+          "height": 100,
+          "build": 118,
+          "head": 99,
+          "eyeSize": 105,
+          "shape": "square",
+          "hair": "part",
+          "hairColor": "#25202b",
+          "brows": "thick",
+          "nose": "big",
+          "detail": "stache",
+          "outfit": "stripes",
+          "action": "idle",
+          "rig": {
+            "skin": "#c87e4e",
+            "shirt": "#d43633",
+            "accent": "#263649",
+            "hat": "peci",
+            "x": 0.57,
+            "z": -1.35,
+            "yaw": -18
+          }
+        }
+      ],
+      "rig": {
+        "jaka": {
+          "x": -1.39,
+          "z": 1.47,
+          "yaw": 110
+        }
+      },
+      "voice": null,
+      "scenery": {
+        "ground": "warungMalam",
+        "items": [
+          {
+            "type": "kios",
+            "variant": 0,
+            "color": "#12735f",
+            "x": 0,
+            "z": -3.6,
+            "yaw": 0,
+            "scale": 1
+          },
+          {
+            "type": "pelataran",
+            "variant": 0,
+            "color": "#aa8b71",
+            "x": 0,
+            "z": 0.54,
+            "yaw": 0,
+            "scale": 1
+          },
+          {
+            "type": "pelataran",
+            "variant": 1,
+            "color": "#626881",
+            "x": 0,
+            "z": 9.99,
+            "yaw": 0,
+            "scale": 1.37
+          },
+          {
+            "type": "rakWarung",
+            "variant": 0,
+            "color": "#96543a",
+            "x": -4.33,
+            "z": -5.97,
+            "yaw": 0,
+            "scale": 1
+          },
+          {
+            "type": "rakWarung",
+            "variant": 1,
+            "color": "#356659",
+            "x": 0,
+            "z": -5.97,
+            "yaw": 0,
+            "scale": 1
+          },
+          {
+            "type": "rakWarung",
+            "variant": 2,
+            "color": "#703d31",
+            "x": 4.33,
+            "z": -5.97,
+            "yaw": 0,
+            "scale": 1
+          },
+          {
+            "type": "kulkas",
+            "variant": 0,
+            "color": "#e54441",
+            "x": 5.03,
+            "z": -1.94,
+            "yaw": -9,
+            "scale": 1
+          },
+          {
+            "type": "rakWarung",
+            "variant": 2,
+            "color": "#703d31",
+            "x": -5.43,
+            "z": -2.59,
+            "yaw": 77,
+            "scale": 0.88
+          },
+          {
+            "type": "etalase",
+            "variant": 0,
+            "color": "#2a8679",
+            "x": 0,
+            "z": 0,
+            "yaw": 0,
+            "scale": 1
+          },
+          {
+            "type": "galon",
+            "variant": 1,
+            "color": "#88af3a",
+            "x": -4.51,
+            "z": 1.16,
+            "yaw": 14,
+            "scale": 1
+          },
+          {
+            "type": "galon",
+            "variant": 0,
+            "color": "#399acb",
+            "x": 5,
+            "z": 1.44,
+            "yaw": -11,
+            "scale": 1
+          },
+          {
+            "type": "galon",
+            "variant": 2,
+            "color": "#d89654",
+            "x": -5.48,
+            "z": -0.27,
+            "yaw": 0,
+            "scale": 1
+          },
+          {
+            "type": "papan404",
+            "variant": 0,
+            "color": "#11735a",
+            "x": 6.91,
+            "z": 2.87,
+            "yaw": -28,
+            "scale": 0.91
+          },
+          {
+            "type": "scooter",
+            "variant": 0,
+            "color": "#f9ac26",
+            "x": -8.3,
+            "z": 1,
+            "yaw": -35,
+            "scale": 1
+          },
+          {
+            "type": "house",
+            "variant": 1,
+            "color": "#8bb4a0",
+            "x": -15,
+            "z": -4,
+            "yaw": 5,
+            "scale": 1
+          },
+          {
+            "type": "shop",
+            "variant": 2,
+            "color": "#e39879",
+            "x": 15,
+            "z": -3,
+            "yaw": -5,
+            "scale": 1
+          },
+          {
+            "type": "light",
+            "variant": 1,
+            "color": "#476d68",
+            "x": -10,
+            "z": 3,
+            "yaw": 0,
+            "scale": 1
+          },
+          {
+            "type": "tree",
+            "variant": 1,
+            "color": "#91a951",
+            "x": 10.6,
+            "z": -2.9,
+            "yaw": 0,
+            "scale": 1
+          },
+          {
+            "type": "tree",
+            "variant": 2,
+            "color": "#a7a053",
+            "x": -9.1,
+            "z": -6,
+            "yaw": 0,
+            "scale": 1
+          },
+          {
+            "type": "ufo",
+            "variant": 2,
+            "color": "#81ebbc",
+            "x": 1.12,
+            "z": -6.3,
+            "yaw": -6,
+            "scale": 0.66
+          }
+        ]
+      },
+      "set": "customworld",
+      "follow": "none",
+      "pov": "first",
+      "povActor": "guest0",
+      "face": "auto",
+      "power": 1,
+      "speed": 1,
+      "cam": "jaka",
+      "travel": "still",
+      "zoom": 1,
+      "lift": 0,
+      "pitch": 13,
+      "angle": 0,
+      "bg": "#ffdfbc",
+      "captions": true,
+      "sale": {
+        "phase": "bayar",
+        "product": "kopi",
+        "price": 8000,
+        "paid": 10000
+      }
+    },
+    {
+      "move": "idle",
+      "duration": 3,
+      "text": "",
+      "speaker": "guest0",
+      "mbah": "idle",
+      "jaka": "idle",
+      "extras": [
+        {
+          "base": "human@1",
+          "name": "Cak Mat",
+          "height": 100,
+          "build": 118,
+          "head": 99,
+          "eyeSize": 105,
+          "shape": "square",
+          "hair": "part",
+          "hairColor": "#25202b",
+          "brows": "thick",
+          "nose": "big",
+          "detail": "stache",
+          "outfit": "stripes",
+          "action": "idle",
+          "rig": {
+            "skin": "#c87e4e",
+            "shirt": "#d43633",
+            "accent": "#263649",
+            "hat": "peci",
+            "x": 0.57,
+            "z": -1.35,
+            "yaw": -18
+          }
+        }
+      ],
+      "rig": {
+        "jaka": {
+          "x": -1.39,
+          "z": 1.47,
+          "yaw": 110
+        }
+      },
+      "voice": null,
+      "scenery": {
+        "ground": "warungMalam",
+        "items": [
+          {
+            "type": "kios",
+            "variant": 0,
+            "color": "#12735f",
+            "x": 0,
+            "z": -3.6,
+            "yaw": 0,
+            "scale": 1
+          },
+          {
+            "type": "pelataran",
+            "variant": 0,
+            "color": "#aa8b71",
+            "x": 0,
+            "z": 0.54,
+            "yaw": 0,
+            "scale": 1
+          },
+          {
+            "type": "pelataran",
+            "variant": 1,
+            "color": "#626881",
+            "x": 0,
+            "z": 9.99,
+            "yaw": 0,
+            "scale": 1.37
+          },
+          {
+            "type": "rakWarung",
+            "variant": 0,
+            "color": "#96543a",
+            "x": -4.33,
+            "z": -5.97,
+            "yaw": 0,
+            "scale": 1
+          },
+          {
+            "type": "rakWarung",
+            "variant": 1,
+            "color": "#356659",
+            "x": 0,
+            "z": -5.97,
+            "yaw": 0,
+            "scale": 1
+          },
+          {
+            "type": "rakWarung",
+            "variant": 2,
+            "color": "#703d31",
+            "x": 4.33,
+            "z": -5.97,
+            "yaw": 0,
+            "scale": 1
+          },
+          {
+            "type": "kulkas",
+            "variant": 0,
+            "color": "#e54441",
+            "x": 5.03,
+            "z": -1.94,
+            "yaw": -9,
+            "scale": 1
+          },
+          {
+            "type": "rakWarung",
+            "variant": 2,
+            "color": "#703d31",
+            "x": -5.43,
+            "z": -2.59,
+            "yaw": 77,
+            "scale": 0.88
+          },
+          {
+            "type": "etalase",
+            "variant": 0,
+            "color": "#2a8679",
+            "x": 0,
+            "z": 0,
+            "yaw": 0,
+            "scale": 1
+          },
+          {
+            "type": "galon",
+            "variant": 1,
+            "color": "#88af3a",
+            "x": -4.51,
+            "z": 1.16,
+            "yaw": 14,
+            "scale": 1
+          },
+          {
+            "type": "galon",
+            "variant": 0,
+            "color": "#399acb",
+            "x": 5,
+            "z": 1.44,
+            "yaw": -11,
+            "scale": 1
+          },
+          {
+            "type": "galon",
+            "variant": 2,
+            "color": "#d89654",
+            "x": -5.48,
+            "z": -0.27,
+            "yaw": 0,
+            "scale": 1
+          },
+          {
+            "type": "papan404",
+            "variant": 0,
+            "color": "#11735a",
+            "x": 6.91,
+            "z": 2.87,
+            "yaw": -28,
+            "scale": 0.91
+          },
+          {
+            "type": "scooter",
+            "variant": 0,
+            "color": "#f9ac26",
+            "x": -8.3,
+            "z": 1,
+            "yaw": -35,
+            "scale": 1
+          },
+          {
+            "type": "house",
+            "variant": 1,
+            "color": "#8bb4a0",
+            "x": -15,
+            "z": -4,
+            "yaw": 5,
+            "scale": 1
+          },
+          {
+            "type": "shop",
+            "variant": 2,
+            "color": "#e39879",
+            "x": 15,
+            "z": -3,
+            "yaw": -5,
+            "scale": 1
+          },
+          {
+            "type": "light",
+            "variant": 1,
+            "color": "#476d68",
+            "x": -10,
+            "z": 3,
+            "yaw": 0,
+            "scale": 1
+          },
+          {
+            "type": "tree",
+            "variant": 1,
+            "color": "#91a951",
+            "x": 10.6,
+            "z": -2.9,
+            "yaw": 0,
+            "scale": 1
+          },
+          {
+            "type": "tree",
+            "variant": 2,
+            "color": "#a7a053",
+            "x": -9.1,
+            "z": -6,
+            "yaw": 0,
+            "scale": 1
+          },
+          {
+            "type": "ufo",
+            "variant": 2,
+            "color": "#81ebbc",
+            "x": 1.12,
+            "z": -6.3,
+            "yaw": -6,
+            "scale": 0.66
+          }
+        ]
+      },
+      "set": "customworld",
+      "follow": "none",
+      "pov": "detail",
+      "povActor": "jaka",
+      "face": "auto",
+      "power": 1,
+      "speed": 1,
+      "cam": "jaka",
+      "travel": "still",
+      "zoom": 1,
+      "lift": 0,
+      "pitch": 13,
+      "angle": 11,
+      "bg": "#ffdfbc",
+      "captions": true,
+      "sale": {
+        "phase": "kembali",
+        "product": "kopi",
+        "price": 8000,
+        "paid": 10000
+      }
+    },
+    {
+      "move": "idle",
+      "duration": 2,
+      "text": "",
+      "speaker": "guest0",
+      "mbah": "idle",
+      "jaka": "idle",
+      "extras": [
+        {
+          "base": "human@1",
+          "name": "Cak Mat",
+          "height": 100,
+          "build": 118,
+          "head": 99,
+          "eyeSize": 105,
+          "shape": "square",
+          "hair": "part",
+          "hairColor": "#25202b",
+          "brows": "thick",
+          "nose": "big",
+          "detail": "stache",
+          "outfit": "stripes",
+          "action": "idle",
+          "rig": {
+            "skin": "#c87e4e",
+            "shirt": "#d43633",
+            "accent": "#263649",
+            "hat": "peci",
+            "x": 0.57,
+            "z": -1.35,
+            "yaw": -18
+          }
+        }
+      ],
+      "rig": {
+        "jaka": {
+          "x": -1.39,
+          "z": 1.47,
+          "yaw": 110
+        }
+      },
+      "voice": null,
+      "scenery": {
+        "ground": "warungMalam",
+        "items": [
+          {
+            "type": "kios",
+            "variant": 0,
+            "color": "#12735f",
+            "x": 0,
+            "z": -3.6,
+            "yaw": 0,
+            "scale": 1
+          },
+          {
+            "type": "pelataran",
+            "variant": 0,
+            "color": "#aa8b71",
+            "x": 0,
+            "z": 0.54,
+            "yaw": 0,
+            "scale": 1
+          },
+          {
+            "type": "pelataran",
+            "variant": 1,
+            "color": "#626881",
+            "x": 0,
+            "z": 9.99,
+            "yaw": 0,
+            "scale": 1.37
+          },
+          {
+            "type": "rakWarung",
+            "variant": 0,
+            "color": "#96543a",
+            "x": -4.33,
+            "z": -5.97,
+            "yaw": 0,
+            "scale": 1
+          },
+          {
+            "type": "rakWarung",
+            "variant": 1,
+            "color": "#356659",
+            "x": 0,
+            "z": -5.97,
+            "yaw": 0,
+            "scale": 1
+          },
+          {
+            "type": "rakWarung",
+            "variant": 2,
+            "color": "#703d31",
+            "x": 4.33,
+            "z": -5.97,
+            "yaw": 0,
+            "scale": 1
+          },
+          {
+            "type": "kulkas",
+            "variant": 0,
+            "color": "#e54441",
+            "x": 5.03,
+            "z": -1.94,
+            "yaw": -9,
+            "scale": 1
+          },
+          {
+            "type": "rakWarung",
+            "variant": 2,
+            "color": "#703d31",
+            "x": -5.43,
+            "z": -2.59,
+            "yaw": 77,
+            "scale": 0.88
+          },
+          {
+            "type": "etalase",
+            "variant": 0,
+            "color": "#2a8679",
+            "x": 0,
+            "z": 0,
+            "yaw": 0,
+            "scale": 1
+          },
+          {
+            "type": "galon",
+            "variant": 1,
+            "color": "#88af3a",
+            "x": -4.51,
+            "z": 1.16,
+            "yaw": 14,
+            "scale": 1
+          },
+          {
+            "type": "galon",
+            "variant": 0,
+            "color": "#399acb",
+            "x": 5,
+            "z": 1.44,
+            "yaw": -11,
+            "scale": 1
+          },
+          {
+            "type": "galon",
+            "variant": 2,
+            "color": "#d89654",
+            "x": -5.48,
+            "z": -0.27,
+            "yaw": 0,
+            "scale": 1
+          },
+          {
+            "type": "papan404",
+            "variant": 0,
+            "color": "#11735a",
+            "x": 6.91,
+            "z": 2.87,
+            "yaw": -28,
+            "scale": 0.91
+          },
+          {
+            "type": "scooter",
+            "variant": 0,
+            "color": "#f9ac26",
+            "x": -8.3,
+            "z": 1,
+            "yaw": -35,
+            "scale": 1
+          },
+          {
+            "type": "house",
+            "variant": 1,
+            "color": "#8bb4a0",
+            "x": -15,
+            "z": -4,
+            "yaw": 5,
+            "scale": 1
+          },
+          {
+            "type": "shop",
+            "variant": 2,
+            "color": "#e39879",
+            "x": 15,
+            "z": -3,
+            "yaw": -5,
+            "scale": 1
+          },
+          {
+            "type": "light",
+            "variant": 1,
+            "color": "#476d68",
+            "x": -10,
+            "z": 3,
+            "yaw": 0,
+            "scale": 1
+          },
+          {
+            "type": "tree",
+            "variant": 1,
+            "color": "#91a951",
+            "x": 10.6,
+            "z": -2.9,
+            "yaw": 0,
+            "scale": 1
+          },
+          {
+            "type": "tree",
+            "variant": 2,
+            "color": "#a7a053",
+            "x": -9.1,
+            "z": -6,
+            "yaw": 0,
+            "scale": 1
+          },
+          {
+            "type": "ufo",
+            "variant": 2,
+            "color": "#81ebbc",
+            "x": 1.12,
+            "z": -6.3,
+            "yaw": -6,
+            "scale": 0.66
+          }
+        ]
+      },
+      "set": "customworld",
+      "follow": "none",
+      "pov": "normal",
+      "povActor": "jaka",
+      "face": "auto",
+      "power": 1,
+      "speed": 1,
+      "cam": "jaka",
+      "travel": "still",
+      "zoom": 1,
+      "lift": 0,
+      "pitch": 13,
+      "angle": 12,
+      "bg": "#ffdfbc",
+      "captions": true,
+      "sale": {
+        "phase": "bawa",
+        "product": "kopi",
+        "price": 8000,
+        "paid": 10000
+      }
+    }
+  ]
+}

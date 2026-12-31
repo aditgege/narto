@@ -1,0 +1,419 @@
+{
+  "name": "Misi Mars - Story Locations",
+  "aspect": "9:16",
+  "clips": [
+    {
+      "move": "idle",
+      "duration": 5,
+      "text": "",
+      "speaker": "guest0",
+      "mbah": "idle",
+      "jaka": "idle",
+      "extras": [
+        {
+          "base": "human@1",
+          "name": "Jaka — Misi Mars",
+          "height": 103,
+          "build": 86,
+          "head": 94,
+          "eyeSize": 96,
+          "shape": "oval",
+          "hair": "shortWork",
+          "hairColor": "#27252a",
+          "brows": "thick",
+          "nose": "small",
+          "detail": "wearyFace",
+          "outfit": "workShirt",
+          "action": "idle",
+          "rig": {
+            "skin": "#d48d58",
+            "shirt": "#78846d",
+            "accent": "#3b4752",
+            "x": -2.3,
+            "z": 3,
+            "yaw": 0,
+            "emotion": "sad",
+            "bodyPose": "weary"
+          }
+        }
+      ],
+      "rig": {},
+      "voice": null,
+      "scenery": {
+        "ground": "storyYard",
+        "items": [
+          {
+            "type": "storyLane",
+            "variant": 2,
+            "color": "#a5a07c",
+            "x": 0,
+            "z": -5,
+            "yaw": 0,
+            "scale": 1
+          },
+          {
+            "type": "storyHouse",
+            "variant": 0,
+            "color": "#a7aa91",
+            "x": 0,
+            "z": -7,
+            "yaw": 0,
+            "scale": 1
+          },
+          {
+            "type": "storyLane",
+            "variant": 0,
+            "color": "#ad946d",
+            "x": 0,
+            "z": 12.8,
+            "yaw": 90,
+            "scale": 1.12
+          },
+          {
+            "type": "storyLane",
+            "variant": 1,
+            "color": "#b6a17d",
+            "x": 0,
+            "z": 5,
+            "yaw": 0,
+            "scale": 1
+          },
+          {
+            "type": "fence",
+            "variant": 0,
+            "color": "#ba8a5e",
+            "x": -8,
+            "z": 1,
+            "yaw": 90,
+            "scale": 1
+          },
+          {
+            "type": "tree",
+            "variant": 0,
+            "color": "#608e47",
+            "x": -12,
+            "z": -7,
+            "yaw": 0,
+            "scale": 0.9
+          },
+          {
+            "type": "bush",
+            "variant": 0,
+            "color": "#609b4d",
+            "x": 7,
+            "z": -4,
+            "yaw": 0,
+            "scale": 0.8
+          },
+          {
+            "type": "cart",
+            "variant": 1,
+            "color": "#7ca492",
+            "x": 13,
+            "z": 3,
+            "yaw": 0,
+            "scale": 0.9
+          },
+          {
+            "type": "house",
+            "variant": 1,
+            "color": "#8bb4a0",
+            "x": -17,
+            "z": -13,
+            "yaw": 0,
+            "scale": 0.85
+          },
+          {
+            "type": "house",
+            "variant": 2,
+            "color": "#d9a0a3",
+            "x": 17,
+            "z": -12,
+            "yaw": -10,
+            "scale": 0.85
+          },
+          {
+            "type": "tree",
+            "variant": 2,
+            "color": "#a7a053",
+            "x": 19,
+            "z": -4,
+            "yaw": 0,
+            "scale": 0.87
+          },
+          {
+            "type": "bush",
+            "variant": 0,
+            "color": "#609b4d",
+            "x": -10,
+            "z": 4,
+            "yaw": 0,
+            "scale": 1.1
+          },
+          {
+            "type": "bush",
+            "variant": 1,
+            "color": "#8e9c57",
+            "x": 10,
+            "z": 6,
+            "yaw": 0,
+            "scale": 0.9
+          }
+        ]
+      },
+      "set": "customworld",
+      "follow": "none",
+      "face": "auto",
+      "power": 1,
+      "speed": 1,
+      "cam": "custom",
+      "travel": "still",
+      "zoom": 0.9,
+      "lift": 0,
+      "pitch": 7,
+      "angle": 0,
+      "bg": "#ffdfbc",
+      "captions": false
+    },
+    {
+      "move": "idle",
+      "duration": 5,
+      "text": "",
+      "speaker": "guest0",
+      "mbah": "idle",
+      "jaka": "idle",
+      "extras": [
+        {
+          "base": "human@1",
+          "name": "Jaka — Misi Mars",
+          "height": 103,
+          "build": 86,
+          "head": 94,
+          "eyeSize": 96,
+          "shape": "oval",
+          "hair": "shortWork",
+          "hairColor": "#27252a",
+          "brows": "thick",
+          "nose": "small",
+          "detail": "wearyFace",
+          "outfit": "workShirt",
+          "action": "idle",
+          "rig": {
+            "skin": "#d48d58",
+            "shirt": "#78846d",
+            "accent": "#3b4752",
+            "x": -2.25,
+            "z": -0.9,
+            "yaw": 18,
+            "emotion": "sad",
+            "bodyPose": "weary",
+            "look": "right"
+          }
+        },
+        {
+          "base": "human@1",
+          "name": "Ayah Jaka — Misi Mars",
+          "height": 102,
+          "build": 112,
+          "head": 98,
+          "eyeSize": 89,
+          "shape": "square",
+          "hair": "silverPart",
+          "hairColor": "#676267",
+          "brows": "thick",
+          "nose": "big",
+          "detail": "fatherFace",
+          "outfit": "fatherShirt",
+          "action": "idle",
+          "rig": {
+            "skin": "#cb8959",
+            "shirt": "#a59476",
+            "accent": "#4b4942",
+            "x": 2.25,
+            "z": -0.8,
+            "yaw": -18,
+            "emotion": "serious",
+            "bodyPose": "reveal",
+            "look": "left"
+          }
+        }
+      ],
+      "rig": {},
+      "voice": null,
+      "scenery": {
+        "ground": "storyRoom",
+        "items": [
+          {
+            "type": "storyRoom",
+            "variant": 0,
+            "color": "#a6a38d",
+            "x": 0,
+            "z": 0,
+            "yaw": 0,
+            "scale": 1
+          },
+          {
+            "type": "storySofa",
+            "variant": 0,
+            "color": "#818975",
+            "x": -5,
+            "z": -4,
+            "yaw": 0,
+            "scale": 1
+          },
+          {
+            "type": "storyTable",
+            "variant": 1,
+            "color": "#89624a",
+            "x": 0,
+            "z": 2,
+            "yaw": 0,
+            "scale": 1
+          },
+          {
+            "type": "storyCupboard",
+            "variant": 0,
+            "color": "#8e694c",
+            "x": 0.65,
+            "z": -6.7,
+            "yaw": 0,
+            "scale": 1
+          },
+          {
+            "type": "storyFan",
+            "variant": 1,
+            "color": "#889b94",
+            "x": -8.1,
+            "z": 0.7,
+            "yaw": 0,
+            "scale": 1
+          },
+          {
+            "type": "storyKitchen",
+            "variant": 0,
+            "color": "#9b836a",
+            "x": 8.1,
+            "z": 0.1,
+            "yaw": 90,
+            "scale": 0.9
+          }
+        ]
+      },
+      "set": "customworld",
+      "follow": "none",
+      "face": "auto",
+      "power": 1,
+      "speed": 1,
+      "cam": "custom",
+      "travel": "still",
+      "zoom": 1.24,
+      "lift": 0,
+      "pitch": 8,
+      "angle": 0,
+      "bg": "#ffdfbc",
+      "captions": false
+    },
+    {
+      "move": "idle",
+      "duration": 5,
+      "text": "",
+      "speaker": "guest0",
+      "mbah": "idle",
+      "jaka": "idle",
+      "extras": [
+        {
+          "base": "human@1",
+          "name": "Jaka — Misi Mars",
+          "height": 103,
+          "build": 86,
+          "head": 94,
+          "eyeSize": 96,
+          "shape": "oval",
+          "hair": "shortWork",
+          "hairColor": "#27252a",
+          "brows": "thick",
+          "nose": "small",
+          "detail": "wearyFace",
+          "outfit": "workShirt",
+          "action": "idle",
+          "rig": {
+            "skin": "#d48d58",
+            "shirt": "#78846d",
+            "accent": "#3b4752",
+            "x": 0,
+            "z": 1,
+            "yaw": 0,
+            "emotion": "devastated",
+            "bodyPose": "crushed",
+            "look": "down"
+          }
+        }
+      ],
+      "rig": {},
+      "voice": null,
+      "scenery": {
+        "ground": "mars",
+        "items": [
+          {
+            "type": "storyShuttle",
+            "variant": 0,
+            "color": "#d88f56",
+            "x": -10,
+            "z": -7,
+            "yaw": -15,
+            "scale": 1
+          },
+          {
+            "type": "marsCabin",
+            "variant": 0,
+            "color": "#da8055",
+            "x": 13,
+            "z": -8,
+            "yaw": 0,
+            "scale": 1
+          },
+          {
+            "type": "marsSolar",
+            "variant": 2,
+            "color": "#447f91",
+            "x": 16,
+            "z": -20,
+            "yaw": 0,
+            "scale": 0.75
+          },
+          {
+            "type": "marsLife",
+            "variant": 0,
+            "color": "#5bb5ad",
+            "x": 20,
+            "z": -6,
+            "yaw": 0,
+            "scale": 0.7
+          },
+          {
+            "type": "marsCargo",
+            "variant": 0,
+            "color": "#ca955b",
+            "x": 7,
+            "z": 1,
+            "yaw": 0,
+            "scale": 0.7
+          }
+        ]
+      },
+      "set": "customworld",
+      "follow": "none",
+      "face": "auto",
+      "power": 1,
+      "speed": 1,
+      "cam": "custom",
+      "travel": "still",
+      "zoom": 0.85,
+      "lift": 0,
+      "pitch": 8,
+      "angle": 12,
+      "bg": "#ffdfbc",
+      "captions": false
+    }
+  ]
+}

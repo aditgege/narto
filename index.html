@@ -1,0 +1,207 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Jojo Mart · Studio Animasi</title>
+<link rel="stylesheet" href="src/style.css"><link rel="stylesheet" href="src/wardrobe.css"><link rel="stylesheet" href="src/generator.css"><link rel="stylesheet" href="src/scenery.css"><link rel="stylesheet" href="src/warung.css">
+</head>
+<body>
+<header>
+  <div class="brand"><svg viewBox="0 0 48 40" width="42" fill="currentColor"><path d="M18 13Q16 5 10 5M30 13Q32 5 38 5" fill="none" stroke="currentColor" stroke-width="2.6"/><circle cx="9" cy="5" r="3.4"/><circle cx="39" cy="5" r="3.4"/><path d="M24 12C5 7 1 16 2 24s10 14 22 14 21-7 22-14S42 7 24 12"/><path fill="#16171a" d="M7 19l13 3q-10 9-13-3m34 0l-13 3q10 9 13-3M19 30q4 1 11-2l-1 2-2 .5v3h-4v-2z"/></svg><strong>Jojo <b>Mart</b></strong></div>
+  <div class="project"><i data-i="film"></i><input id="name" maxlength="46" aria-label="Nama proyek" value="Latihan gerak"><i data-i="pencil"></i></div>
+  <div class="spacer"></div><small id="saved"></small>
+  <button id="undo" title="Urungkan (Ctrl+Z)" data-i="undo"></button>
+  <button id="redo" title="Ulangi (Ctrl+Y)" data-i="redo"></button>
+  <div class="divider"></div>
+  <button class="border" id="generator" data-i="plus">Generator</button>
+  <button class="border" id="sceneryBtn" data-i="grid">Dunia 3D</button>
+  <button class="border" id="character" data-i="grid">Karakter</button>
+  <button class="border" id="fxOpen" title="Mixer audio, Foley, ambience dan efek">Audio Mixer</button><button class="border" id="ai" data-i="film">Skrip AI</button>
+  <button id="newProject" title="Proyek baru (9:16)" data-i="new"></button><button id="load" title="Buka proyek JSON" data-i="folder"></button><input type="file" id="import" hidden accept=".json">
+  <button id="save" title="Simpan proyek (Ctrl+S)" data-i="save">Simpan</button>
+  <button class="accent" id="export" data-i="export">Ekspor</button>
+</header>
+<main>
+  <aside class="library">
+    <h2><i data-i="grid"></i>Pustaka gerak</h2>
+    <div class="tabs" id="actors"><button data-actor="ubi" class="active">Ubi</button><button data-actor="mbah">Mbah</button><button data-actor="jaka">Jaka</button></div>
+    <button class="border" id="routeBtn" data-i="timeline">Jalur 3D</button>
+    <button class="border" id="poseButton" data-i="sliders">Pose &amp; langkah</button>
+    <div id="extraList"></div>
+    <div id="moves"></div>
+    <div class="hint">Atur tiap karakter secara terpisah di klip yang sama.</div>
+  </aside>
+  <section id="viewer">
+    <div class="bar"><span class="eyebrow"><i class="dot"></i>Pratinjau 3D</span>
+      <button class="border" id="shopOpen" title="Pilih tampilan Jojo Mart dan penjaga">Jojo Mart</button><button class="border" id="saleOpen">Aktivitas kasir</button><button class="border" id="propActionsOpen">Aksi prop</button><button class="border" id="pacingOpen">Pacing QC</button><button class="border" id="productionOpen">Production QC</button>
+      <div class="spacer"></div>
+      <label class="ratio"><i data-i="ratio"></i><select id="aspect" aria-label="Rasio video"><option selected>9:16</option><option>16:9</option><option>1:1</option><option>4:5</option></select></label>
+      <button id="snap" title="Simpan frame PNG" data-i="camera"></button>
+      <button id="full" title="Layar penuh" data-i="full"></button>
+    </div>
+    <div id="viewport"><canvas id="frame" width="540" height="960" title="Seret untuk mengubah sudut kamera. Gulir untuk zoom."></canvas></div>
+    <div class="transport">
+      <div class="time"><span id="now">00:00.0</span><em>/</em><span id="end"></span></div>
+      <div class="controls"><button id="prev" title="Klip sebelumnya" data-i="prev"></button><button id="play" title="Putar / jeda (Spasi)" data-i="play"></button><button id="next" title="Klip berikutnya" data-i="next"></button></div>
+      <div class="endtools"><button id="loop" class="active" data-i="loop" title="Ulang otomatis"></button><button id="home" data-i="reset" title="Reset kamera"></button></div>
+    </div>
+  </section>
+  <aside class="properties">
+    <h2><i data-i="sliders"></i>Properti klip <small id="number"></small></h2>
+    <div class="tabs"><button class="active" data-tab="action">Gerak</button><button data-tab="view">Kamera</button><button data-tab="words">Dialog</button></div>
+    <div id="action" class="pane">
+      <label>Pemeran<select id="cam"><option value="trio">Ubi + Mbah + Jaka</option><option value="duo">Ubi + Mbah</option><option value="close">Ubi + Mbah · dekat</option><option value="friends">Ubi + Jaka</option><option value="pair">Mbah + Jaka</option><option value="ubi">Ubi</option><option value="mbah">Mbah Jaya</option><option value="jaka">Jaka</option><option value="custom">Hanya tokoh buatan</option></select></label>
+      <label>Lokasi<select id="set"><option value="studio">Studio polos</option><option value="village">Kampung 3D</option><option value="customworld">Set buatan</option></select></label>
+      <label id="line-move">Gerak Ubi<select id="move"></select></label>
+      <label id="line-mbah" hidden>Gerak Mbah<select id="mbah"></select></label>
+      <label id="line-jaka" hidden>Gerak Jaka<select id="jaka"></select></label>
+      <label id="ubiFace">Ekspresi Ubi<select id="face"><option value="auto">Otomatis</option><option value="sinis">Sinis</option><option value="kaget">Melongo</option><option value="merem">Merem</option></select></label>
+      <div id="motionRanges"></div>
+      <div class="line"></div>
+      <label>Warna latar</label><div id="colors"></div>
+    </div>
+    <div id="view" class="pane" hidden>
+      <label>Sudut pandang<select id="pov">
+        <option value="normal">Kamera utama</option><option value="detail">Detail genggaman</option>
+        <option value="first">Dari mata tokoh</option><option value="shoulder">Dari bahu tokoh</option>
+        <option value="left">Samping kiri</option><option value="right">Samping kanan</option>
+        <option value="top">Dari atas</option><option value="low">Dari bawah</option>
+      </select></label>
+      <label id="povWho">Tokoh POV<select id="povActor">
+        <option value="auto">Otomatis</option><option value="ubi">Ubi</option><option value="mbah">Mbah</option><option value="jaka">Jaka</option>
+        <option value="guest0">Tokoh 1</option><option value="guest1">Tokoh 2</option><option value="guest2">Tokoh 3</option><option value="guest3">Tokoh 4</option>
+      </select></label>
+      <label>Ikuti karakter<select id="follow"><option value="none">Kamera bebas</option><option value="ubi">Ubi</option><option value="mbah">Mbah</option><option value="jaka">Jaka</option><option value="custom">Hanya tokoh buatan</option></select></label>
+      <label>Gerak kamera<select id="travel"><option value="still">Tetap</option><option value="chase">Dari belakang</option><option value="push">Mendekat</option><option value="back">Menjauh</option><option value="orbit">Mengorbit</option><option value="punch">Zoom komedi</option></select></label>
+      <label>Lighting adegan<select id="cinemaLook"><option value="classic">Original</option><option value="warm">Warung hangat</option><option value="suspense">Malam misterius</option><option value="cosmic">Cahaya dimensi</option><option value="dramatic">Drama / fokus</option></select></label><div id="cameraRanges"></div>
+      <button id="reset" class="border" data-i="reset">Reset kamera</button>
+      <p class="hint">Seret di pratinjau untuk memutar kamera. Gulir untuk memperbesar atau memperkecil.</p>
+    </div>
+    <div id="words" class="pane" hidden>
+      <label>Pembicara<select id="speaker"><option value="ubi">Ubi</option><option value="mbah">Mbah Jaya</option><option value="jaka">Jaka</option><option value="none">Narator</option><option value="guest0" disabled>Tokoh 1</option><option value="guest1" disabled>Tokoh 2</option><option value="guest2" disabled>Tokoh 3</option><option value="guest3" disabled>Tokoh 4</option></select></label>
+      <label>Teks dialog<textarea id="text" rows="4" maxlength="100" placeholder="Ketik dialog klip ini…"></textarea></label>
+      <label class="check"><input type="checkbox" id="captions"> Tampilkan teks di video</label>
+      <div style="margin-top:12px"><button id="voicePick" class="border">+ Audio dialog</button><input id="voiceInput" type="file" accept="audio/*" hidden><label>Mulai audio (detik)<input id="voiceOffset" type="number" min="0" max="14" step="0.05"></label><p class="hint" id="voiceStatus"></p><button id="voiceRemove" class="border">Lepas audio</button></div><p class="hint">Wajah dan tangan pembicara mengikuti tempo dialog. Pilih Ngobrol untuk mencoba tanpa rekaman. File audio disimpan dalam JSON proyek.</p>
+    </div>
+  </aside>
+</main>
+<footer>
+  <div class="tools"><h2><i data-i="timeline"></i>Linimasa</h2>
+    <button id="add" data-i="plus" class="border">Klip baru</button>
+    <button id="copy" data-i="copy" title="Duplikat klip"></button>
+    <button id="remove" data-i="trash" title="Hapus klip"></button>
+    <div class="spacer"></div>
+    <button id="left" data-i="left" title="Geser klip ke kiri"></button>
+    <button id="right" data-i="right" title="Geser klip ke kanan"></button>
+    <div class="divider"></div>
+    <button id="minus" data-i="minus" title="Perkecil linimasa"></button>
+    <span id="scale"></span>
+    <button id="plus" data-i="plus" title="Perbesar linimasa"></button>
+  </div>
+  <div class="tracks">
+    <div class="labels"><div data-i="film">Gerak</div><div data-i="text">Dialog</div></div>
+    <div id="scroll"><div id="lane"><div id="ticks"></div><div id="clips"></div><div id="lines"></div><div id="needle"></div></div></div>
+  </div>
+</footer>
+<dialog id="fxDialog" style="width:min(900px,94vw)"><form method="dialog"><h2>Audio Mixer <button data-i="x" aria-label="Tutup"></button></h2></form><p class="hint">Efek terpisah dari dialog. Waktu dihitung dari awal video; tambahkan pada posisi playhead.</p><div id="cinemaMixBus"></div><button id="fxImport" class="border">+ Tambah efek audio</button><input type="file" id="fxInput" accept="audio/*" hidden><div id="fxList" style="max-height:55vh;overflow:auto;margin-top:12px"></div></dialog>
+<dialog id="out"><form method="dialog"><h2>Ekspor video<button data-i="x" aria-label="Tutup"></button></h2></form>
+  <div id="setup"><label>Resolusi<select id="size"><option value="720">HD · 720p</option><option value="1080">Full HD · 1080p</option><option value="360">Draf · 360p</option></select></label>
+  <label>Frame per detik<select id="fps"><option>24</option><option>30</option><option>12</option></select></label>
+  <div class="hint" id="summary"></div>
+  <button id="render" class="accent" data-i="export">Ekspor video</button></div>
+  <div id="progress" hidden><progress max="1" value="0"></progress><div id="status"></div><button id="cancel" class="border">Batalkan</button></div>
+</dialog>
+<dialog id="scripts"><form method="dialog"><h2>Skrip AI<button data-i="x" aria-label="Tutup"></button></h2></form>
+  <p class="hint">Salin panduan untuk AI yang kamu gunakan. Tempel JSON hasilnya di sini untuk mengatur linimasa. Semua data diproses lokal.</p>
+  <div class="row"><button id="guide" class="border">Salin panduan AI</button><button id="tagExample">Tes tag</button><button id="currentScript">Dari proyek</button><button id="sample">Tes gerak</button></div>
+  <textarea id="code" spellcheck="false" rows="11" aria-label="JSON gerakan"></textarea>
+  <p id="report" role="status"></p>
+  <button id="apply" class="accent">Terapkan ke linimasa</button>
+</dialog>
+<dialog id="poseDlg"><form method="dialog"><h2><span id="poseName"></span><button data-i="x" aria-label="Tutup"></button></h2></form>
+  <div class="posegrid" id="params"></div>
+  <p id="poseNote" class="hint"></p>
+  <div class="row"><button class="border" id="resetPose">Reset pose</button><button id="donePose" class="accent">Selesai</button></div>
+</dialog>
+<dialog id="routeDlg">
+<form method="dialog"><h2><span id="routeTitle">Jalur 3D</span><button data-i="x" aria-label="Tutup"></button></h2></form>
+<p class="hint">Klik peta untuk menambah tujuan. Seret titik untuk memindahkannya. Jalur hijau menunjukkan lintasan karakter.</p>
+<canvas id="routeMap" width="800" height="800"></canvas>
+<label>Langkah<select id="routeGait"><option value="walk">Jalan</option><option value="run">Lari</option></select></label><label class="hint"><input type="checkbox" id="routeNatural" checked> Langkah natural • durasi aktif terpisah dari dialog</label><div id="routeStats"></div>
+<div class="row"><button id="revertPoint">Hapus titik akhir</button><button id="clearPath">Ulangi</button><button class="accent" id="usePath">Pakai jalur</button></div>
+</dialog>
+<dialog id="studioKit">
+  <div class="kitHead"><h2>Studio Karakter</h2><span id="kitWhere"></span><button id="kitClose" data-i="x" aria-label="Batal"></button></div>
+  <div class="kitGrid">
+    <div class="kitLeft">
+      <div id="kitFrame"><canvas id="kitPreview" width="640" height="640"></canvas>
+        <strong id="kitModel"></strong><button id="kitPlay" aria-label="Putar atau jeda pratinjau"></button>
+      </div>
+      <div id="kitViews"><button data-deg="0">Depan</button><button data-deg="40">Serong</button><button data-deg="90">Samping</button><button data-deg="180">Belakang</button></div>
+      <div class="kitSave"><select id="libraryList" aria-label="Varian tersimpan"></select><button id="saveLook" class="border">Simpan varian</button></div>
+      <div id="saveRow" hidden><input type="text" id="lookName" maxlength="38" placeholder="Nama varian"><button class="border" id="writeLook">Simpan</button></div>
+      <small id="kitMsg" role="status"></small>
+    </div>
+    <div class="kitRight">
+      <h3>Model dasar</h3><div id="bases"></div>
+      <nav id="kitTabs" class="tabs"><button data-pane="appearance">Atribut</button><button data-pane="headwear">Topi</button><button data-pane="props">Prop</button><button data-pane="symbols">Manpu</button><button data-pane="powers">Efek</button></nav>
+      <div id="headwear" hidden><h3>Penutup kepala</h3><div id="hatOptions" class="choices"></div></div>
+      <div id="appearance">
+        <div id="tints"></div>
+        <h3>Kacamata</h3><div id="glassesOptions" class="choices"></div>
+        <h3>Aksesori</h3><div id="gearOptions" class="choices"></div>
+      </div>
+      <div id="props" hidden>
+        <label class="fieldHead" for="kitPropSize">Ukuran benda <output id="kitSizeReadout"></output></label>
+        <input id="kitPropSize" type="range" min="70" max="135" step="1" value="100">
+        <label><input type="checkbox" id="kitDetail"> Lihat genggaman dari dekat</label>
+        <h3 id="propHeading">Prop di tangan</h3><div id="propOptions" class="choices"></div>
+        <p class="hint">Prop mengikuti tangan selama klip ini. Tangan lainnya tetap bisa bergerak.</p>
+      </div>
+      <div id="powers" hidden><h3>Efek aksi</h3><div id="fxOptions" class="choices"></div>
+        <h3>Warna energi</h3><div id="toneOptions" class="choices"></div><h3>Arah tembakan</h3><div id="aimOptions" class="choices"></div>
+      </div>
+      <div id="symbols" hidden>
+        <h3>Simbol emosi</h3><div id="manpuOptions" class="choices"></div>
+      </div>
+      <div id="effectCue" hidden><div class="cue"><label>Masuk<output id="inTime"></output><input id="cueIn" type="range" min="0" max="95" step="1"></label>
+        <label>Keluar<output id="outTime"></output><input id="cueOut" type="range" min="5" max="100" step="1"></label></div>
+        <p class="hint">Waktu berlaku untuk manpu dan efek aksi di klip ini.</p>
+      </div>
+    </div>
+  </div>
+  <div class="kitBottom"><button id="kitReset" data-i="reset">Reset</button><label><input type="checkbox" id="allClips"> Atribut di semua klip</label><button id="applyLook" class="accent">Terapkan</button></div>
+</dialog>
+<dialog id="maker" aria-labelledby="makerTitle">
+  <div class="genRow genTop">
+    <h2 id="makerTitle">Generator karakter</h2><span id="genMode"></span>
+    <select id="genLibrary" aria-label="Pilih desain dari pustaka"></select>
+    <button id="genSave" class="border" data-i="save">Simpan desain</button>
+    <button id="genClose" data-i="x" aria-label="Tutup"></button>
+  </div>
+  <div class="genGrid">
+    <div class="genStage">
+      <div id="genFrame">
+        <canvas id="genCanvas" width="536" height="580" aria-label="Model 3D, seret untuk memutar"></canvas>
+        <div class="genRow genView"><button id="genFull">Badan</button><button id="genZoom">Wajah</button><button id="genScene">Klip</button></div>
+        <div id="genSpin">↔ &nbsp; Seret untuk memutar</div>
+      </div>
+      <div role="status" id="genMsg"></div>
+      <div class="genRow genTools"><button id="genPlay" class="border" aria-label="Putar atau jeda"></button><select id="genAction" aria-label="Gerakan"></select>
+      <button id="genRandom"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="4"/><path stroke-width="3" stroke-linecap="round" d="M8 8h0m8 0h0m-4 4h0m-4 4h0m8 0h0"/></svg>Acak desain</button></div>
+    </div>
+    <div class="genControls">
+      <div class="genRow genIdentity"><label>Nama<input id="genName" maxlength="28" autocomplete="off"></label><button class="border" id="genReset" data-i="reset">Awal</button></div>
+      <div class="genRow" id="genTabs"></div>
+      <div id="genForm"></div>
+    </div>
+  </div>
+  <div class="genRow genFoot"><button id="genRemove" data-i="trash">Keluarkan</button><div class="genRow genKeys"><input id="genTags" maxlength="160" placeholder="mafia, gempal, rambut-putih" aria-label="Kata kunci desain" autocomplete="off"><button id="genUseTags" class="border">Pakai tag</button></div>
+    <select id="genTarget" aria-label="Penempatan"></select><button class="accent" id="genApply" data-i="plus">Pakai di klip</button></div>
+</dialog>
+<div id="toast" hidden></div>
+<script src="vendor/three.min.js"></script><script src="vendor/mp4-muxer.js"></script>
+<script src="src/adaptive-grip.js"></script><script src="src/assets.js"></script><script src="src/world.js"></script><script src="src/scenery.js"></script><script src="src/mars-props.js"></script><script src="src/mars-terrain.js"></script><script src="src/mars-story-sets.js"></script><script src="src/human.js"></script><script src="src/dialogue.js"></script><script src="src/ubi-mouth.js"></script><script src="src/collection.js"></script><script src="src/alien-bases.js"></script><script src="src/mars-cast.js"></script><script src="src/costume-pack.js"></script><script src="src/signature.js"></script><script src="src/drama.js"></script><script src="src/warung.js"></script><script src="src/city.js"></script><script src="src/farm.js"></script><script src="src/alien-galon.js"></script><script src="src/bakso.js"></script><script src="src/throne-kit.js"></script><script src="src/checkout-hands.js"></script><script src="src/checkout.js"></script><script src="src/face-rig.js"></script><script src="src/transfer.js"></script><script src="src/pov.js"></script><script src="src/grounded-posture.js"></script><script src="src/cinema-v3.js"></script><script src="src/rig.js"></script><script src="src/audio-mixer.js"></script><script src="src/voice.js"></script><script src="src/pacing.js"></script><script src="src/production.js"></script><script src="src/ui.js"></script><script src="src/director.js"></script><script src="src/export.js"></script><script src="src/routes.js"></script><script src="src/wardrobe.js"></script><script src="src/generator.js"></script><script src="src/scenery-editor.js"></script><script src="src/warung-editor.js"></script>
+</body></html>
+
+

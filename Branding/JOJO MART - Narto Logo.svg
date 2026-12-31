@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0e4a3c"/><stop offset="1" stop-color="#082921"/></linearGradient>
+ <radialGradient id="disc" cx=".5" cy=".35" r=".78"><stop stop-color="#2e6d50"/><stop offset=".72" stop-color="#124b3b"/><stop offset="1" stop-color="#092e26"/></radialGradient>
+ <linearGradient id="skin" x1=".25" y1="0" x2=".65" y2="1"><stop stop-color="#d69858"/><stop offset=".6" stop-color="#b87342"/><stop offset="1" stop-color="#86502a"/></linearGradient>
+ <linearGradient id="nose" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#e1a568"/><stop offset="1" stop-color="#9b552c"/></linearGradient>
+ <linearGradient id="hair" x1="0" y1="0" x2=".7" y2="1"><stop stop-color="#53402c"/><stop offset="1" stop-color="#251b18"/></linearGradient>
+ <linearGradient id="shirt" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#a39b57"/><stop offset="1" stop-color="#646638"/></linearGradient>
+ <linearGradient id="ivory" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#fff3cc"/><stop offset="1" stop-color="#e8cf91"/></linearGradient>
+ <clipPath id="circle"><circle cx="512" cy="512" r="420"/></clipPath>
+ <clipPath id="awn"><path d="M93 184 Q512 130 931 184 L912 259 Q892 288 858 259 Q824 288 790 259 Q756 288 722 259 Q688 288 654 259 Q620 288 586 259 Q552 288 518 259 Q484 288 450 259 Q416 288 382 259 Q348 288 314 259 Q280 288 246 259 Q212 288 178 259 Q144 288 110 259Z"/></clipPath>
+ <filter id="shadow"><feGaussianBlur in="SourceAlpha" stdDeviation="10"/><feOffset dy="13"/><feComponentTransfer><feFuncA type="linear" slope=".35"/></feComponentTransfer><feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs>
+<rect width="1024" height="1024" fill="url(#bg)"/>
+<circle cx="512" cy="512" r="463" fill="#09291f"/>
+<circle cx="512" cy="512" r="449" fill="#f2d991"/>
+<circle cx="512" cy="512" r="436" fill="#154737"/>
+<circle cx="512" cy="512" r="420" fill="url(#disc)" stroke="#b7c17d" stroke-width="3"/>
+<g clip-path="url(#circle)">
+ <!-- A subdued warung awning behind the mascot -->
+ <path d="M177 267 Q512 215 847 267 L847 585 Q512 659 177 585Z" fill="#103c32" opacity=".55"/>
+ <g opacity=".98" clip-path="url(#awn)">
+ <rect x="90" y="132" width="844" height="170" fill="#f4dcac"/>
+ <path d="M94 140 H162 L148 294 H80Z" fill="#c34236"/><path d="M230 140 H298 L284 294 H216Z" fill="#c34236"/><path d="M366 140 H434 L420 294 H352Z" fill="#c34236"/><path d="M502 140 H570 L556 294 H488Z" fill="#c34236"/><path d="M638 140 H706 L692 294 H624Z" fill="#c34236"/><path d="M774 140 H842 L828 294 H760Z" fill="#c34236"/><path d="M910 140 H978 L964 294 H896Z" fill="#c34236"/>
+ </g>
+ <path d="M120 181 Q512 128 904 181" fill="none" stroke="#e2b76b" stroke-width="10" stroke-linecap="round"/>
+ <!-- Small classic signage glints -->
+ <path d="M226 353 l10 25 25 10-25 10-10 25-10-25-25-10 25-10Z" fill="#e5cf81" opacity=".9"/>
+ <path d="M797 325 l8 18 18 8-18 8-8 18-8-18-18-8 18-8Z" fill="#e5cf81"/>
+ <circle cx="194" cy="484" r="5" fill="#ead48c"/><circle cx="831" cy="470" r="5" fill="#ead48c"/>
+ <!-- Mascot torso and neck -->
+ <g filter="url(#shadow)" stroke="#20291d" stroke-width="11" stroke-linejoin="round">
+ <path d="M260 697 Q278 630 332 598 Q393 570 454 565 L570 565 Q638 575 696 602 Q747 629 765 697 L778 766 H248Z" fill="url(#shirt)"/>
+ <path d="M459 526 H565 L579 593 Q544 636 512 638 Q480 635 443 593Z" fill="url(#skin)" stroke="#654127"/>
+ <path d="M409 577 L463 588 512 628 455 677 403 618Z" fill="#c0ac6e"/>
+ <path d="M615 577 L560 588 512 628 569 677 621 618Z" fill="#b39f60"/>
+ <path d="M512 628 V749" fill="none" stroke="#4c4f2c" stroke-width="7"/>
+ <circle cx="512" cy="682" r="9" fill="#eee0a5" stroke="#545430" stroke-width="4"/>
+ </g>
+ <!-- Narto's characteristic ears, warm round face and sweeping dark hairstyle -->
+ <g stroke="#35261e" stroke-width="12" stroke-linejoin="round" filter="url(#shadow)">
+ <ellipse cx="294" cy="435" rx="48" ry="63" fill="#ad623c"/>
+ <ellipse cx="730" cy="435" rx="48" ry="63" fill="#ad623c"/>
+ <path d="M284 341 Q298 233 410 208 Q512 181 622 213 Q725 248 741 355 L740 464 Q734 568 653 616 Q589 650 512 654 Q426 653 361 614 Q288 566 283 468Z" fill="url(#skin)"/>
+ <path d="M294 373 Q277 344 282 306 Q280 270 306 244 Q308 210 343 183 Q390 151 441 177 Q479 145 526 178 Q567 155 615 188 Q680 172 719 219 Q766 249 758 304 Q755 352 736 384 L719 327 Q700 284 665 272 Q633 307 595 304 Q558 306 535 279 Q502 310 465 309 Q429 309 407 280 Q365 307 337 290 Q312 321 303 382Z" fill="url(#hair)"/>
+ <!-- broad round sculpted hair locks -->
+ <path d="M310 276 Q329 202 387 193 Q434 183 444 225 Q452 267 419 285 Q365 315 337 290" fill="#3d2d23" stroke="#2a211b" stroke-width="8"/>
+ <path d="M419 226 Q437 177 489 181 Q541 181 545 226 Q548 273 512 291 Q472 319 440 280" fill="url(#hair)" stroke="#2a211b" stroke-width="8"/>
+ <path d="M530 220 Q562 181 611 193 Q669 203 666 249 Q666 284 628 296 Q591 311 552 284" fill="url(#hair)" stroke="#2a211b" stroke-width="8"/>
+ <path d="M663 219 Q718 216 738 262 Q757 303 724 327 Q694 325 675 293" fill="#34261f" stroke="#2a211b" stroke-width="8"/>
+ <path d="M301 437 Q286 412 296 406 Q311 407 316 440" fill="#8b472c" stroke-width="5"/>
+ <path d="M723 437 Q738 412 728 406 Q713 407 708 440" fill="#8b472c" stroke-width="5"/>
+ </g>
+ <!-- signature deadpan brows / eyelids -->
+ <path d="M340 346 Q396 317 449 339" fill="none" stroke="#38261b" stroke-width="19" stroke-linecap="round"/>
+ <path d="M575 339 Q632 315 682 348" fill="none" stroke="#38261b" stroke-width="19" stroke-linecap="round"/>
+ <g stroke="#83502e" stroke-width="7">
+ <path d="M331 389 Q385 353 459 389 Q453 448 397 448 Q344 447 331 389Z" fill="#fff0d3"/>
+ <path d="M565 389 Q638 354 693 390 Q679 448 627 448 Q571 447 565 389Z" fill="#fff0d3"/>
+ <path d="M331 389 Q385 352 459 389 L459 408 Q391 401 334 411Z" fill="#c6874f"/>
+ <path d="M565 389 Q638 352 693 390 L690 411 Q632 401 565 408Z" fill="#c6874f"/>
+ </g>
+ <ellipse cx="415" cy="422" rx="14" ry="21" fill="#2a211c"/>
+ <ellipse cx="604" cy="422" rx="14" ry="21" fill="#2a211c"/>
+ <circle cx="419" cy="414" r="4" fill="#f4e0bd"/><circle cx="608" cy="414" r="4" fill="#f4e0bd"/>
+ <!-- broad little bulb nose -->
+ <path d="M481 429 Q512 405 544 429 Q567 446 559 471 Q549 496 512 497 Q474 496 465 471 Q459 446 481 429Z" fill="url(#nose)" stroke="#774421" stroke-width="7"/>
+ <path d="M484 445 Q502 429 517 434" fill="none" stroke="#edb478" stroke-width="8" stroke-linecap="round" opacity=".75"/>
+ <!-- Narto moustache, subtle flat lips -->
+ <path d="M511 490 Q487 474 463 482 Q436 489 404 519 Q392 533 412 538 Q465 550 511 519 Q556 550 612 538 Q631 532 617 518 Q586 488 562 482 Q537 474 511 490Z" fill="#35261f" stroke="#30201a" stroke-width="9"/>
+ <path d="M472 558 Q513 569 552 558" fill="none" stroke="#744221" stroke-width="10" stroke-linecap="round"/>
+ <path d="M470 593 Q512 604 552 594" fill="none" stroke="#d9985b" stroke-width="7" stroke-linecap="round" opacity=".58"/>
+ <!-- Small cheek accents -->
+ <path d="M323 481 Q337 489 347 479" fill="none" stroke="#9a542f" stroke-width="5"/>
+ <path d="M676 480 Q689 488 700 480" fill="none" stroke="#9a542f" stroke-width="5"/>
+ <!-- Original sign-like large, readable typographic name -->
+ <g filter="url(#shadow)">
+ <path d="M153 674 L868 674 899 717 866 813 H158 L127 717Z" fill="#0b3328" stroke="#e8c978" stroke-width="14" stroke-linejoin="round"/>
+ <path d="M167 689 H854 L877 718 851 798 H173 L148 718Z" fill="url(#ivory)" stroke="#7e341f" stroke-width="6" stroke-linejoin="round"/>
+ <path d="M186 704 H837" stroke="#d5a760" stroke-width="5" stroke-linecap="round"/>
+ <text x="510" y="772" fill="#c1372c" stroke="#8e231c" stroke-width="2.6" paint-order="stroke" font-family="Arial Black, Impact, sans-serif" font-weight="900" font-style="italic" font-size="104" text-anchor="middle" textLength="615" lengthAdjust="spacingAndGlyphs">JOJO MART</text>
+ </g>
+ <!-- small 24 JAM sign pill, maintains silhouette at small crop -->
+ <rect x="360" y="831" width="304" height="61" rx="30" fill="#0c3329" stroke="#e0c778" stroke-width="4"/>
+ <text x="512" y="873" font-size="36" font-weight="800" font-family="Arial Black, Impact, sans-serif" letter-spacing="3" fill="#f3e298" text-anchor="middle">24 JAM</text>
+ <!-- tiny alien mark on the original warung sign -->
+ <g transform="translate(793 597) rotate(12)">
+ <circle r="47" fill="#11392d" stroke="#eed18c" stroke-width="5"/>
+ <path d="M-25 1 Q-28 -24 0-28 Q28-24 25 1 Q24 27 0 31 Q-24 27-25 1Z" fill="#b5dc61"/>
+ <path d="M-17-18 L-28-32 M17-18 L28-32" stroke="#b5dc61" stroke-width="7" stroke-linecap="round"/>
+ <ellipse cx="-11" cy="-5" rx="7" ry="11" fill="#143d30" transform="rotate(-22 -11 -5)"/>
+ <ellipse cx="11" cy="-5" rx="7" ry="11" fill="#143d30" transform="rotate(22 11 -5)"/>
+ <path d="M-7 12 Q0 19 7 12" fill="none" stroke="#143d30" stroke-width="4" stroke-linecap="round"/>
+ </g>
+</g>
+</svg>

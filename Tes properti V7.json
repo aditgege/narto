@@ -1,0 +1,474 @@
+{
+  "aspect": "9:16",
+  "name": "Tes properti V7",
+  "clips": [
+    {
+      "cam": "ubi",
+      "duration": 2,
+      "set": "customworld",
+      "scenery": {
+        "ground": "paving",
+        "items": [
+          {
+            "type": "ufo",
+            "variant": 1,
+            "color": "#9e91f3",
+            "x": 0,
+            "z": -8,
+            "yaw": 0,
+            "scale": 0.91
+          },
+          {
+            "type": "console",
+            "variant": 0,
+            "color": "#5682c6",
+            "x": -2.9,
+            "z": -3.1,
+            "yaw": 15,
+            "scale": 0.69
+          },
+          {
+            "type": "pod",
+            "variant": 0,
+            "color": "#57c9ec",
+            "x": 2.81,
+            "z": -3,
+            "yaw": -25,
+            "scale": 0.77
+          }
+        ]
+      },
+      "mbah": "idle",
+      "rig": {
+        "ubi": {
+          "prop": "scanner",
+          "yaw": 8
+        }
+      },
+      "zoom": 0.815,
+      "lift": 0.73,
+      "pitch": 10,
+      "bg": "#b6eaff",
+      "travel": "push"
+    },
+    {
+      "cam": "ubi",
+      "duration": 2,
+      "set": "customworld",
+      "scenery": {
+        "ground": "paving",
+        "items": [
+          {
+            "type": "ufo",
+            "variant": 2,
+            "color": "#81ebbc",
+            "x": 0,
+            "z": -8,
+            "yaw": 0,
+            "scale": 0.92
+          },
+          {
+            "type": "beacon",
+            "variant": 1,
+            "color": "#ffbe45",
+            "x": -3,
+            "z": -2.8,
+            "yaw": 22,
+            "scale": 0.8
+          },
+          {
+            "type": "console",
+            "variant": 1,
+            "color": "#7754a6",
+            "x": 3,
+            "z": -3.4,
+            "yaw": -15,
+            "scale": 0.81
+          }
+        ]
+      },
+      "mbah": "idle",
+      "rig": {
+        "ubi": {
+          "prop": "remote",
+          "yaw": 8
+        }
+      },
+      "zoom": 0.815,
+      "lift": 0.73,
+      "pitch": 10,
+      "bg": "#b6eaff",
+      "travel": "push"
+    },
+    {
+      "cam": "ubi",
+      "duration": 2,
+      "set": "customworld",
+      "scenery": {
+        "ground": "paving",
+        "items": [
+          {
+            "type": "ufo",
+            "variant": 1,
+            "color": "#9e91f3",
+            "x": -1,
+            "z": -8,
+            "yaw": 0,
+            "scale": 0.81
+          },
+          {
+            "type": "pod",
+            "variant": 2,
+            "color": "#e782cc",
+            "x": 2.46,
+            "z": -2.3,
+            "yaw": -35,
+            "scale": 0.88
+          },
+          {
+            "type": "beacon",
+            "variant": 0,
+            "color": "#45e6ea",
+            "x": -2.91,
+            "z": -2.3,
+            "yaw": 24,
+            "scale": 0.71
+          }
+        ]
+      },
+      "mbah": "idle",
+      "rig": {
+        "ubi": {
+          "prop": "specimen",
+          "yaw": 8
+        }
+      },
+      "zoom": 0.815,
+      "lift": 0.73,
+      "pitch": 10,
+      "bg": "#b6eaff",
+      "travel": "push"
+    },
+    {
+      "cam": "mbah",
+      "duration": 2,
+      "set": "customworld",
+      "scenery": {
+        "ground": "sand",
+        "items": [
+          {
+            "type": "altar",
+            "variant": 0,
+            "color": "#925135",
+            "x": 2.83,
+            "z": -3.2,
+            "yaw": -24,
+            "scale": 0.83
+          },
+          {
+            "type": "relics",
+            "variant": 2,
+            "color": "#93562c",
+            "x": -1.91,
+            "z": -4,
+            "yaw": 12,
+            "scale": 1.15
+          },
+          {
+            "type": "mat",
+            "variant": 1,
+            "color": "#975e37",
+            "x": 0,
+            "z": 0,
+            "yaw": 0,
+            "scale": 1
+          },
+          {
+            "type": "censer",
+            "variant": 0,
+            "color": "#ba5c35",
+            "x": -2.39,
+            "z": 0.785,
+            "yaw": 0,
+            "scale": 0.75
+          }
+        ]
+      },
+      "mbah": "idle",
+      "rig": {
+        "mbah": {
+          "prop": "keris",
+          "yaw": -16
+        }
+      },
+      "zoom": 0.901,
+      "lift": 0,
+      "pitch": 18,
+      "bg": "#b6eaff",
+      "travel": "push"
+    },
+    {
+      "cam": "mbah",
+      "duration": 2,
+      "set": "customworld",
+      "scenery": {
+        "ground": "sand",
+        "items": [
+          {
+            "type": "altar",
+            "variant": 1,
+            "color": "#673758",
+            "x": -2.48,
+            "z": -2.64,
+            "yaw": 22,
+            "scale": 0.9
+          },
+          {
+            "type": "relics",
+            "variant": 1,
+            "color": "#49313a",
+            "x": -1.86,
+            "z": -4.6,
+            "yaw": 14,
+            "scale": 1.15
+          },
+          {
+            "type": "mat",
+            "variant": 2,
+            "color": "#332a46",
+            "x": 0,
+            "z": 0,
+            "yaw": 0,
+            "scale": 1
+          },
+          {
+            "type": "censer",
+            "variant": 1,
+            "color": "#484250",
+            "x": 2.63,
+            "z": 0.785,
+            "yaw": 0,
+            "scale": 0.75
+          }
+        ]
+      },
+      "mbah": "idle",
+      "rig": {
+        "mbah": {
+          "prop": "incense",
+          "yaw": -16
+        }
+      },
+      "zoom": 0.901,
+      "lift": 0,
+      "pitch": 18,
+      "bg": "#b6eaff",
+      "travel": "push"
+    },
+    {
+      "cam": "mbah",
+      "duration": 2,
+      "set": "customworld",
+      "scenery": {
+        "ground": "sand",
+        "items": [
+          {
+            "type": "relics",
+            "variant": 0,
+            "color": "#784731",
+            "x": -2.05,
+            "z": -3.68,
+            "yaw": 18,
+            "scale": 1.2
+          },
+          {
+            "type": "altar",
+            "variant": 2,
+            "color": "#355453",
+            "x": 2.67,
+            "z": -2.11,
+            "yaw": -19,
+            "scale": 0.81
+          },
+          {
+            "type": "mat",
+            "variant": 0,
+            "color": "#662859",
+            "x": 0,
+            "z": 0,
+            "yaw": 0,
+            "scale": 1
+          },
+          {
+            "type": "censer",
+            "variant": 2,
+            "color": "#b78737",
+            "x": -2.39,
+            "z": 0.785,
+            "yaw": 0,
+            "scale": 0.75
+          }
+        ]
+      },
+      "mbah": "stand",
+      "rig": {
+        "mbah": {
+          "prop": "elixir",
+          "yaw": -16
+        }
+      },
+      "zoom": 0.901,
+      "lift": 0,
+      "pitch": 18,
+      "bg": "#b6eaff",
+      "travel": "push"
+    },
+    {
+      "cam": "jaka",
+      "duration": 2,
+      "set": "customworld",
+      "scenery": {
+        "ground": "paving",
+        "items": [
+          {
+            "type": "claw",
+            "variant": 0,
+            "color": "#f24e59",
+            "x": -2.077,
+            "z": -3,
+            "yaw": 17,
+            "scale": 1
+          },
+          {
+            "type": "scooter",
+            "variant": 0,
+            "color": "#f9ac26",
+            "x": 2.86,
+            "z": -2.6,
+            "yaw": -38,
+            "scale": 0.9
+          },
+          {
+            "type": "loot",
+            "variant": 0,
+            "color": "#ec4b69",
+            "x": 2.21,
+            "z": 0.296,
+            "yaw": 0,
+            "scale": 0.65
+          }
+        ]
+      },
+      "mbah": "idle",
+      "rig": {
+        "jaka": {
+          "prop": "coin",
+          "yaw": 8
+        }
+      },
+      "zoom": 0.874,
+      "lift": 0,
+      "pitch": 10,
+      "bg": "#b6eaff",
+      "travel": "push"
+    },
+    {
+      "cam": "jaka",
+      "duration": 2,
+      "set": "customworld",
+      "scenery": {
+        "ground": "paving",
+        "items": [
+          {
+            "type": "scooter",
+            "variant": 1,
+            "color": "#32ac78",
+            "x": -2.65,
+            "z": -2.9,
+            "yaw": 38,
+            "scale": 0.9
+          },
+          {
+            "type": "claw",
+            "variant": 2,
+            "color": "#f8a632",
+            "x": 2,
+            "z": -4,
+            "yaw": -9,
+            "scale": 1.11
+          },
+          {
+            "type": "loot",
+            "variant": 1,
+            "color": "#438565",
+            "x": -2.34,
+            "z": 0.296,
+            "yaw": 0,
+            "scale": 0.65
+          }
+        ]
+      },
+      "mbah": "idle",
+      "rig": {
+        "jaka": {
+          "prop": "ticket",
+          "yaw": 8
+        }
+      },
+      "zoom": 0.874,
+      "lift": 0,
+      "pitch": 10,
+      "bg": "#b6eaff",
+      "travel": "push"
+    },
+    {
+      "cam": "jaka",
+      "duration": 2,
+      "set": "customworld",
+      "scenery": {
+        "ground": "paving",
+        "items": [
+          {
+            "type": "desk",
+            "variant": 0,
+            "color": "#895b43",
+            "x": -1.15,
+            "z": -4,
+            "yaw": 19,
+            "scale": 1.08
+          },
+          {
+            "type": "scooter",
+            "variant": 2,
+            "color": "#e34b42",
+            "x": 2.65,
+            "z": -2.36,
+            "yaw": -32,
+            "scale": 0.84
+          },
+          {
+            "type": "loot",
+            "variant": 2,
+            "color": "#ffb436",
+            "x": 2.21,
+            "z": 0.296,
+            "yaw": 0,
+            "scale": 0.65
+          }
+        ]
+      },
+      "mbah": "idle",
+      "rig": {
+        "jaka": {
+          "prop": "clover",
+          "yaw": 8
+        }
+      },
+      "zoom": 0.874,
+      "lift": 0,
+      "pitch": 10,
+      "bg": "#b6eaff",
+      "travel": "push"
+    }
+  ]
+}
